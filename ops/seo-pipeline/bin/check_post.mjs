@@ -151,11 +151,15 @@ if (typeof data.readTime === "number") {
     fail(`readTime ${data.readTime} should be an integer near ${est} (words/220), minimum 3`);
 } else if (data.readTime !== undefined) fail("readTime must be a number");
 
-const CTA = "[Ask for a free feasibility check](#dealer).";
+// ELV design posts (RUNBOOK step 4) end with the ELV call line instead.
+const CTA_PRODUCT = "[Ask for a free feasibility check](#dealer).";
+const CTA_ELV = "[Book a call about your ELV design](/elv-consulting#book-call).";
 const nonEmpty = lines.map((l) => l.trim()).filter(Boolean);
-const ctaCount = lines.filter((l) => l.trim() === CTA).length;
-if (ctaCount !== 1) fail(`body must contain the CTA line exactly once: ${CTA} (found ${ctaCount})`);
-if (nonEmpty[nonEmpty.length - 1] !== CTA) fail("the CTA line must be the last line of the article");
+const lastLine = nonEmpty[nonEmpty.length - 1];
+const CTA = lastLine === CTA_ELV ? CTA_ELV : CTA_PRODUCT;
+const ctaCount = lines.filter((l) => l.trim() === CTA_PRODUCT || l.trim() === CTA_ELV).length;
+if (ctaCount !== 1) fail(`body must contain exactly one CTA line, ${CTA_PRODUCT} or (ELV posts) ${CTA_ELV} (found ${ctaCount})`);
+if (lastLine !== CTA) fail("the CTA line must be the last line of the article");
 
 // FAQ answers must be visible on the page (Google rule) — the template does not render faqs.
 const faqIdx = lines.findIndex((l) => /^##\s+Frequently asked questions\s*$/i.test(l.trim()));

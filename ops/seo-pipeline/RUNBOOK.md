@@ -53,11 +53,14 @@ Record which sources worked and which were unavailable (with the reason) — nev
 
 **Relevance filter:** retrofitting AI video analytics onto compatible existing CCTV — homes, NRI family property, CCTV dealers/installers, warehouses, factories, retail, offices, schools, attendance by camera, security monitoring, multi-site. Prefer topics with evidence of demand and commercial or problem-solving intent.
 
+**ELV design topics (owner's request, 29 Nov 2026):** Ai Alerto ELV consulting (`/elv-consulting`) designs CCTV, networking and Wi-Fi, and structured cabling and fibre for new buildings, for architects, MEP consultants and contractors. Relevant topics: CCTV layout and camera placement, coverage and blind-spot studies, image detail by distance (pixels per metre), privacy zones, CCTV design deliverables, working from PDF drawings, shop-drawing review, CCTV bandwidth and storage, PoE budgets, network and Wi-Fi planning, structured cabling and fibre backbones, comms rooms. Seeds for `suggest.py`: "cctv design", "cctv camera layout", "cctv blind spot", "elv design", "structured cabling design", "cctv storage calculation".
+
 ## 3. Pick exactly QUOTA_REMAINING topics (distinct keyword clusters)
 
 `node ops/seo-pipeline/bin/inventory.mjs --check-topic "<working title>" "<main keyword>"`
 - `TOO_CLOSE` → reject. `CHECK_ANGLE` → read the closest titles; reject unless the search intent is clearly different (log why if kept).
 - Today's topics must not overlap each other. Log each topic, keyword, supporting questions and evidence.
+- **ELV days:** on Monday, Wednesday and Friday (IST), one of the day's topics must be an ELV design topic (step 2), as long as at least one post is due. Other days may include one if the evidence is strong.
 
 ## 4. Write each post
 
@@ -80,6 +83,8 @@ faqs:
 ---
 ```
 Body: 800–1,300 words; problem first in the reader's words (never open with "PGAK is…"); short sentences, plain Indian English; 5–9 `##` sections, no `#`; at least 2 relevant internal links chosen from `sitemap_paths` (never invent URLs); external links only to authoritative primary sources (https, max 6). Any percentage, statistic, "research shows" or price needs such a link in the same paragraph — otherwise leave the number out (prices: link `/pricing` instead). No guarantees, "100%", "best", "never miss", "zero false alarms", fear language, testimonials or customer results, and no AI filler words (delve, unlock, seamless, leverage, robust, landscape, elevate, empower, harness, furthermore, moreover…). End with `## Frequently asked questions` repeating every FAQ exactly (`### <q>` then the answer word-for-word), and make the very last line `[Ask for a free feasibility check](#dealer).`
+
+**ELV design posts** follow every rule above, plus: category `Camera Setup`; link `/elv-consulting` and the matching page (`/elv-consulting/cctv-design` or `/elv-consulting/network-cabling-design`); the very last line is `[Book a call about your ELV design](/elv-consulting#book-call).` instead of the feasibility-check line. Never mention a client, a project or a past job, never state a fee or a turnaround time, never claim PGAK designs to a named standard or uses named software, and never name team members or certifications. Ai Alerto may be mentioned only as PGAK's own analytics software, at the state `lib/b2b/claims.ts` gives.
 
 ## 5. Cover image — Codex photo library first
 
