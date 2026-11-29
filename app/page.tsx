@@ -87,19 +87,19 @@ const CAPABILITIES = [
   {
     n: "01",
     title: "Intrusion alerts",
-    body: "Someone in the yard after hours reaches your phone while it is happening, not in tomorrow's footage.",
+    body: "Assess after-hours events on your camera views, then test alert delivery and the team's acknowledgement.",
     href: "/smart-perimeter-protection",
   },
   {
     n: "02",
     title: "Number plates at the gate",
-    body: "Vehicles in and out, logged by plate, without a hand-written register.",
+    body: "Assess readable plate records and missed or uncertain reads against the gate's review process.",
     href: "/anpr-number-plate-recognition",
   },
   {
     n: "03",
     title: "Face attendance",
-    body: "Staff are marked present as they walk in. No queue at shift change.",
+    body: "Assess arrival records for authorised enrolled staff, with human review of missing or uncertain matches.",
     href: "/face-recognition-attendance-system",
   },
   {
@@ -113,8 +113,8 @@ const CAPABILITIES = [
 /** The whole engagement in three lines — the detail lives on /free-audit. */
 const STEPS = [
   "We check your cameras, lighting and coverage.",
-  "We switch on the alerts that fit your site.",
-  "Your team gets alerts worth answering.",
+  "Agree a feasible scope and test plan for the functions your site needs.",
+  "Test receipt, acknowledgement and follow-up with the agreed site team.",
 ];
 
 export default function Home() {
@@ -194,8 +194,7 @@ export default function Home() {
               <p className="h-eyebrow">What Ai Alerto does</p>
               <h2 id="does-heading">Make your CCTV more useful.</h2>
               <p className="h-lede">
-                It runs on the cameras you already have, and tells your team only
-                what needs their attention.
+                Start with a compatibility assessment of your existing CCTV, then agree the events and review process to test.
               </p>
             </div>
 
