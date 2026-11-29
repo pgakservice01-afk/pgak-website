@@ -29,6 +29,8 @@ const groups: { label: string; href: string; items: NavLink[] }[] = [
       ["/industries", "Industries"],
       ["/features", "Features"],
       ["/platform", "Platform"],
+      // Ai Alerto ELV design consulting (CCTV, network, cabling), added 2026-11-29.
+      ["/elv-consulting", "ELV consulting"],
       // Its audience searches from Brampton and Southall and will never find
       // this through /industries. Shown in the menu so the page is reachable
       // from every page on the site rather than only from the ones that link

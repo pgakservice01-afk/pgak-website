@@ -73,6 +73,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Bespoke route, not generated from SOLUTIONS/LOCATIONS, so it is indexed
     // by nothing unless it is named here.
     { url: `${SITE_URL}/nri-property-security` },
+    // Ai Alerto ELV consulting: bespoke routes, so they are listed by hand too.
+    { url: `${SITE_URL}/elv-consulting` },
+    { url: `${SITE_URL}/elv-consulting/cctv-design` },
+    { url: `${SITE_URL}/elv-consulting/network-cabling-design` },
     { url: `${SITE_URL}/partners` },
     { url: `${SITE_URL}/contact` },
     { url: `${SITE_URL}/about` },

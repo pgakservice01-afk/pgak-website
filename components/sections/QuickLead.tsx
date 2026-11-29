@@ -41,7 +41,7 @@ import {
 const BOOKING_URL = (process.env.NEXT_PUBLIC_BOOKING_URL ?? "").trim();
 export const CHECKLIST_PATH = "/cctv-buying-checklist";
 
-export type QuickOffer = "audit" | "quote" | "checklist" | "demo" | "partner";
+export type QuickOffer = "audit" | "quote" | "checklist" | "demo" | "partner" | "consult";
 
 type Status = "idle" | "sending" | "done" | "fallback";
 
@@ -90,7 +90,28 @@ export default function QuickLead({
 
   const pending = useRef(false);
 
+  // partner and consult ask for a written requirement instead of a camera count.
+  const asksRequirement = offer === "partner" || offer === "consult";
+
   const copy = {
+    // ELV design consulting (/elv-consulting): architects, MEP consultants and
+    // contractors booking a call about a building project, not a camera audit.
+    consult: {
+      button: t("Request a call →", "कॉल का अनुरोध करें →"),
+      micro: t(
+        "We call back to agree the scope and fee. No obligation.",
+        "स्कोप और फ़ीस तय करने के लिए हम आपको कॉल करेंगे। कोई बाध्यता नहीं।",
+      ),
+      doneTitle: t("Call request received ✓", "कॉल का अनुरोध प्राप्त हुआ ✓"),
+      doneBody: t(
+        "We will call you to talk through the building, the drawings you have and the systems you need.",
+        "हम इमारत, आपके पास मौजूद ड्रॉइंग और ज़रूरी सिस्टम पर बात करने के लिए कॉल करेंगे।",
+      ),
+      formName: "consult_request",
+      badge: t("ELV consulting", "ELV कंसल्टिंग"),
+      head: t("Book a call about your project", "अपने प्रोजेक्ट पर कॉल बुक करें"),
+      sub: t("Phone, city and a line about the building", "फ़ोन, शहर और इमारत के बारे में एक लाइन"),
+    },
     partner: {
       button: t("Request a partner discussion →", "पार्टनर चर्चा का अनुरोध करें →"),
       micro: t(
@@ -184,9 +205,9 @@ export default function QuickLead({
     if (pending.current) return;
     const data = new FormData(e.currentTarget);
     const phone = String(data.get("phone") ?? "").trim();
-    const cameras = offer === "partner" ? "" : String(data.get("cameras") ?? "");
+    const cameras = asksRequirement ? "" : String(data.get("cameras") ?? "");
     const location = String(data.get("location") ?? "").trim();
-    const requirement = offer === "partner" ? String(data.get("requirement") ?? "").trim() : "";
+    const requirement = asksRequirement ? String(data.get("requirement") ?? "").trim() : "";
     typed.current = {
       phone,
       cameras,
@@ -208,6 +229,8 @@ export default function QuickLead({
             )}{" "}
             <a href={waHref(offer === "partner"
               ? "Hi PGAK, I'm outside India and would like to discuss a potential integration or delivery partnership."
+              : offer === "consult"
+              ? "Hi, I'm outside India and would like to book a call about ELV design (CCTV, network, cabling) for a building project."
               : "Hi PGAK, I'm outside India and would like to talk about the CCTV at my property.")} target="_blank" rel="noopener" data-cta="phone-intl-whatsapp" className="underline">
               WhatsApp {BUSINESS.phone} →
             </a>
@@ -225,15 +248,19 @@ export default function QuickLead({
       setErrorField("location");
       setError(offer === "partner"
         ? t("Please enter your operating city or region.", "कृपया अपना शहर या कार्यक्षेत्र लिखें।")
+        : offer === "consult"
+        ? t("Please enter the city or country of the project.", "कृपया प्रोजेक्ट का शहर या देश लिखें।")
         : t("Please enter your city.", "कृपया अपना शहर लिखें।"));
       return;
     }
-    if (offer === "partner" && !requirement) {
+    if (asksRequirement && !requirement) {
       setErrorField("requirement");
-      setError(t("Please describe your integration or installation scope.", "कृपया अपनी इंटीग्रेशन या इंस्टॉलेशन सेवाएँ बताएँ।"));
+      setError(offer === "consult"
+        ? t("Please add a line about the building, for example its type and floor area.", "कृपया इमारत के बारे में एक लाइन लिखें, जैसे उसका प्रकार और क्षेत्रफल।")
+        : t("Please describe your integration or installation scope.", "कृपया अपनी इंटीग्रेशन या इंस्टॉलेशन सेवाएँ बताएँ।"));
       return;
     }
-    if (offer !== "partner" && !cameras) {
+    if (!asksRequirement && !cameras) {
       setErrorField("cameras");
       setError(
         t(
@@ -303,7 +330,7 @@ export default function QuickLead({
           {copy.doneTitle}
         </div>
         <p className="mt-1.5 text-[0.95rem] text-ink-soft">{copy.doneBody}</p>
-        {receiptToken && offer !== "partner" && (
+        {receiptToken && !asksRequirement && (
           <LeadDetails receiptRef={refRef.current!} token={receiptToken} />
         )}
         <div className="mt-4 flex flex-col gap-2 sm:flex-row">
@@ -353,6 +380,8 @@ export default function QuickLead({
       aria-label={
         offer === "partner"
           ? t("Request a partner discussion", "पार्टनर चर्चा का अनुरोध करें")
+          : offer === "consult"
+          ? t("Request a call about an ELV design project", "ELV डिज़ाइन प्रोजेक्ट पर कॉल का अनुरोध")
           : offer === "demo"
           ? t("Request a demo", "डेमो का अनुरोध करें")
           : offer === "checklist"
@@ -392,7 +421,7 @@ export default function QuickLead({
             wrong for every visitor who is not enquiring about where they
             happen to be reading. */}
         <label htmlFor={`${cta}-location`}>
-          {offer === "partner" ? t("Operating city / region", "शहर / कार्यक्षेत्र") : t("City", "शहर")}
+          {offer === "partner" ? t("Operating city / region", "शहर / कार्यक्षेत्र") : offer === "consult" ? t("Project city / country", "प्रोजेक्ट का शहर / देश") : t("City", "शहर")}
           <input
             id={`${cta}-location`}
             name="location"
@@ -404,6 +433,8 @@ export default function QuickLead({
             placeholder={
               offer === "partner"
                 ? t("Operating city / region", "शहर / कार्यक्षेत्र")
+                : offer === "consult"
+                ? t("Project city / country", "प्रोजेक्ट का शहर / देश")
                 : cityHint
                 ? t(`City — e.g. ${cityHint}`, `शहर — जैसे ${cityHint}`)
                 : t("City", "शहर")
@@ -411,9 +442,11 @@ export default function QuickLead({
             className="field-input"
           />
         </label>
-        {offer === "partner" ? (
+        {asksRequirement ? (
           <label htmlFor={`${cta}-requirement`}>
-            {t("Integration / installation scope", "इंटीग्रेशन / इंस्टॉलेशन सेवाएँ")}
+            {offer === "consult"
+              ? t("The building", "इमारत")
+              : t("Integration / installation scope", "इंटीग्रेशन / इंस्टॉलेशन सेवाएँ")}
             <input
               id={`${cta}-requirement`}
               name="requirement"
@@ -422,7 +455,9 @@ export default function QuickLead({
               maxLength={600}
               aria-invalid={errorField === "requirement"}
               aria-describedby={errorField === "requirement" ? `${cta}-error` : undefined}
-              placeholder={t("Services or systems you support", "आपकी सेवाएँ या समर्थित सिस्टम")}
+              placeholder={offer === "consult"
+                ? t("Type, floor area, drawings you have", "प्रकार, क्षेत्रफल, आपके पास कौन-सी ड्रॉइंग हैं")
+                : t("Services or systems you support", "आपकी सेवाएँ या समर्थित सिस्टम")}
               className="field-input"
             />
           </label>

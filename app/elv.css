@@ -1,0 +1,188 @@
+/* Ai Alerto ELV consulting pages (/elv-consulting/*). Builds on home.css. */
+
+.home-2026.elv .elv-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--steel);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.home-2026.elv .elv-link:hover {
+  color: var(--steel-hover);
+}
+
+/* ---------------------------------------------------------- 3D sample model */
+.home-2026.elv .elv-demo {
+  margin: 40px 0 0;
+}
+.home-2026.elv .elv-demo__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #08111f;
+  border: 1px solid #1b2a44;
+}
+@media (max-width: 760px) {
+  .home-2026.elv .elv-demo__frame {
+    aspect-ratio: 10 / 16;
+  }
+}
+.home-2026.elv .elv-demo__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.home-2026.elv .elv-demo__poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #08111f;
+  cursor: pointer;
+}
+.home-2026.elv .elv-demo__poster img {
+  object-fit: cover;
+  object-position: center;
+}
+.home-2026.elv .elv-demo__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: #36e3b4;
+  color: #06231b;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s ease;
+}
+.home-2026.elv .elv-demo__poster:hover .elv-demo__play,
+.home-2026.elv .elv-demo__poster:focus-visible .elv-demo__play {
+  transform: translate(-50%, -50%) scale(1.04);
+}
+.home-2026.elv .elv-demo__poster:focus-visible {
+  outline: 3px solid #36e3b4;
+  outline-offset: -3px;
+}
+.home-2026.elv .elv-demo__cap {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.home-2026.elv .elv-demo__cap a {
+  color: var(--steel);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ------------------------------------------------------- image-detail table */
+.home-2026.elv .elv-table-wrap {
+  margin-top: 32px;
+  overflow-x: auto;
+}
+.home-2026.elv .elv-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+.home-2026.elv .elv-table th,
+.home-2026.elv .elv-table td {
+  padding: 13px 14px 13px 0;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.home-2026.elv .elv-table thead th {
+  border-top: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.home-2026.elv .elv-table tbody th {
+  font-weight: 700;
+  color: var(--ink);
+}
+.home-2026.elv .elv-table td {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------------------------------------------------------------- FAQ */
+.home-2026.elv .elv-faq {
+  margin-top: 32px;
+  border-top: 1px solid var(--rule);
+}
+.home-2026.elv .elv-faq details {
+  border-bottom: 1px solid var(--rule);
+}
+.home-2026.elv .elv-faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 20px 36px 20px 0;
+  position: relative;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.home-2026.elv .elv-faq summary::-webkit-details-marker {
+  display: none;
+}
+.home-2026.elv .elv-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--steel);
+}
+.home-2026.elv .elv-faq details[open] summary::after {
+  content: "–";
+}
+.home-2026.elv .elv-faq p {
+  margin: 0 0 22px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+/* ----------------------------------------------------------- book a call */
+.home-2026.elv .elv-contact {
+  margin-top: 22px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.home-2026.elv .elv-contact a {
+  color: var(--steel);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.home-2026.elv .elv-related {
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.home-2026.elv .elv-related .elv-link {
+  margin-top: 6px;
+}

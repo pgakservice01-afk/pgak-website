@@ -32,6 +32,7 @@ const groups = [
       ["/industrial-cctv", "Industrial CCTV analytics"],
       ["/face-recognition-attendance-system", "Face-recognition attendance"],
       ["/remote-cctv-monitoring", "Remote & multi-site viewing"],
+      ["/elv-consulting", "ELV design consulting"],
       ["/calculators", "Calculators for every feature"],
       ["/resources/evidence", "Recorded demonstrations"],
     ],

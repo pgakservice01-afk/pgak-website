@@ -5,6 +5,9 @@ import { CAPABILITIES } from "@/lib/capabilities";
 import { LOCATIONS, locationPath } from "@/lib/locations";
 import { CASE_STUDIES } from "@/lib/caseStudies";
 import { BUSINESS, SITE_URL } from "@/lib/seo";
+import { ELV_PAGES } from "@/lib/elv";
+
+const ELV_LINKS = Object.values(ELV_PAGES);
 
 /**
  * /llms.txt — the index an assistant reads when it wants to answer a question
@@ -102,6 +105,10 @@ ${link("/contact", "Contact", "Official business contact details.")}`);
 
 ${SOLUTIONS.map((s) => link(`/${s.slug}`, s.navLabel, s.description)).join("\n")}
 ${link("/solutions", "All solutions", "Full solution directory.")}`);
+
+  sections.push(`## ELV design consulting
+
+${ELV_LINKS.map((p) => link(p.path, p.breadcrumb, p.description)).join("\n")}`);
 
   sections.push(`## Capabilities
 

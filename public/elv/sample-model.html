@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sample building: 3D CCTV coverage model | Ai Alerto ELV consulting</title>
+<!--
+  Interactive CCTV coverage model of a MADE-UP building, embedded on
+  /elv-consulting and /elv-consulting/cctv-design. The building, cameras and
+  figures are invented for illustration and are not traced from any client
+  drawing. Every coverage figure is computed live from the wall layout and the
+  camera settings below; nothing is typed in.
+
+  URL options (for screenshots): ?layout=after  ?cam=C03  ?blind=0  ?debug=1
+-->
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#08111F;color:#E9EEF6;font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+#app{position:relative;width:100%;height:100%}
+#c{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+.panel{position:absolute;left:14px;top:14px;width:290px;max-width:calc(100% - 28px);background:rgba(12,23,41,.92);border:1px solid #1B2A44;border-radius:12px;padding:14px;backdrop-filter:blur(6px)}
+.kicker{margin:0 0 10px;font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#36E3B4}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#08111F;border-radius:9px;padding:4px}
+.seg button{background:none;border:0;color:#9FB0C8;padding:8px 4px;border-radius:7px;font:600 12.5px inherit;font-family:inherit;cursor:pointer}
+.seg button[aria-pressed="true"]{background:#075FC7;color:#fff}
+.tog{display:flex;align-items:center;gap:8px;margin:10px 0 0;color:#C9D4E5;font-size:13px;cursor:pointer;user-select:none}
+.tog input{accent-color:#E23646;width:15px;height:15px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 0}
+.stat{background:#08111F;border-radius:8px;padding:8px 8px 7px}
+.stat b{display:block;font-size:19px;line-height:1.1;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:3px;font-size:11px;line-height:1.3;color:#9FB0C8}
+.stat.r b{color:#FF6B78}.stat.a b{color:#F0AA32}.stat.g b{color:#36E3B4}
+.foot{margin:6px 0 0;font-size:11px;color:#7F93B2}
+.line{margin:8px 0 0;font-size:12px;color:#9FB0C8}
+.line b{color:#E9EEF6;font-weight:600}
+.sub{margin:12px 0 6px;font:600 10.5px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#7F93B2}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips button{border:1px solid #23395C;background:#0F1E35;color:#DCE5F2;border-radius:999px;padding:4px 9px;font:600 12px inherit;font-family:inherit;cursor:pointer}
+.chips button.added{border-color:#7A4A1C;color:#FFB877}
+.chips button[aria-pressed="true"]{background:#36E3B4;border-color:#36E3B4;color:#06231B}
+.chips button.all{background:none;border-style:dashed;color:#9FB0C8}
+.cam{position:absolute;right:14px;top:14px;width:270px;background:rgba(12,23,41,.92);border:1px solid #1B2A44;border-radius:12px;padding:14px;font-size:12.5px}
+.cam h2{margin:0 0 2px;font-size:15px}
+.cam .where{margin:0 0 10px;color:#9FB0C8;font-size:12px}
+.cam dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0}
+.cam dt{color:#9FB0C8}.cam dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.cam table{width:100%;border-collapse:collapse;margin-top:10px}
+.cam td{padding:4px 0;border-top:1px solid #1B2A44}
+.cam td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.cam i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
+.cam .warn{margin:10px 0 0;padding:7px 9px;border-radius:7px;background:rgba(155,89,255,.16);color:#D9C2FF;font-size:12px}
+.cam .ok{margin:10px 0 0;color:#9FB0C8;font-size:12px}
+.pip{position:absolute;border:2px solid #36E3B4;border-radius:10px;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.pip span{position:absolute;left:10px;top:8px;font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.1em;color:#36E3B4;text-shadow:0 1px 3px #000}
+.pip em{position:absolute;right:8px;bottom:7px;font:500 10.5px ui-monospace,Menlo,monospace;font-style:normal;background:rgba(8,17,31,.78);padding:2px 6px;border-radius:5px;color:#E9EEF6}
+.legend{position:absolute;left:14px;bottom:30px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:#DCE5F2;max-width:calc(100% - 28px);pointer-events:none;background:rgba(8,17,31,.85);padding:7px 11px;border-radius:9px}
+.legend span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.note{position:absolute;left:14px;right:14px;bottom:8px;text-shadow:0 1px 2px #08111F;margin:0;font-size:11px;color:#7F93B2;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-height:640px){.note{display:none}.legend{bottom:8px}}
+#err{position:absolute;left:0;right:0;top:0;margin:0;background:#400;color:#fff;font-size:11px;white-space:pre-wrap;z-index:9}
+@media (max-width:760px){
+  .panel{left:8px;top:8px;width:auto;right:8px;padding:10px}
+  .kicker{margin-bottom:6px;font-size:10px}
+  .stats{margin-top:7px;gap:4px}.stat{padding:5px 7px}.stat b{font-size:15px}.stat span{font-size:9.5px;margin-top:1px}
+  .legend .opt{display:none}
+  .line,.foot{display:none}
+  .seg button{padding:6px 4px}
+  .tog{margin-top:7px}
+  .sub{margin:8px 0 5px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .chips button{flex:none}
+  .cam{display:none}
+  .legend{bottom:26px;font-size:11px;gap:3px 10px;left:8px}
+  .note{left:8px;font-size:10px}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="c" aria-label="3D model of a sample building with CCTV cameras and their coverage. Drag to rotate, scroll to zoom."></canvas>
+  <div class="panel">
+    <p class="kicker">Sample building · CCTV coverage</p>
+    <div class="seg" role="group" aria-label="Camera layout">
+      <button type="button" data-layout="before" aria-pressed="true">Before review</button>
+      <button type="button" data-layout="after" aria-pressed="false">After review</button>
+    </div>
+    <label class="tog"><input type="checkbox" id="blind" checked> Show blind spots</label>
+    <div class="stats" id="stats"></div>
+    <p class="foot">Share of the area that needs cover. Grey rooms are out of scope.</p>
+    <p class="line" id="line"></p>
+    <p class="sub">Cameras · click one to see its view</p>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="cam" id="cam" hidden></div>
+  <div class="pip" id="pip" hidden><span id="pipt"></span><em id="pipe"></em></div>
+  <div class="legend" id="legend"></div>
+  <p class="note">Sample building made up for illustration, not a client project. Drag to rotate, scroll or pinch to zoom.</p>
+</div>
+<script src="vendor/three.min.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+<script>
+(function () {
+"use strict";
+var Q = new URLSearchParams(location.search);
+if (Q.get("debug")) {
+  window.addEventListener("error", function (e) {
+    var p = document.getElementById("err") || document.body.appendChild(Object.assign(document.createElement("pre"), { id: "err" }));
+    p.textContent += (e.message || e) + " @" + (e.lineno || "") + "\n";
+  });
+}
+
+/* ------------------------------------------------------------------ site */
+// Plan coordinates in metres: x runs east, z runs south. The site is 64 x 52 m.
+var SW = 64, SD = 52, CELL = 0.5, NX = SW / CELL, NZ = SD / CELL, PXM = 20;
+var WALL_H = 3.2;
+
+// Building 48 x 26 m: offices along the north side, a corridor, then the lobby
+// between offices, toilets and a plant room on the south side.
+var ROOMS = [
+  { n: "Office", x0: 4, z0: 4, x1: 14, z1: 15, k: "room" },
+  { n: "Office", x0: 14, z0: 4, x1: 22, z1: 15, k: "room" },
+  { n: "Meeting", x0: 22, z0: 4, x1: 30, z1: 15, k: "room" },
+  { n: "Comms", x0: 30, z0: 4, x1: 38, z1: 15, k: "req" },
+  { n: "Office", x0: 38, z0: 4, x1: 46, z1: 15, k: "room" },
+  { n: "Store", x0: 46, z0: 4, x1: 52, z1: 15, k: "req" },
+  { n: "Corridor", x0: 4, z0: 15, x1: 52, z1: 18, k: "req" },
+  { n: "Office", x0: 4, z0: 18, x1: 12, z1: 30, k: "room" },
+  { n: "Toilets", x0: 12, z0: 18, x1: 20, z1: 30, k: "privacy" },
+  { n: "Lobby", x0: 20, z0: 18, x1: 36, z1: 30, k: "req" },
+  { n: "Office", x0: 36, z0: 18, x1: 44, z1: 30, k: "room" },
+  { n: "Plant", x0: 44, z0: 18, x1: 52, z1: 30, k: "room" }
+];
+
+var walls = [];
+function W(x1, z1, x2, z2, t) { walls.push({ x1: x1, z1: z1, x2: x2, z2: z2, t: t || 0.15 }); }
+// outer walls, with the main entrance (south), and doors at both corridor ends
+W(4, 4, 52, 4, 0.3); W(4, 4, 4, 15.6, 0.3); W(4, 17.4, 4, 30, 0.3);
+W(52, 4, 52, 15.6, 0.3); W(52, 17.4, 52, 30, 0.3);
+W(4, 30, 26, 30, 0.3); W(30, 30, 52, 30, 0.3);
+// corridor north wall, with a door into each room
+[[4, 12], [13.2, 20], [21.2, 28], [29.2, 36], [37.2, 44], [45.2, 50], [51.2, 52]].forEach(function (s) { W(s[0], 15, s[1], 15); });
+[14, 22, 30, 38, 46].forEach(function (x) { W(x, 4, x, 15); });
+// corridor south wall; the lobby (x 20-36) is open to the corridor
+[[4, 10], [11.2, 13], [14.2, 20], [36, 37], [38.2, 45], [46.2, 52]].forEach(function (s) { W(s[0], 18, s[1], 18); });
+[12, 20, 36, 44].forEach(function (x) { W(x, 18, x, 30); });
+
+var COLS = [[25, 24], [31, 24]], COL_S = 0.7;
+var occ = walls.map(function (w) { return [w.x1, w.z1, w.x2, w.z2]; });
+COLS.forEach(function (c) {
+  var h = COL_S / 2, x = c[0], z = c[1];
+  occ.push([x - h, z - h, x + h, z - h], [x + h, z - h, x + h, z + h], [x + h, z + h, x - h, z + h], [x - h, z + h, x - h, z - h]);
+});
+
+function roomAt(x, z) {
+  for (var i = 0; i < ROOMS.length; i++) {
+    var r = ROOMS[i];
+    if (x > r.x0 && x < r.x1 && z > r.z0 && z < r.z1) return r;
+  }
+  return null;
+}
+function zoneAt(x, z) {
+  if (x > 4 && x < 52 && z > 4 && z < 30) { var r = roomAt(x, z); return r ? r.k : "wall"; }
+  if (x >= 3.85 && x <= 52.15 && z >= 3.85 && z <= 30.15) return "wall";
+  if (z > 30) return "req";
+  return "out";
+}
+
+/* --------------------------------------------------------------- cameras */
+// Every camera: 4 MP (2560 px wide), 90 degree horizontal lens.
+// yaw: 0 = facing east, 90 = facing south (plan degrees).
+var RES = 2560, HFOV = 90;
+var CAMS = [
+  { id: "C01", name: "Main entrance, outside", x: 28, z: 30.45, h: 3.0, yaw: 90 },
+  { id: "C02", name: "Lobby", x: 20.45, z: 29.55, h: 3.0, yaw: -37 },
+  { id: "C03", name: "Corridor, west end", x: 4.45, z: 16.5, h: 3.0, yaw: 0 },
+  { id: "C04", name: "Corridor, east end", x: 51.55, z: 16.5, h: 3.0, yaw: 180 },
+  { id: "C05", name: "Car park, west", x: 4.45, z: 30.45, h: 3.0, yaw: 45 },
+  { id: "C06", name: "Car park, east", x: 51.55, z: 30.45, h: 3.0, yaw: 135 },
+  { id: "C07", name: "Vehicle gate", x: 57, z: 40, h: 4.5, yaw: 90, pole: true },
+  { id: "C08", name: "Comms room", x: 30.45, z: 4.45, h: 3.0, yaw: 45 },
+  { id: "N1", name: "Store", x: 46.45, z: 4.45, h: 3.0, yaw: 45, added: true },
+  { id: "N2", name: "Car park, south-west", x: 1.2, z: 50.8, h: 4.5, yaw: -55, pole: true, added: true },
+  { id: "N3", name: "Driveway and gate approach", x: 63.4, z: 51.2, h: 4.5, yaw: -120, pole: true, added: true },
+  { id: "N4", name: "Lobby, north-east", x: 35.55, z: 18.45, h: 3.0, yaw: 140, added: true }
+];
+var BANDS = [
+  { k: "Identify", ppm: 500, c: "#E23646", use: "Face, plate" },
+  { k: "Recognise", ppm: 250, c: "#FF8A1F", use: "Known person" },
+  { k: "Observe", ppm: 125, c: "#F5C842", use: "Clothing, action" },
+  { k: "Detect", ppm: 62.5, c: "#10AA80", use: "Presence" }
+];
+var TANH = Math.tan(HFOV * Math.PI / 360);
+function reach(ppm) { return RES / (2 * TANH * ppm); }
+var RMAX = reach(62.5);
+
+function crosses(ax, az, bx, bz, s) {
+  var cx = s[0], cz = s[1], dx = s[2], dz = s[3];
+  var den = (bx - ax) * (dz - cz) - (bz - az) * (dx - cx);
+  if (Math.abs(den) < 1e-9) return false;
+  var t = ((cx - ax) * (dz - cz) - (cz - az) * (dx - cx)) / den;
+  var u = ((cx - ax) * (bz - az) - (cz - az) * (bx - ax)) / den;
+  return t > 1e-4 && t < 1 - 1e-4 && u >= 0 && u <= 1;
+}
+
+var ZONE = new Array(NX * NZ);
+for (var j = 0; j < NZ; j++) for (var i = 0; i < NX; i++) ZONE[j * NX + i] = zoneAt((i + 0.5) * CELL, (j + 0.5) * CELL);
+
+// For each camera: distance to every cell it can see (walls block the view), else -1.
+CAMS.forEach(function (c) {
+  var d = new Float32Array(NX * NZ).fill(-1), yaw = c.yaw * Math.PI / 180, half = HFOV * Math.PI / 360;
+  var i0 = Math.max(0, Math.floor((c.x - RMAX) / CELL)), i1 = Math.min(NX - 1, Math.ceil((c.x + RMAX) / CELL));
+  var j0 = Math.max(0, Math.floor((c.z - RMAX) / CELL)), j1 = Math.min(NZ - 1, Math.ceil((c.z + RMAX) / CELL));
+  for (var j = j0; j <= j1; j++) for (var i = i0; i <= i1; i++) {
+    var px = (i + 0.5) * CELL, pz = (j + 0.5) * CELL, dx = px - c.x, dz = pz - c.z, r = Math.hypot(dx, dz);
+    if (r > RMAX || r < 0.6) continue;
+    var a = Math.atan2(dz, dx) - yaw;
+    a = Math.atan2(Math.sin(a), Math.cos(a));
+    if (Math.abs(a) > half) continue;
+    var z = ZONE[j * NX + i];
+    if (z === "out" || z === "wall") continue;
+    var blocked = false;
+    for (var k = 0; k < occ.length; k++) if (crosses(c.x, c.z, px, pz, occ[k])) { blocked = true; break; }
+    if (!blocked) d[j * NX + i] = r;
+  }
+  c.dist = d;
+  c.seesPrivacy = false;
+  for (var n = 0; n < d.length; n++) if (d[n] >= 0 && ZONE[n] === "privacy") { c.seesPrivacy = true; break; }
+});
+
+/* ----------------------------------------------------------------- state */
+var state = {
+  layout: Q.get("layout") === "after" ? "after" : "before",
+  blind: Q.get("blind") !== "0",
+  sel: null
+};
+function active() { return CAMS.filter(function (c) { return state.layout === "after" || !c.added; }); }
+function masked(c) { return state.layout === "after" && c.seesPrivacy; }
+
+function coverage() {
+  var cams = active(), count = new Uint8Array(NX * NZ), priv = new Uint8Array(NX * NZ);
+  cams.forEach(function (c) {
+    for (var n = 0; n < c.dist.length; n++) {
+      if (c.dist[n] < 0) continue;
+      if (ZONE[n] === "privacy") { if (!masked(c)) priv[n] = 1; continue; }
+      count[n]++;
+    }
+  });
+  var tot = 0, one = 0, two = 0;
+  for (var n = 0; n < ZONE.length; n++) if (ZONE[n] === "req") { tot++; if (count[n] >= 1) one++; if (count[n] >= 2) two++; }
+  return { count: count, priv: priv, pct1: Math.round(100 * one / tot), pct2: Math.round(100 * two / tot), blind: Math.round(100 * (tot - one) / tot),
+    cams: cams.length, privCams: cams.filter(function (c) { return c.seesPrivacy && !masked(c); }).length,
+    maskedCams: cams.filter(masked).length };
+}
+
+/* ----------------------------------------------------------------- floor */
+var fc = document.createElement("canvas");
+fc.width = SW * PXM; fc.height = SD * PXM;
+var g = fc.getContext("2d");
+function rect(x0, z0, x1, z1, col) { g.fillStyle = col; g.fillRect(x0 * PXM, z0 * PXM, (x1 - x0) * PXM, (z1 - z0) * PXM); }
+function hatch(x0, z0, x1, z1, col) {
+  g.save(); g.beginPath(); g.rect(x0 * PXM, z0 * PXM, (x1 - x0) * PXM, (z1 - z0) * PXM); g.clip();
+  g.strokeStyle = col; g.lineWidth = 3;
+  for (var s = -SD * PXM; s < SW * PXM; s += 18) { g.beginPath(); g.moveTo(s, 0); g.lineTo(s + SD * PXM, SD * PXM); g.stroke(); }
+  g.restore();
+}
+function label(t, x, z, size, col, rot) {
+  g.save(); g.translate(x * PXM, z * PXM); if (rot) g.rotate(rot);
+  g.font = "600 " + size + "px Inter, system-ui, sans-serif"; g.fillStyle = col; g.textAlign = "center"; g.textBaseline = "middle";
+  g.fillText(t, 0, 0); g.restore();
+}
+function paintBase() {
+  rect(0, 0, SW, SD, "#D9E3D7");                 // verge outside the paved area
+  rect(0, 30, SW, SD, "#CBD3DE"); // paved yard, car park and driveway
+  rect(26, 30, 30, 34, "#E3E8EF");                // footpath to the entrance
+  ROOMS.forEach(function (r) {
+    rect(r.x0, r.z0, r.x1, r.z1, r.k === "room" ? "#E5EAF1" : r.k === "privacy" ? "#BCC5D1" : "#F4F7FB");
+    if (r.k === "privacy") hatch(r.x0, r.z0, r.x1, r.z1, "rgba(90,104,126,.35)");
+  });
+  // parking bays
+  g.strokeStyle = "rgba(255,255,255,.9)"; g.lineWidth = 2;
+  for (var x = 7; x <= 49.1; x += 2.5) {
+    g.beginPath(); g.moveTo(x * PXM, 34 * PXM); g.lineTo(x * PXM, 39 * PXM); g.stroke();
+    g.beginPath(); g.moveTo(x * PXM, 44 * PXM); g.lineTo(x * PXM, 49 * PXM); g.stroke();
+  }
+  g.beginPath(); g.moveTo(7 * PXM, 39 * PXM); g.lineTo(49.5 * PXM, 39 * PXM); g.moveTo(7 * PXM, 44 * PXM); g.lineTo(49.5 * PXM, 44 * PXM); g.stroke();
+}
+function paintLabels() {
+  ROOMS.forEach(function (r) {
+    if (r.n === "Corridor") return;
+    var t = r.k === "privacy" ? "Toilets" : r.n;
+    label(t, (r.x0 + r.x1) / 2 + 0.8, (r.z0 + r.z1) / 2 + (r.n === "Lobby" ? 4 : 0), 19, r.k === "room" ? "#7D8BA0" : "#4E5E76");
+  });
+  label("Car park", 28, 41.5, 30, "#5B6B82");
+  label("Vehicle gate", 57, 50.7, 20, "#5B6B82");
+}
+function paint() {
+  var cv = coverage();
+  paintBase();
+  var sel = state.sel, s = CELL * PXM;
+  for (var n = 0; n < ZONE.length; n++) {
+    var z = ZONE[n], i = n % NX, j = (n / NX) | 0, col = null;
+    if (sel) {
+      var d = sel.dist[n];
+      if (d >= 0 && !(z === "privacy" && masked(sel))) {
+        if (z === "privacy") col = "rgba(155,89,255,.62)";
+        else {
+          var ppm = RES / (2 * TANH * d);
+          col = ppm >= 500 ? "rgba(226,54,70,.62)" : ppm >= 250 ? "rgba(255,138,31,.58)" : ppm >= 125 ? "rgba(245,200,66,.55)" : "rgba(16,170,128,.5)";
+        }
+      }
+    } else if (z === "req") {
+      var k = cv.count[n];
+      col = k >= 2 ? "rgba(16,170,128,.5)" : k === 1 ? "rgba(240,170,50,.55)" : state.blind ? "rgba(226,54,70,.6)" : null;
+    } else if (z === "privacy" && cv.priv[n]) col = "rgba(155,89,255,.62)";
+    if (col) { g.fillStyle = col; g.fillRect(i * s, j * s, s, s); }
+  }
+  paintLabels();
+  floorTex.needsUpdate = true;
+  return cv;
+}
+
+/* ---------------------------------------------------------------- three */
+var canvas = document.getElementById("c");
+var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.setClearColor(0x08111f, 1);
+var scene = new THREE.Scene();
+var camera = new THREE.PerspectiveCamera(38, 1, 0.5, 600);
+var controls = new THREE.OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.dampingFactor = 0.08;
+controls.maxPolarAngle = 1.32; controls.minDistance = 14; controls.maxDistance = 190;
+controls.screenSpacePanning = false;
+
+function P(x, z, y) { return new THREE.Vector3(x - SW / 2, y || 0, z - SD / 2); }
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a96a8, 0.85));
+var sun = new THREE.DirectionalLight(0xffffff, 0.55); sun.position.set(-40, 80, 30); scene.add(sun);
+
+var floorTex = new THREE.CanvasTexture(fc);
+floorTex.encoding = THREE.sRGBEncoding;
+floorTex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+var floor = new THREE.Mesh(new THREE.PlaneGeometry(SW, SD), new THREE.MeshBasicMaterial({ map: floorTex }));
+floor.rotation.x = -Math.PI / 2; scene.add(floor);
+var base = new THREE.Mesh(new THREE.BoxGeometry(SW + 0.6, 0.6, SD + 0.6), new THREE.MeshLambertMaterial({ color: 0x1b2a44 }));
+base.position.y = -0.31; scene.add(base);
+
+var wallMat = new THREE.MeshLambertMaterial({ color: 0xf6f8fc });
+var edgeMat = new THREE.LineBasicMaterial({ color: 0x9fb0c8, transparent: true, opacity: 0.55 });
+function box(w, h, d, mat, x, z, y, rot, edges) {
+  var geo = new THREE.BoxGeometry(w, h, d), m = new THREE.Mesh(geo, mat);
+  m.position.copy(P(x, z, (y || 0) + h / 2)); m.rotation.y = rot || 0; scene.add(m);
+  if (edges) { var e = new THREE.LineSegments(new THREE.EdgesGeometry(geo), edgeMat); e.position.copy(m.position); e.rotation.copy(m.rotation); scene.add(e); }
+  return m;
+}
+walls.forEach(function (w) {
+  var len = Math.hypot(w.x2 - w.x1, w.z2 - w.z1) + w.t;
+  box(len, WALL_H, w.t, wallMat, (w.x1 + w.x2) / 2, (w.z1 + w.z2) / 2, 0, -Math.atan2(w.z2 - w.z1, w.x2 - w.x1), true);
+});
+COLS.forEach(function (c) { box(COL_S, WALL_H, COL_S, wallMat, c[0], c[1], 0, 0, true); });
+box(8, 1.05, 1, new THREE.MeshLambertMaterial({ color: 0xc9d4e5 }), 28, 21.5, 0, 0, true); // reception desk (low, does not block views)
+
+// parked cars, a car on the driveway and a few people, for scale
+var carCols = [0x1f3d63, 0x2d7bff, 0xd7dde6, 0x39424e, 0xb8c2cf, 0x1b2a44, 0x8c1d2b, 0xf2f4f7];
+function car(x, z, rot, ci) {
+  var body = new THREE.MeshLambertMaterial({ color: carCols[ci % carCols.length] });
+  box(1.8, 0.8, 4.3, body, x, z, 0.2, rot);
+  box(1.6, 0.6, 2.2, new THREE.MeshLambertMaterial({ color: 0x223047 }), x, z, 1.0, rot);
+}
+var filled = [0, 1, 3, 4, 5, 8, 9, 11, 12, 14, 15];
+filled.forEach(function (b, n) { car(8.25 + b * 2.5, 36.5, 0, n); });
+[1, 2, 4, 6, 7, 10, 13, 16].forEach(function (b, n) { car(8.25 + b * 2.5, 46.5, 0, n + 3); });
+car(57, 35, 0, 1);
+var personCols = [0xff8a1f, 0x2d7bff, 0x10aa80, 0xf5c842, 0xe23646, 0x9b59ff];
+[[24, 27], [33, 21.5], [28.5, 25.5], [10, 16.3], [44, 16.8], [18, 41.5], [38, 40.8], [28, 32.5], [56, 46], [49, 10], [34, 9]].forEach(function (p, n) {
+  var m = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 1.35, 12), new THREE.MeshLambertMaterial({ color: personCols[n % personCols.length] }));
+  m.position.copy(P(p[0], p[1], 0.68)); scene.add(m);
+  var hd = new THREE.Mesh(new THREE.SphereGeometry(0.22, 14, 10), new THREE.MeshLambertMaterial({ color: 0xf1d3b8 }));
+  hd.position.copy(P(p[0], p[1], 1.55)); scene.add(hd);
+});
+// site fence (does not block views), with the vehicle gate barrier
+(function fence() {
+  var pts = [], post = new THREE.MeshLambertMaterial({ color: 0x6f7f96 });
+  var run = [[0, 0, SW, 0], [SW, 0, SW, SD], [0, 0, 0, SD], [0, SD, 54, SD]];
+  run.forEach(function (r) {
+    var len = Math.hypot(r[2] - r[0], r[3] - r[1]), n = Math.ceil(len / 4);
+    for (var i = 0; i <= n; i++) { var x = r[0] + (r[2] - r[0]) * i / n, z = r[1] + (r[3] - r[1]) * i / n; box(0.08, 1.8, 0.08, post, x, z); }
+    [0.9, 1.75].forEach(function (y) { pts.push(P(r[0], r[1], y), P(r[2], r[3], y)); });
+  });
+  scene.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: 0x8c9bb0 })));
+  box(0.25, 1.1, 0.25, new THREE.MeshLambertMaterial({ color: 0x39424e }), 54.3, SD - 0.2);
+  box(5.4, 0.12, 0.12, new THREE.MeshLambertMaterial({ color: 0xe23646 }), 57.1, SD - 0.2, 1.0);
+})();
+
+// camera markers and labels
+function tag(text, bg) {
+  var cv = document.createElement("canvas"); cv.width = 128; cv.height = 56;
+  var x = cv.getContext("2d");
+  x.fillStyle = bg; x.beginPath();
+  if (x.roundRect) x.roundRect(4, 6, 120, 44, 12); else x.rect(4, 6, 120, 44);
+  x.fill();
+  x.fillStyle = bg === "#36E3B4" ? "#06231B" : "#ffffff"; x.font = "700 30px Inter, system-ui, sans-serif"; x.textAlign = "center"; x.textBaseline = "middle";
+  x.fillText(text, 64, 29);
+  var t = new THREE.CanvasTexture(cv); t.encoding = THREE.sRGBEncoding; return t;
+}
+var hits = [];
+var bodyMat = new THREE.MeshLambertMaterial({ color: 0x14243c });
+var ringGeo = new THREE.RingGeometry(0.9, 1.25, 40);
+CAMS.forEach(function (c) {
+  var grp = new THREE.Group(), yaw = -c.yaw * Math.PI / 180;
+  if (c.pole) {
+    var pole = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.11, c.h, 10), new THREE.MeshLambertMaterial({ color: 0x6f7f96 }));
+    pole.position.copy(P(c.x, c.z, c.h / 2)); grp.add(pole);
+  }
+  var b = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.3, 0.32), bodyMat);
+  b.position.copy(P(c.x, c.z, c.h)); b.rotation.y = yaw; grp.add(b);
+  c.texN = tag(c.id, c.added ? "#E5781A" : "#075FC7"); c.texS = tag(c.id, "#36E3B4");
+  var sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: c.texN, depthTest: false, transparent: true }));
+  sp.scale.set(2.3, 1.0, 1); sp.position.copy(P(c.x, c.z, c.h + 1.25)); sp.renderOrder = 5; grp.add(sp);
+  var ring = new THREE.Mesh(ringGeo, new THREE.MeshBasicMaterial({ color: 0x36e3b4, side: THREE.DoubleSide }));
+  ring.rotation.x = -Math.PI / 2; ring.position.copy(P(c.x, c.z, 0.04)); ring.visible = false; grp.add(ring);
+  var hit = new THREE.Mesh(new THREE.SphereGeometry(1.5, 8, 6), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }));
+  hit.position.copy(P(c.x, c.z, c.h + 0.6)); hit.userData.cam = c; sp.userData.cam = c; grp.add(hit);
+  hits.push(hit, sp);
+  c.grp = grp; c.sprite = sp; c.ring = ring; c.body = b;
+  scene.add(grp);
+});
+
+/* -------------------------------------------------------------------- UI */
+var $ = function (id) { return document.getElementById(id); };
+function renderUI(cv) {
+  document.querySelectorAll(".seg button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.layout === state.layout)); });
+  $("blind").checked = state.blind;
+  $("stats").innerHTML =
+    '<div class="stat g"><b>' + cv.pct1 + '%</b><span>seen by 1+ cameras</span></div>' +
+    '<div class="stat a"><b>' + cv.pct2 + '%</b><span>seen by 2+ cameras</span></div>' +
+    '<div class="stat r"><b>' + cv.blind + '%</b><span>blind</span></div>';
+  $("line").innerHTML = "<b>" + cv.cams + " cameras</b> · " +
+    (cv.privCams ? cv.privCams + (cv.privCams === 1 ? " camera sees" : " cameras see") + " into the toilets" :
+      cv.maskedCams ? "privacy mask set on " + cv.maskedCams + (cv.maskedCams === 1 ? " camera" : " cameras") : "no views into the toilets") +
+    "";
+  $("chips").innerHTML = active().map(function (c) {
+    return '<button type="button" data-cam="' + c.id + '" class="' + (c.added ? "added" : "") + '" aria-pressed="' + (state.sel === c) + '">' + c.id + "</button>";
+  }).join("") + (state.sel ? '<button type="button" class="all" data-cam="">All</button>' : "");
+  CAMS.forEach(function (c) {
+    var on = state.layout === "after" || !c.added;
+    c.grp.visible = on;
+    c.sprite.material.map = state.sel === c ? c.texS : c.texN; c.sprite.material.needsUpdate = true;
+    c.ring.visible = state.sel === c;
+  });
+  var sel = state.sel, L = $("legend");
+  if (sel) {
+    L.innerHTML = BANDS.map(function (b) { return '<span><i style="background:' + b.c + '"></i>' + b.k + " · " + b.ppm + " px/m</span>"; }).join("") +
+      (sel.seesPrivacy && !masked(sel) ? '<span><i style="background:#9B59FF"></i>Into a privacy zone</span>' : "");
+    var rows = BANDS.map(function (b) { return '<tr><td><i style="background:' + b.c + '"></i>' + b.k + ' <span style="color:#7F93B2">· ' + b.use + "</span></td><td>" + reach(b.ppm).toFixed(1) + " m</td></tr>"; }).join("");
+    $("cam").innerHTML = "<h2>" + sel.id + (sel.added ? ' <span style="color:#FFB877;font-size:12px;font-weight:600">added after review</span>' : "") + '</h2><p class="where">' + sel.name + "</p>" +
+      "<dl><dt>Resolution</dt><dd>4 MP, 2560 × 1440</dd><dt>Lens</dt><dd>90° horizontal</dd><dt>Mounting height</dt><dd>" + sel.h.toFixed(1) + " m" + (sel.pole ? " on a pole" : "") + "</dd></dl>" +
+      '<table><tr><td style="color:#7F93B2;border:0">Image detail</td><td style="color:#7F93B2;border:0">Reach</td></tr>' + rows + "</table>" +
+      (sel.seesPrivacy ? (masked(sel) ? '<p class="ok">Sees into the toilets through the door: privacy mask set.</p>' : '<p class="warn">Sees into the toilets through the door. Needs a privacy mask or a new angle.</p>') : '<p class="ok">No views into privacy zones.</p>');
+    $("cam").hidden = false;
+    $("pipt").textContent = "CAMERA VIEW · " + sel.id;
+    $("pipe").textContent = "4 MP · 90° · " + sel.h.toFixed(1) + " m";
+  } else {
+    L.innerHTML = (state.blind ? '<span><i style="background:#E23646"></i>Blind</span>' : "") +
+      '<span><i style="background:#F0AA32"></i>One camera</span><span><i style="background:#10AA80"></i>Two or more</span>' +
+      '<span class="opt"><i style="background:#BCC5D1"></i>Privacy zone</span>' + (cv.privCams ? '<span><i style="background:#9B59FF"></i>Privacy zone in view</span>' : "") +
+      '<span class="opt"><i style="background:#E5EAF1;border:1px solid #9FB0C8"></i>Not in scope</span>';
+    $("cam").hidden = true;
+  }
+  $("pip").hidden = !sel;
+  layoutPip();
+}
+function update() { renderUI(paint()); }
+function select(c) {
+  state.sel = c && state.sel !== c ? c : null;
+  update();
+}
+document.querySelectorAll(".seg button").forEach(function (b) {
+  b.addEventListener("click", function () {
+    state.layout = b.dataset.layout;
+    if (state.sel && state.sel.added && state.layout === "before") state.sel = null;
+    update();
+  });
+});
+$("blind").addEventListener("change", function (e) { state.blind = e.target.checked; update(); });
+$("chips").addEventListener("click", function (e) {
+  var b = e.target.closest("button"); if (!b) return;
+  var c = CAMS.find(function (x) { return x.id === b.dataset.cam; });
+  state.sel = c || null; update();
+});
+var ray = new THREE.Raycaster(), down = null;
+canvas.addEventListener("pointerdown", function (e) { down = [e.clientX, e.clientY]; });
+canvas.addEventListener("pointerup", function (e) {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  var r = canvas.getBoundingClientRect();
+  ray.setFromCamera({ x: (e.clientX - r.left) / r.width * 2 - 1, y: -(e.clientY - r.top) / r.height * 2 + 1 }, camera);
+  var hit = ray.intersectObjects(hits.filter(function (h) { return h.parent.visible; }), false)[0];
+  if (hit) select(hit.object.userData.cam);
+});
+
+/* ------------------------------------------------------- camera view (PiP) */
+var pipCam = new THREE.PerspectiveCamera(2 * Math.atan(TANH * 9 / 16) * 180 / Math.PI, 16 / 9, 0.1, 300);
+var pip = { x: 0, y: 0, w: 0, h: 0 };
+function layoutPip() {
+  var w = canvas.clientWidth, h = canvas.clientHeight;
+  pip.w = Math.round(Math.max(w < 500 ? 150 : 170, Math.min(w * (w < 500 ? 0.46 : 0.34), 420))); pip.h = Math.round(pip.w * 9 / 16);
+  var narrow = w < 760;
+  pip.x = w - pip.w - (narrow ? 8 : 14);
+  pip.y = narrow ? h - pip.h - 64 : h - pip.h - 40;
+  var el = $("pip");
+  el.style.left = pip.x + "px"; el.style.top = pip.y + "px"; el.style.width = pip.w + "px"; el.style.height = pip.h + "px";
+}
+
+/* ----------------------------------------------------------------- frame */
+function fit() {
+  var w = canvas.clientWidth, h = canvas.clientHeight, aspect = w / h;
+  renderer.setSize(w, h, false);
+  camera.aspect = aspect; camera.updateProjectionMatrix();
+  layoutPip();
+  return aspect;
+}
+function home() {
+  var aspect = fit(), k = Math.max(1, 1.75 / aspect);
+  var narrow = canvas.clientWidth < 760;
+  var tx = narrow ? 32 : 29.5, tz = narrow ? 18.5 : 31.5;
+  controls.target.copy(P(tx, tz, 0));
+  camera.position.copy(P(tx - 38 * k, tz + 70 * k, 76 * k));
+  controls.update();
+}
+window.addEventListener("resize", fit);
+
+function frame() {
+  requestAnimationFrame(frame);
+  controls.update();
+  var w = canvas.clientWidth, h = canvas.clientHeight;
+  renderer.setScissorTest(false);
+  renderer.setViewport(0, 0, w, h);
+  renderer.render(scene, camera);
+  var c = state.sel;
+  if (c) {
+    var yaw = c.yaw * Math.PI / 180;
+    pipCam.position.copy(P(c.x + Math.cos(yaw) * 0.35, c.z + Math.sin(yaw) * 0.35, c.h));
+    pipCam.lookAt(P(c.x + Math.cos(yaw) * 9, c.z + Math.sin(yaw) * 9, 0));
+    c.grp.visible = false;
+    var y = h - pip.y - pip.h;
+    renderer.setScissorTest(true);
+    renderer.setViewport(pip.x, y, pip.w, pip.h);
+    renderer.setScissor(pip.x, y, pip.w, pip.h);
+    renderer.render(scene, pipCam);
+    c.grp.visible = true;
+  }
+}
+
+var pre = Q.get("cam");
+if (pre) state.sel = CAMS.find(function (c) { return c.id === pre && (state.layout === "after" || !c.added); }) || null;
+home();
+update();
+frame();
+})();
+</script>
+</body>
+</html>

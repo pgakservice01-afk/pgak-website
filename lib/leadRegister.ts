@@ -67,6 +67,7 @@ export type RegisterResult = {
 
 const CATEGORY_BY_FORM: Record<string, string> = {
   partner_request: "Dealer",
+  consult_request: "ELV consulting",
   checklist_request: "Checklist",
   quick_checklist_request: "Checklist",
 };

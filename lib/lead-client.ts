@@ -186,6 +186,8 @@ export async function submitLead(
           trackConversion("pricing_request", { form_name: opts.formName });
         else if (opts.formName === "demo_request")
           trackConversion("demo_request", { form_name: opts.formName });
+        else if (opts.formName === "consult_request")
+          trackConversion("consult_request", { form_name: opts.formName });
         else
           trackConversion("assessment_request", { form_name: opts.formName });
         if (!isPartner) trackLead(opts.formName, {
