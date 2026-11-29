@@ -7,50 +7,49 @@ excerpt: "Lost an item or faced an incident at a hotel? Here is how to ask for C
 metaDescription: "Can a hotel share its CCTV footage with a guest in India? Learn who decides, how to ask quickly, why footage gets overwritten and when to go to the police."
 readTime: 5
 image: "/insights/covers/can-hotel-give-cctv-footage-india.webp"
+imageCaption: "Illustrative hotel cover, not a PGAK installation, recorded incident or evidence of a particular hotel policy."
 faqs:
   - q: "Can a hotel give CCTV footage to a guest?"
-    a: "A hotel may show or share footage at its own discretion, but it is not usually bound to hand it to a guest on request. Footage also shows other guests, so many hotels release it only to the police or on a court order. Ask in writing and ask them to preserve it."
+    a: "Ask the hotel's authorised contact about availability, preservation and its request process. This guide does not determine a guest's legal entitlement or the hotel's disclosure duties. A disputed request may require advice about the facts and applicable law."
   - q: "How long do hotels keep CCTV footage in India?"
-    a: "There is no single period that we could confirm for every hotel. It depends on disk size, camera count and the hotel's own settings, and some local police directions ask for a set period. Assume footage can be overwritten within weeks and ask for it to be saved at once."
+    a: "There is no retention period established by this guide for a particular hotel. Ask the operator to check the actual recording, storage and overwrite settings for the required channel and time. Request preservation promptly and confirm any applicable local requirement separately."
   - q: "What should I do first if something happened at a hotel?"
-    a: "Tell the hotel manager in writing, note the camera area and the exact time, and ask them to preserve the footage. If a crime or theft is involved, file a complaint with the police, who can ask the hotel to hand over the recording."
+    a: "Record the relevant date, time window and area, then ask the authorised hotel contact in writing to check availability and preserve the footage. Report suspected crime to the appropriate authority. Ask for acknowledgement; neither a request nor a complaint confirms that material has been preserved."
 ---
 
 ## You need the footage, and the clock is running
 
 A guest loses a laptop from a hotel room corridor. A family says a bag was taken from the lobby. A traveller wants to know who entered a locker room. The first thought is the same: "The hotel must have it on CCTV."
 
-Often it does. But the footage may not stay for long, and the hotel may not hand it to you directly. This guide explains who decides, what to ask for and in what order.
+Whether usable footage exists depends on camera coverage, recording and retention at that hotel. Ask promptly about availability and preservation. This guide helps structure that request; it does not determine a guest's legal entitlement to a copy.
 
 ## Who decides what happens to hotel footage
 
-The hotel runs the cameras, so the hotel controls the recorder. In most cases, it is the hotel's decision whether to show a clip to a guest. There is no simple rule we could confirm that forces a private hotel to give a copy to any guest who asks.
+Ask the hotel's authorised manager or security contact who handles CCTV requests and which process applies. Request confirmation of the relevant camera and time window, whether footage is available, and whether it has been preserved.
 
-There is also a privacy side. A lobby clip shows many people, not only you. That is why many hotels will release footage to the police or to a court, and are careful about giving it to an individual. This is a general explanation, not legal advice. For a serious matter, speak to a lawyer.
+A clip can contain information about other people. Viewing, exporting, redaction or disclosure may need separate review. Do not treat possession of a room booking, control of the recorder or a general website article as a decision about legal access. For a disputed request, obtain advice about the facts and applicable law.
 
 ## Footage can be overwritten quickly
 
-A CCTV recorder stores video on a disk. When the disk fills, the newest video replaces the oldest. How long that takes depends on the number of cameras, the video quality and the disk size. Our guide on [how many days of CCTV storage you actually get](/insights/cctv-storage-how-many-days) shows how to work it out.
+Retention depends on the actual storage system, recording schedule, quality settings and overwrite policy. A system configured for loop recording can replace older material when capacity is used; a different configuration or fault may stop recording instead. The [storage guide](/insights/cctv-storage-how-many-days) explains the factors to check.
 
-News reports on Indian cases show the same pattern. In one Delhi case, hotel staff told police that footage was automatically erased after a month. We could not confirm a fixed period that applies to every hotel, so assume the clip may be gone within weeks.
-
-Some local police have given directions to hotels and similar places on keeping footage. Check the rules of your city or district. Do not assume that one number applies everywhere.
+Do not assume that footage exists or remains available for a fixed number of days. Ask the authorised operator to check the relevant channel and time window, preserve available material through the approved process, and acknowledge what was preserved or unavailable. Confirm any applicable local retention requirements separately; an anecdote about another hotel does not establish this hotel's settings or obligations.
 
 ## What to do in the first hour
 
-Speed matters more than anything else. Do these in order:
+Make a prompt, specific preservation request:
 
 1. **Note the facts.** Write down the date, the exact time window, the floor or area, and what is missing or what happened.
 2. **Speak to the manager or security head.** Ask them to preserve the footage for that window. Say "preserve", not only "show".
 3. **Put it in writing.** Send an email or a letter the same day. Keep a copy, and note the name of the person you spoke to.
 4. **Ask what cameras cover the area.** Do not argue about the footage on the spot. A calm, specific request works better.
-5. **Report to the police if a crime is involved.** A theft, assault or harassment case should go to the police, who can formally ask the hotel for the recording.
+5. **Report suspected crime to the appropriate authority.** Provide the facts and the requested camera/time window. The authority determines the applicable process; making a complaint does not itself confirm that footage exists or has been preserved.
 
 ## Why the police route matters
 
-If you only ask the hotel, the hotel may say no, or may say the footage is gone. If you file a complaint, the police can ask the hotel to produce and hand over the recording. For use in a case, the way the copy is made and kept also matters. Our post on [CCTV footage as evidence in India](/insights/cctv-footage-legal-evidence-india) explains why the original and a record of how it was copied should be kept.
+A request from a guest and a formal production process are different. [Section 94 of the Bharatiya Nagarik Suraksha Sanhita, 2023](https://bprd.mha.gov.in/uploads/pdf/Final_BNSS.pdf) describes summons by a court or a written order by an officer in charge of a police station when material is considered necessary or desirable for specified proceedings. Its application depends on the circumstances; it does not mean every complaint automatically obtains a clip.
 
-In a case before the Chandigarh courts, the court directed the police to preserve the CCTV footage of a hotel for a particular period. Courts can order preservation, which is another reason to involve the police early instead of waiting.
+Ask the appropriate authority or a qualified adviser about the route for a particular matter. Preserve the original recording and the record of any authorised export. The guide on [CCTV footage as evidence](/insights/cctv-footage-legal-evidence-india) sets out questions to discuss; a marketing article cannot certify admissibility.
 
 ## What a hotel can do better
 
@@ -59,10 +58,10 @@ If you run a hotel or guest house, this question will come to you. Prepare befor
 - decide how many days of footage you keep, and know why,
 - write a short policy on who may view or export footage,
 - keep a log of every export, with the date, the person and the reason,
-- check every camera regularly, so a "no footage" answer is never the result of a dead camera,
+- check recording and playback for required cameras, log gaps and assign corrective actions; a routine check cannot guarantee that footage will always exist,
 - place signs where cameras operate, as explained in [CCTV signage in India](/insights/cctv-signage-requirements-india).
 
-A hotel that can answer within a day, with a clear process, builds trust with guests and with the police. Our post on [hotel security and staff attendance](/insights/hotel-security-and-staff-attendance) covers other basics for hospitality sites.
+Set an acknowledgement and review target that the responsible team can meet, then record the actual response and unresolved questions. Do not promise an export before availability and authority have been checked. Our post on [hotel security and staff attendance](/insights/hotel-security-and-staff-attendance) covers other basics for hospitality sites.
 
 ## What guests should not do
 
@@ -72,14 +71,14 @@ Do not ask staff to let you take photos of the monitor with your phone without p
 
 ### Can a hotel give CCTV footage to a guest?
 
-A hotel may show or share footage at its own discretion, but it is not usually bound to hand it to a guest on request. Footage also shows other guests, so many hotels release it only to the police or on a court order. Ask in writing and ask them to preserve it.
+Ask the hotel's authorised contact about availability, preservation and its request process. This guide does not determine a guest's legal entitlement or the hotel's disclosure duties. A disputed request may require advice about the facts and applicable law.
 
 ### How long do hotels keep CCTV footage in India?
 
-There is no single period that we could confirm for every hotel. It depends on disk size, camera count and the hotel's own settings, and some local police directions ask for a set period. Assume footage can be overwritten within weeks and ask for it to be saved at once.
+There is no retention period established by this guide for a particular hotel. Ask the operator to check the actual recording, storage and overwrite settings for the required channel and time. Request preservation promptly and confirm any applicable local requirement separately.
 
 ### What should I do first if something happened at a hotel?
 
-Tell the hotel manager in writing, note the camera area and the exact time, and ask them to preserve the footage. If a crime or theft is involved, file a complaint with the police, who can ask the hotel to hand over the recording.
+Record the relevant date, time window and area, then ask the authorised hotel contact in writing to check availability and preserve the footage. Report suspected crime to the appropriate authority. Ask for acknowledgement; neither a request nor a complaint confirms that material has been preserved.
 
 [Ask for a free feasibility check](#dealer).

@@ -7,26 +7,27 @@ excerpt: "Rules on school bus cameras differ by state. Here is how to check your
 metaDescription: "Planning a CCTV camera for a school bus in India? Check the state rule, camera positions, storage, power, vibration and who reviews footage before you buy."
 readTime: 5
 image: "/insights/covers/cctv-for-school-bus-india-what-to-check.webp"
+imageCaption: "Editorial illustration, not a PGAK bus installation, compliance certificate or performance test."
 faqs:
   - q: "Is CCTV compulsory in school buses in India?"
-    a: "It depends on the state and the type of vehicle. Some states have issued orders for cameras in school vehicles, and CBSE guidelines have also called for them. There is no single rule we could confirm for every state, so check the current order from your transport department."
+    a: "Check the current requirements with the relevant transport authority and school board for the vehicle, permit and school. CBSE Circular 8/2017 is a historical reference; it does not by itself settle all current requirements for every bus."
   - q: "How many cameras does a school bus need?"
-    a: "It depends on the rule and the bus. A common layout covers the front door and the aisle, plus the rear. Some state orders name the positions, so use those first, then add cameras only where the view has a gap."
+    a: "Camera count follows the applicable requirements and the views the school needs to review. Check the door, aisle and other required areas against the actual seating and obstructions; a suggested layout is not a universal rule."
   - q: "What makes school bus CCTV stop working?"
     a: "Vibration, heat, loose wiring, a failing memory card and cut power are common causes. A system that looks fine on the first day can fail silently later. Plan a regular check that confirms each camera is recording."
 ---
 
 ## A bus is not a small building
 
-A school bus moves, shakes, heats up in summer and loses power when the engine stops. Parents want to know their children are safe. The school wants a record if something goes wrong. Cameras help with both, but only if they keep working on the road.
+A school bus exposes cameras and recorders to movement, vibration and changing light. Power while parked depends on the installed supply and shutdown configuration. Define what should be recorded on each route and what the school will do when a required view or recording is unavailable. CCTV supports review; it does not by itself establish passenger safety.
 
 This guide covers how to find the rule that applies to you, what to check when you choose a system, and how to keep it working.
 
 ## Step 1: Find the rule for your state
 
-Requirements differ. After a fatal school bus accident in Uttar Pradesh, CBSE guidelines issued in 2017 called for CCTV, GPS and speed governors on school buses. Uttar Pradesh later issued its own order for cameras in school vehicles. A 2022 report said Telangana expected cameras at the front and rear of the bus with a digital video recorder. Kerala made cameras mandatory for certain contract carriages from April 2025, with video recording and night visibility.
+One historical reference is [CBSE Circular 8/2017 dated 23 February 2017](https://www.cbse.gov.in/NEWSITE_OLD/circulars/2017/Transport%20Circular%20dated%2023.02.2017.pdf). Its Annexure I, paragraph 2(g), calls for GPS and CCTV arrangements in school buses and keeping them working. That dated circular is not a complete statement of every current transport requirement.
 
-We could not find one national standard, and some of these sources are old. So do not rely on a list like this one. Ask the state transport department, the school board and the regional transport office for the current order. Write down the order number and what it says about camera positions, recording and storage. The Ministry of Road Transport and Highways has also published a [specification document for CCTV](https://morth.nic.in/sites/default/files/Detailed_Specification_Document_for_CCTV.pdf), which is worth reading if your vehicle category falls under it.
+Before procurement, ask the relevant transport authority and school board to confirm the current requirements for the particular vehicle, permit and school. Keep the applicable order, date, scope and any amendments with the specification. Record required views, recording, retention, access and maintenance responsibilities. Do not use a general article or an undated technical specification as a compliance certificate.
 
 ## Step 2: Decide what the cameras need to see
 
@@ -41,7 +42,7 @@ Typical positions are one camera facing down the aisle from the front, one at th
 
 ## Step 3: Check the hardware for a moving vehicle
 
-Home-grade cameras are not made for buses. Ask the supplier about:
+Ask for the exact camera, recorder, mounting and power specifications for the intended vehicle installation. A home or outdoor marketing label alone does not establish suitability for vibration, temperature or vehicle power conditions. [Axis explains these onboard design considerations](https://whitepapers.axis.com/en-us/onboard-cameras); its product specifications are examples, not evidence that PGAK supplies or has tested the same equipment. Ask the supplier about:
 
 1. **Power.** Buses run on vehicle power, which can dip and spike. Ask how the recorder handles engine start and how it shuts down safely.
 2. **Vibration and heat.** The recorder should be fixed so it does not shake loose, and kept away from direct sun.
@@ -62,23 +63,25 @@ Children are in the picture, so keep access narrow and keep a log. Our post on [
 
 ## Step 5: Test it with a real route
 
-Before accepting the system, run it for a full week. Check each day that:
+Agree a representative test period with the responsible school operator and installer. Include the relevant routes, lighting, occupancy and engine-start/stop conditions. Record any condition that has not been tested. Check that:
 
 - every camera recorded the whole trip,
 - the time stamp is right,
 - the pictures are usable at the door and in the aisle,
 - the system started and stopped cleanly with the engine,
-- a clip can be found and copied in a few minutes.
+- an authorised reviewer can locate, export and play a required clip, with the actual time taken and any missing interval recorded.
 
 Write down any gap. A supplier who cannot explain a gap is a warning sign.
 
 ## Step 6: Keep checking after day one
 
-Many school bus systems fail quietly. A cable loosens, a card wears out, or a camera is knocked sideways. Tribune reporting has noted that many school buses have non-functional cameras, though it does not tie the problem to one state. Build a simple routine:
+Assign checks and response responsibilities for the actual equipment. An indicator light is one observation; it does not prove that every required channel recorded a complete trip.
 
-1. The driver or attendant confirms the recorder light at the start of each trip.
-2. A staff member checks one clip per bus each week.
-3. A technician checks wiring, mounts and cards each term.
+1. Define the model-specific status checks that the driver or attendant can perform safely before a trip.
+2. Have an authorised reviewer check playable recordings, timestamps and gaps across the required cameras at an agreed frequency.
+3. Schedule technical inspection of wiring, mounts, storage and power according to the equipment guidance and operating conditions.
+
+Record exceptions and who accepted the next action. A sampled clip does not establish continuous recording between checks.
 
 Our [CCTV maintenance checklist](/insights/cctv-maintenance-checklist-for-business) can be adapted for this.
 
@@ -90,11 +93,11 @@ A bus is one part of a school's safety plan. The gate, the corridors and the pic
 
 ### Is CCTV compulsory in school buses in India?
 
-It depends on the state and the type of vehicle. Some states have issued orders for cameras in school vehicles, and CBSE guidelines have also called for them. There is no single rule we could confirm for every state, so check the current order from your transport department.
+Check the current requirements with the relevant transport authority and school board for the vehicle, permit and school. CBSE Circular 8/2017 is a historical reference; it does not by itself settle all current requirements for every bus.
 
 ### How many cameras does a school bus need?
 
-It depends on the rule and the bus. A common layout covers the front door and the aisle, plus the rear. Some state orders name the positions, so use those first, then add cameras only where the view has a gap.
+Camera count follows the applicable requirements and the views the school needs to review. Check the door, aisle and other required areas against the actual seating and obstructions; a suggested layout is not a universal rule.
 
 ### What makes school bus CCTV stop working?
 
