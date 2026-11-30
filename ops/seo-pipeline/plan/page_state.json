@@ -77,51 +77,51 @@
    "last_changed": "2026-11-30"
   },
   "/calculators/retrofit-vs-replacement": {
-   "hash": "c4dc45e3621852b1",
+   "hash": "b062fc1cbd0e06d2",
    "last_changed": "2026-11-30"
   },
   "/calculators": {
-   "hash": "c70ca87e1191a20a",
+   "hash": "a3280ed239c1370f",
    "last_changed": "2026-11-30"
   },
   "/calculators/cctv-storage": {
-   "hash": "a8bb16b1142a22ee",
+   "hash": "498e48d5f0baca92",
    "last_changed": "2026-11-30"
   },
   "/calculators/bandwidth-and-cloud-cost": {
-   "hash": "568b6baabf6ee43e",
+   "hash": "6e61a4e5b5f092d3",
    "last_changed": "2026-11-30"
   },
   "/calculators/shrinkage-reduction": {
-   "hash": "1c57b2debbd4e968",
+   "hash": "5d81e3009bcc9a32",
    "last_changed": "2026-11-30"
   },
   "/calculators/attendance-admin-time": {
-   "hash": "2819d7f808e4b58b",
+   "hash": "f64297cd0cc7ef07",
    "last_changed": "2026-11-30"
   },
   "/calculators/investigation-time": {
-   "hash": "5e1381c145a5b4cc",
+   "hash": "af78748cfd38e082",
    "last_changed": "2026-11-30"
   },
   "/calculators/false-alarm-cost": {
-   "hash": "07338dc8a3df3b61",
+   "hash": "6d2db9e4b282b0bd",
    "last_changed": "2026-11-30"
   },
   "/calculators/retail-contribution": {
-   "hash": "6152e98148dd3b4b",
+   "hash": "e52ae88aa51490b4",
    "last_changed": "2026-11-30"
   },
   "/calculators/multi-site-travel": {
-   "hash": "6482815e348c030c",
+   "hash": "44e95f4ac370ecc1",
    "last_changed": "2026-11-30"
   },
   "/calculators/anpr-gate-time": {
-   "hash": "ab4373c35ad4d5f8",
+   "hash": "869d3001b8411f16",
    "last_changed": "2026-11-30"
   },
   "/calculators/electricity-cost": {
-   "hash": "723c53feaddf0f2b",
+   "hash": "3f9ce9d04bb44ca4",
    "last_changed": "2026-11-30"
   },
   "/insights/case-studies": {
@@ -145,7 +145,7 @@
    "last_changed": "2026-11-30"
   },
   "/elv-consulting/cctv-design": {
-   "hash": "ff2e97c53a4c00ea",
+   "hash": "3c538b2bf9d2cbde",
    "last_changed": "2026-11-30"
   },
   "/elv-consulting/network-cabling-design": {
@@ -961,10 +961,14 @@
    "last_changed": "2026-11-25"
   },
   "/elv-consulting/sample-deliverables": {
-   "hash": null,
+   "hash": "4bacb29f5e3d0707",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/cctv-lens": {
+   "hash": "3cc790845c9c2d17",
    "last_changed": "2026-11-30"
   }
  },
  "snapshot_date": "2026-11-30",
- "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30 for every page, except articles, which use the date their own file last changed in git (their text lives there)."
+ "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
