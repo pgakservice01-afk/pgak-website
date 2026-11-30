@@ -58,23 +58,24 @@ html,body{margin:0;height:100%;background:#08111F;color:#E9EEF6;font:14px/1.45 I
 .legend{position:absolute;left:14px;bottom:30px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:#DCE5F2;max-width:calc(100% - 28px);pointer-events:none;background:rgba(8,17,31,.85);padding:7px 11px;border-radius:9px}
 .legend span{display:flex;align-items:center;gap:6px;white-space:nowrap}
 .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
-.note{position:absolute;left:14px;right:14px;bottom:8px;text-shadow:0 1px 2px #08111F;margin:0;font-size:11px;color:#7F93B2;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media (max-height:640px){.note{display:none}.legend{bottom:8px}}
+.note{position:absolute;left:14px;right:14px;bottom:8px;text-shadow:0 1px 2px #08111F;margin:0;font-size:11px;color:#9FB0C8;pointer-events:none;white-space:normal}
+@media (max-height:640px){.legend{bottom:42px}}
 #err{position:absolute;left:0;right:0;top:0;margin:0;background:#400;color:#fff;font-size:11px;white-space:pre-wrap;z-index:9}
 @media (max-width:760px){
   .panel{left:8px;top:8px;width:auto;right:8px;padding:10px}
   .kicker{margin-bottom:6px;font-size:10px}
   .stats{margin-top:7px;gap:4px}.stat{padding:5px 7px}.stat b{font-size:15px}.stat span{font-size:9.5px;margin-top:1px}
   .legend .opt{display:none}
-  .line,.foot{display:none}
+  .line{display:none}
+  .panel .foot{display:block;font-size:10px;line-height:1.35}
   .seg button{padding:6px 4px}
   .tog{margin-top:7px}
   .sub{margin:8px 0 5px}
   .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
   .chips button{flex:none}
   .cam{display:none}
-  .legend{bottom:26px;font-size:11px;gap:3px 10px;left:8px}
-  .note{left:8px;font-size:10px}
+  .legend{bottom:74px;font-size:11px;gap:3px 10px;left:8px}
+  .note{left:8px;right:8px;font-size:10px;line-height:1.35}
 }
 </style>
 </head>
@@ -89,7 +90,7 @@ html,body{margin:0;height:100%;background:#08111F;color:#E9EEF6;font:14px/1.45 I
     </div>
     <label class="tog"><input type="checkbox" id="blind" checked> Show blind spots</label>
     <div class="stats" id="stats"></div>
-    <p class="foot">Share of the area that needs cover. Grey rooms are out of scope.</p>
+    <p class="foot">Illustrative plan-view coverage of the marked area. Height, tilt and changing conditions are not included. Grey rooms are out of scope.</p>
     <p class="line" id="line"></p>
     <p class="sub">Cameras · click one to see its view</p>
     <div class="chips" id="chips"></div>
@@ -97,7 +98,7 @@ html,body{margin:0;height:100%;background:#08111F;color:#E9EEF6;font:14px/1.45 I
   <div class="cam" id="cam" hidden></div>
   <div class="pip" id="pip" hidden><span id="pipt"></span><em id="pipe"></em></div>
   <div class="legend" id="legend"></div>
-  <p class="note">Sample building made up for illustration, not a client project. Drag to rotate, scroll or pinch to zoom.</p>
+  <p class="note">Made-up building for illustration, not a client project or performance test. Image-detail bands are review goals; verify real footage and privacy masks on site. Drag to rotate, scroll or pinch to zoom.</p>
 </div>
 <script src="vendor/three.min.js"></script>
 <script src="vendor/OrbitControls.js"></script>

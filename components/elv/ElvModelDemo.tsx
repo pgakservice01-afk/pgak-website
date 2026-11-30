@@ -41,8 +41,8 @@ export default function ElvModelDemo({ cta }: { cta: string }) {
         )}
       </div>
       <figcaption className="elv-demo__cap">
-        Sample building made up for illustration. It is not a client project, and its figures are worked out live from its
-        own walls and cameras.{" "}
+        Sample building made up for illustration, not a client project or an installed-site test. Its coverage figures use
+        plan-view geometry; height, tilt, lighting and changing obstructions are not included in those percentages.{" "}
         <a href="/elv/sample-model.html" target="_blank" rel="noopener" data-cta={`${cta}-model-fullscreen`}>
           Open full screen
         </a>

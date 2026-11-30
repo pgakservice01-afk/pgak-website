@@ -88,7 +88,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
     eyebrow: "Ai Alerto ELV consulting",
     h1: "ELV design consulting for CCTV, networks and cabling",
     lede:
-      "We design a building's extra-low-voltage systems at concept and schematic stage: CCTV, networking and Wi-Fi, and structured cabling and fibre. Camera coverage is tested on a 3D model of your building, so blind spots and privacy problems show up on the drawing, not after installation.",
+      "We design a building's extra-low-voltage systems at concept and schematic stage: CCTV, networking and Wi-Fi, and structured cabling and fibre. A model-based coverage study helps identify potential blind spots and views into private areas, with drawing assumptions and site checks recorded for review.",
     trustline: TRUSTLINE,
     blocks: [
       {
@@ -131,7 +131,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
           },
           {
             title: "CCTV coverage and blind-spot study",
-            body: "Every camera view is tested against walls, columns and doors on a 3D model. Blind areas, overlaps and views into private rooms are marked and fixed before the design is issued.",
+            body: "Camera views are reviewed against the walls, columns and doors represented in the model. Potential blind areas, overlaps and views into private rooms are marked, with proposed changes and unresolved assumptions recorded before the design is issued.",
           },
           {
             title: "3D model from your PDF drawings",
@@ -234,7 +234,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
     eyebrow: "Ai Alerto ELV consulting · CCTV",
     h1: "CCTV design and blind-spot study on a 3D model",
     lede:
-      "We place every camera on a 3D model of your building and test what it can really see. Walls, columns and doors block views, and image detail falls with distance, so blind spots and views into private rooms are found and fixed before the design is issued.",
+      "We place cameras on a 3D model built from your drawings and review their expected views. The study highlights potential obstructions, image-detail limits and views into private rooms, with proposed changes and assumptions to verify against the installed camera views.",
     trustline: TRUSTLINE,
     blocks: [
       {
@@ -252,7 +252,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
           },
           {
             title: "Image detail by distance",
-            body: "Every view is banded into identify, recognise, observe and detect, so you can see where a face or a plate can be read and where only presence shows.",
+            body: "Illustrative pixel-density bands show how image-detail estimates change with distance. The required task, such as reviewing a face or a plate, still needs a suitable view and a check of representative recorded footage.",
           },
           {
             title: "Privacy zones",
@@ -283,9 +283,9 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
         id: "bands",
         heading: "The four levels of image detail",
         lede:
-          "Image detail is measured in pixels per metre at the subject. The reach below is for a 4 MP camera with a 90° lens, the camera used in the sample model.",
+          "The sample uses illustrative image-detail bands in pixels per metre. The distances below use a 2560-pixel-wide image and a 90° horizontal field of view; they are geometric estimates for this example.",
         note:
-          "Reach is worked out from the camera's resolution and lens. Lighting, focus and compression lower real image detail, so the study shows the best a position can do and the report notes where conditions will reduce it.",
+          "Lighting, focus, motion, viewing angle and compression affect usable detail. Confirm the required task on representative recorded footage, and verify proposed privacy masks in the live and recorded views. These example bands do not establish analytics performance.",
       },
       {
         type: "steps",
@@ -314,11 +314,11 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
     faqs: [
       {
         q: "What is a CCTV blind-spot study?",
-        a: "A check of every camera view against the building's walls, columns and doors, to find areas no camera sees and areas only one camera sees. It is done on a 3D model before installation, when moving a camera costs nothing.",
+        a: "A review of camera views against the walls, columns and doors represented in the building model, highlighting potential blind areas and single-camera coverage. Proposed changes can be reviewed before installation, with design revisions and any site work agreed in scope.",
       },
       {
         q: "What do identify, recognise, observe and detect mean?",
-        a: "They are levels of image detail, measured in pixels per metre at the subject. Identify, about 500 pixels per metre, is enough to read a face or a number plate. Detect, about 62.5 pixels per metre, shows that someone is there. Each camera view in the study is banded by these levels.",
+        a: "They label illustrative review goals in this sample. Its bands use 500, 250, 125 and 62.5 pixels per metre to compare geometric reach. The numbers alone do not establish face or plate legibility, identification or analytics performance; agree the required task and verify it on representative recorded footage.",
       },
       {
         q: "Can you check a camera layout that is already drawn?",

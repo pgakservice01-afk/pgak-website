@@ -12,9 +12,9 @@ faqs:
   - q: "How high should a CCTV camera be mounted?"
     a: "There is no single height. Mount it high enough to be hard to reach or tamper with, but low enough that the angle down to the target stays gentle. Then test the recorded view at the spot where a face or number plate must be readable."
   - q: "What happens if a CCTV camera is mounted too high?"
-    a: "A steep downward angle shows the tops of heads and shoulders instead of faces, and the target stays in the frame for less time. Detail drops with distance, so a high camera aimed at a far point often records less than expected."
+    a: "A steep downward view can obscure facial detail. Distance, lens, field of view, lighting and recording settings also affect usable detail; height alone does not determine how long a target stays in the frame. Test the proposed view against the task."
   - q: "What happens if a CCTV camera is mounted too low?"
-    a: "A low camera is easy to reach, cover, redirect or damage. Vehicles, people standing close and shelving can also block its view. Moving it higher and angling it carefully is usually the fix."
+    a: "A low camera may be easier to reach, cover, redirect or damage, and nearby people, vehicles or shelving can obstruct it. Review tamper protection and alternative positions, then test that the chosen height still provides the required recorded detail."
 ---
 
 Two cameras of the same model can record very different footage. One shows a clear face at the gate. The other, fixed a few feet higher, shows a cap and a pair of shoulders. The difference is often the mounting height and the angle it creates.
@@ -56,7 +56,7 @@ Our post on [tamper detection](/insights/cctv-camera-tampering-detection) explai
 Decide what the camera must show.
 
 - **A face at a door or gate:** keep the angle gentle and the distance short. A camera facing people as they walk toward it usually records faces better than one watching them walk away.
-- **A vehicle number plate:** the plate must be square-on and readable at speed, so height, approach angle and lighting all matter. See [when number-plate recognition works](/insights/anpr-number-plate-recognition-when-it-works).
+- **A vehicle number plate:** check the camera and recognition system's supported installation angles, distance, lighting and vehicle speed. Review representative recorded plates at the required point. See [when number-plate recognition works](/insights/anpr-number-plate-recognition-when-it-works).
 - **A room or warehouse overview:** higher positions cover more floor, with less detail per person. See [how many cameras a warehouse needs](/insights/how-many-cameras-does-a-warehouse-need).
 
 Write the task down first, then choose the height that supports it.
@@ -64,23 +64,23 @@ Write the task down first, then choose the height that supports it.
 ## Other things that limit the choice
 
 - **Ceiling height:** an indoor dome may only have one height available.
-- **Lighting:** a camera facing a bright window or a light source records silhouettes at any height.
+- **Lighting:** a bright window or light source can reduce usable facial detail. Check the actual view and recording settings under the expected lighting.
 - **Obstructions:** signs, trees, shelving and door swing can block a view that looked fine on paper.
 - **Weather and dust:** in monsoon, protect cables and housings. See [CCTV monsoon failures](/insights/cctv-monsoon-failures).
-- **Maintenance access:** a camera that needs a ladder to clean or adjust will be neglected. Leave a safe way to reach it.
+- **Maintenance access:** plan safe access for cleaning and adjustment, with a named maintenance responsibility.
 
 ## Test before you drill
 
-A cheap test saves rework.
+A trial can expose a poor position before permanent installation. Have the authorised installer arrange safe temporary mounting and a permissioned test.
 
-1. Hold the camera, or a phone on a pole, at the proposed height and position.
-2. Walk the path a person or vehicle will take, at the spot that matters.
-3. Record at the settings you plan to use, by day and by night.
-4. Review the recording, not the live preview. Check that a face or plate is readable.
-5. Try two heights if the first is marginal.
-6. Photograph the result and note the height, so the installer can repeat it.
+1. A phone image can help note the rough viewpoint and obstructions; it cannot validate the CCTV camera's lens, exposure, night performance or recorded detail.
+2. For acceptance, use the proposed camera and lens with the intended recorder, recording settings and position.
+3. Check representative movement at the required point, by day and by night where relevant.
+4. Play back the saved footage and check the task, such as readable facial or plate detail, rather than relying only on the live preview.
+5. Adjust the position if needed and repeat the agreed test.
+6. Record the tested height, settings, conditions and exceptions for installation and handover.
 
-Only after this should you fix the bracket.
+Confirm the mounting method and safe access with the installer before fixing the bracket.
 
 ## For a new building, put it in the design
 
@@ -94,10 +94,10 @@ There is no single height. Mount it high enough to be hard to reach or tamper wi
 
 ### What happens if a CCTV camera is mounted too high?
 
-A steep downward angle shows the tops of heads and shoulders instead of faces, and the target stays in the frame for less time. Detail drops with distance, so a high camera aimed at a far point often records less than expected.
+A steep downward view can obscure facial detail. Distance, lens, field of view, lighting and recording settings also affect usable detail; height alone does not determine how long a target stays in the frame. Test the proposed view against the task.
 
 ### What happens if a CCTV camera is mounted too low?
 
-A low camera is easy to reach, cover, redirect or damage. Vehicles, people standing close and shelving can also block its view. Moving it higher and angling it carefully is usually the fix.
+A low camera may be easier to reach, cover, redirect or damage, and nearby people, vehicles or shelving can obstruct it. Review tamper protection and alternative positions, then test that the chosen height still provides the required recorded detail.
 
 [Ask for a free feasibility check](#dealer).
