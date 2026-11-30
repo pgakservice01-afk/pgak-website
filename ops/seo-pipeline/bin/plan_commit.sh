@@ -11,6 +11,7 @@ main() {
   fail() { echo "PLAN_FAIL:$1"; exit 1; }
   [ -n "$ID" ] || fail "no item id"
   cd "$REPO" || fail "repo missing"
+  mkdir -p "$PD/.state"
   [ "$(git rev-parse --abbrev-ref HEAD)" = "main" ] || fail "checkout is not on main"
   ALLOWED=$(node "$PD/bin/plan.mjs" files "$ID") || fail "unknown item $ID"
   ITEMFILES=$(node "$PD/bin/plan.mjs" files "$ID" | grep -v '^ops/seo-pipeline/plan/')
