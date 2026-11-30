@@ -77,6 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/elv-consulting` },
     { url: `${SITE_URL}/elv-consulting/cctv-design` },
     { url: `${SITE_URL}/elv-consulting/network-cabling-design` },
+    { url: `${SITE_URL}/elv-consulting/sample-deliverables` },
     { url: `${SITE_URL}/partners` },
     { url: `${SITE_URL}/contact` },
     { url: `${SITE_URL}/about` },

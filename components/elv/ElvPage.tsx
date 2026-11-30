@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Nav from "@/components/Nav";
 import Footer from "@/components/sections/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -106,6 +107,83 @@ function Block({ b, slug }: { b: ElvBlock; slug: string }) {
               </table>
             </div>
             <p className="h-trustline">{b.note}</p>
+          </div>
+        </section>
+      );
+    case "table":
+      return (
+        <section className={sec} id={b.id} aria-labelledby={hid}>
+          <div className="h-wrap">
+            <h2 id={hid}>{b.heading}</h2>
+            {b.lede && <p className="h-lede">{b.lede}</p>}
+            <div className="elv-table-wrap">
+              <table className="elv-table elv-table--data">
+                <thead>
+                  <tr>
+                    {b.headers.map((h) => (
+                      <th scope="col" key={h}>
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {b.rows.map((r) => (
+                    <tr key={r.join("|")}>
+                      {r.map((c, i) =>
+                        i === 0 ? (
+                          <th scope="row" key={i}>
+                            {c}
+                          </th>
+                        ) : (
+                          <td key={i}>{c}</td>
+                        ),
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {b.note && <p className="h-trustline">{b.note}</p>}
+          </div>
+        </section>
+      );
+    case "figures":
+      return (
+        <section className={sec} id={b.id} aria-labelledby={hid}>
+          <div className="h-wrap">
+            <h2 id={hid}>{b.heading}</h2>
+            {b.lede && <p className="h-lede">{b.lede}</p>}
+            <div className={`elv-figs elv-figs--${b.items.length}`}>
+              {b.items.map((f) => (
+                <figure className="elv-fig" key={f.src}>
+                  <a href={f.src} target="_blank" rel="noopener">
+                    <Image src={f.src} alt={f.alt} width={f.width} height={f.height} sizes="(max-width: 760px) 100vw, 560px" />
+                  </a>
+                  <figcaption>{f.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      );
+    case "downloads":
+      return (
+        <section className={sec} id={b.id} aria-labelledby={hid}>
+          <div className="h-wrap">
+            <h2 id={hid}>{b.heading}</h2>
+            {b.lede && <p className="h-lede">{b.lede}</p>}
+            <div className="h-grid h-grid--2">
+              {b.items.map((d) => (
+                <article className="h-card" key={d.href}>
+                  <h3>{d.title}</h3>
+                  <p className="h-body">{d.body}</p>
+                  <a href={d.href} className="elv-link" download data-cta={`${slug}-download-${d.href.split(".").pop()}`}>
+                    Download ({d.size}) →
+                  </a>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
       );

@@ -2711,6 +2711,21 @@
    "note": "No impressions in 90 days.",
    "impressions_90d": 0,
    "clicks_90d": 0
+  },
+  {
+   "page": "/elv-consulting/sample-deliverables",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv coverage report",
+    "cctv camera schedule",
+    "cctv design deliverables"
+   ],
+   "status": "Shipped 2026-11-30",
+   "note": "New 30 Nov: sample report, schedule and model from the made-up building. Must not target 'cctv camera layout plan' (the 30 Nov article owns it).",
+   "impressions_90d": 0,
+   "clicks_90d": 0
   }
  ]
 }

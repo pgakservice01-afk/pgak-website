@@ -64,6 +64,26 @@
    "metric": "Same as C-2026-11-29-elv",
    "revert_rule": "Nothing to revert (correctness fix).",
    "checks": []
+  },
+  {
+   "id": "C-2026-11-30-elv-sample",
+   "source": "session",
+   "date": "2026-11-30",
+   "sha": null,
+   "pages": "/elv-consulting/sample-deliverables (new); related links added on /elv-consulting and /elv-consulting/cctv-design",
+   "change": "New page: sample CCTV coverage report, findings, camera schedule, downloadable PDF and Excel, and the model. Owner: 'Build the sample deliverables page now'.",
+   "metric": "Indexed or not; impressions and clicks; downloads (data-cta events); ELV consulting leads",
+   "revert_rule": "Nothing to revert. Request indexing again if not indexed by the first check.",
+   "checks": [
+    {
+     "date": "2026-12-14",
+     "result": null
+    },
+    {
+     "date": "2026-12-30",
+     "result": null
+    }
+   ]
   }
  ]
 }

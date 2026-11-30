@@ -26,7 +26,10 @@ export type ElvBlock =
   | { type: "steps"; id: string; heading: string; lede?: string; tint?: boolean; items: string[] }
   | { type: "demo"; id: string; heading: string; lede: string; tint?: boolean }
   | { type: "bands"; id: string; heading: string; lede: string; note: string; tint?: boolean }
-  | { type: "text"; id: string; heading: string; paragraphs: string[]; links?: { href: string; text: string }[]; tint?: boolean };
+  | { type: "text"; id: string; heading: string; paragraphs: string[]; links?: { href: string; text: string }[]; tint?: boolean }
+  | { type: "table"; id: string; heading: string; lede?: string; headers: string[]; rows: string[][]; note?: string; tint?: boolean }
+  | { type: "figures"; id: string; heading: string; lede?: string; items: { src: string; alt: string; caption: string; width: number; height: number }[]; tint?: boolean }
+  | { type: "downloads"; id: string; heading: string; lede?: string; items: { href: string; title: string; body: string; size: string }[]; tint?: boolean };
 
 export type ElvPageData = {
   path: string;
@@ -51,6 +54,14 @@ export type ElvPageData = {
 export const ELV_HUB = "/elv-consulting";
 export const ELV_CCTV = "/elv-consulting/cctv-design";
 export const ELV_NETWORK = "/elv-consulting/network-cabling-design";
+export const ELV_SAMPLE = "/elv-consulting/sample-deliverables";
+/** Figures computed by public/elv/sample-model.html?export=1 on 30 Nov 2026 (made-up building). */
+const SAMPLE_SUMMARY = [["Cameras", "8", "12"], ["Area seen by one or more cameras at the Observe level", "73%", "90%"], ["Area seen by two or more cameras", "7%", "34%"], ["Blind area", "27%", "10%"], ["Cameras seeing into a privacy zone", "1", "0 (privacy mask on 1)"]];
+const SAMPLE_FINDINGS = [["F1", "Store", "No camera covers it: 97% blind.", "Add N1, wall-mounted at 3.0 m in the north-east corner, facing south-east.", "13% blind."], ["F2", "Driveway and vehicle gate", "C07 sees the gate end only: 59% blind.", "Add N3 on a 4.5 m pole at the south-east corner, facing north-west.", "8% blind."], ["F3", "Car park, west half", "Beyond C05's reach at the Observe level: 27% blind.", "Add N2 on a 4.5 m pole at the south-west corner, facing north-east.", "13% blind; 42% seen by two cameras."], ["F4", "Lobby", "Two columns shadow C02: 18% blind, 1% seen by two cameras.", "Add N4 at the north-east corner, facing south-west.", "3% blind; 68% seen by two cameras."], ["F5", "Toilets (privacy zone)", "C03 sees into the toilets through the door.", "Privacy mask on C03 for that part of the view; check it in the live and recorded views on site.", "No camera view into a privacy zone."]];
+const SAMPLE_AREAS = [["Comms", "88", "11%", "11%", "1%"], ["Store", "66", "97%", "13%", "3%"], ["Corridor", "144", "7%", "6%", "22%"], ["Lobby", "192", "18%", "3%", "68%"], ["Car park, west half", "616", "27%", "13%", "42%"], ["Car park, east half", "528", "13%", "11%", "25%"], ["Driveway and vehicle gate", "264", "59%", "8%", "31%"]];
+const SAMPLE_CAMERAS = [["C01", "Main entrance, outside", "Wall, 3.0 m", "S", "No", ""], ["C02", "Lobby", "Wall, 3.0 m", "NE", "No", ""], ["C03", "Corridor, west end", "Wall, 3.0 m", "E", "No", "Sees into the toilets through the door: privacy mask set after review"], ["C04", "Corridor, east end", "Wall, 3.0 m", "W", "No", ""], ["C05", "Car park, west", "Wall, 3.0 m", "SE", "No", ""], ["C06", "Car park, east", "Wall, 3.0 m", "SW", "No", ""], ["C07", "Vehicle gate", "Pole, 4.5 m", "S", "No", ""], ["C08", "Comms room", "Wall, 3.0 m", "SE", "No", ""], ["N1", "Store", "Wall, 3.0 m", "SE", "Yes", "Added: the store had no camera"], ["N2", "Car park, south-west", "Pole, 4.5 m", "NE", "Yes", "Added: west car park beyond C05's reach"], ["N3", "Driveway and gate approach", "Pole, 4.5 m", "NW", "Yes", "Added: driveway and gate approach"], ["N4", "Lobby, north-east", "Wall, 3.0 m", "SW", "Yes", "Added: second view of the lobby past the columns"]];
+const SAMPLE_REACH = {"Identify": 5.1, "Recognise": 10.2, "Observe": 20.5, "Detect": 51.2};
+
 
 const TRUSTLINE =
   "Delivered remotely from your drawings, with site visits on request. Priced by floor area after a scope review.";
@@ -219,6 +230,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
     related: [
       { href: ELV_CCTV, text: "CCTV design and blind-spot study" },
       { href: ELV_NETWORK, text: "Network, Wi-Fi and structured cabling design" },
+      { href: ELV_SAMPLE, text: "Sample deliverables: report, schedule and model" },
     ],
   },
 
@@ -340,6 +352,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
     related: [
       { href: ELV_HUB, text: "ELV design consulting: all systems" },
       { href: ELV_NETWORK, text: "Network, Wi-Fi and structured cabling design" },
+      { href: ELV_SAMPLE, text: "Sample deliverables: report, schedule and model" },
     ],
   },
 
@@ -451,6 +464,115 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
     related: [
       { href: ELV_HUB, text: "ELV design consulting: all systems" },
       { href: ELV_CCTV, text: "CCTV design and blind-spot study" },
+    ],
+  },
+  [ELV_SAMPLE]: {
+    path: ELV_SAMPLE,
+    metaTitle: "Sample CCTV Design Report and Camera Schedule | Ai Alerto",
+    description:
+      "What a CCTV design study hands over: coverage maps before and after review, findings, a camera schedule and the 3D model. Shown on a made-up building.",
+    keywords: ["cctv coverage report", "cctv camera schedule", "cctv design deliverables", "sample cctv design report", "cctv blind spot study example"],
+    breadcrumb: "Sample deliverables",
+    serviceName: "CCTV design and coverage study",
+    serviceType: "CCTV system design",
+    eyebrow: "Ai Alerto ELV consulting · Sample deliverables",
+    h1: "Sample CCTV design deliverables, from a made-up building",
+    lede:
+      "This is what a CCTV design and coverage study hands over, worked on a building we made up for this page: the coverage maps before and after review, the findings, the camera schedule and the model itself. Every figure below was computed by that model; none comes from a client project.",
+    trustline: TRUSTLINE,
+    blocks: [
+      {
+        type: "table",
+        id: "summary",
+        heading: "Coverage summary",
+        lede: "Share of the area that needs cover, seen at the Observe level (62.5 pixels per metre) or better. Plan-view estimates from the model.",
+        headers: ["Measure", "First layout", "After review"],
+        rows: SAMPLE_SUMMARY,
+        note: `All cameras are 4 MP with a 90° lens. Reach at each level: identify ${SAMPLE_REACH.Identify} m, recognise ${SAMPLE_REACH.Recognise} m, observe ${SAMPLE_REACH.Observe} m, detect ${SAMPLE_REACH.Detect} m.`,
+      },
+      {
+        type: "figures",
+        id: "maps",
+        heading: "Coverage maps, before and after review",
+        lede: "Red is blind at the Observe level, amber is seen by one camera, green by two or more. Purple marks a view into the privacy zone. Orange labels are the cameras added after review.",
+        tint: true,
+        items: [
+          { src: "/elv/samples/coverage-before.jpg", alt: "Plan-view coverage map of the sample building with the first camera layout, showing blind areas in the store, driveway, west car park and lobby", caption: "First layout: 8 cameras, 27% blind.", width: 1312, height: 1000 },
+          { src: "/elv/samples/coverage-after.jpg", alt: "Plan-view coverage map of the sample building after review, with four added cameras and most areas seen by one or two cameras", caption: "After review: 12 cameras, 10% blind.", width: 1312, height: 1000 },
+        ],
+      },
+      {
+        type: "table",
+        id: "findings",
+        heading: "Findings schedule",
+        lede: "Each problem the study found, the change made, and what the model shows after it.",
+        headers: ["Ref", "Area", "Finding", "Change", "Result"],
+        rows: SAMPLE_FINDINGS,
+      },
+      {
+        type: "figures",
+        id: "privacy",
+        heading: "A privacy problem, found on the drawing",
+        lede: "The corridor camera C03 can see a strip of the toilets through the door. On site this would be easy to miss until someone looked at the recordings; on the model it shows as purple cells before anything is installed.",
+        tint: true,
+        items: [
+          { src: "/elv/samples/privacy-finding.jpg", alt: "Close-up of the coverage map showing purple cells inside the toilets near the door, seen by corridor camera C03", caption: "First layout: C03's view reaches into the toilets (purple).", width: 920, height: 580 },
+          { src: "/elv/samples/camera-view-c03.jpg", alt: "Simulated view from camera C03 down the corridor, banded by image detail", caption: "Simulated view from C03, banded by image detail.", width: 840, height: 472 },
+        ],
+      },
+      {
+        type: "table",
+        id: "areas",
+        heading: "Coverage by area",
+        headers: ["Area", "Size (m²)", "Blind, first layout", "Blind, after review", "Seen by two, after review"],
+        rows: SAMPLE_AREAS,
+        note: "Still blind after review: a strip along the south fence line, the yard corner beside C06, the edges of the comms room either side of C08, and small corners at both corridor ends. In a real study each goes to the design team with a recommendation: accept, add or move a camera, or check on site.",
+      },
+      {
+        type: "table",
+        id: "schedule",
+        heading: "Camera schedule",
+        lede: "One row per camera after review. The Excel version below adds plan positions and the reach at each level of image detail.",
+        headers: ["Camera", "Location", "Mount, height", "Facing", "Added after review", "Notes"],
+        rows: SAMPLE_CAMERAS,
+        tint: true,
+      },
+      {
+        type: "downloads",
+        id: "downloads",
+        heading: "Download the sample files",
+        lede: "The same sample, as a client would receive it. Both are marked as samples throughout.",
+        items: [
+          { href: "/elv/samples/sample-cctv-coverage-report.pdf", title: "Sample coverage report (PDF)", body: "Brief, summary, method and limits, both coverage maps, the findings schedule, coverage by area and the camera schedule. Four pages.", size: "PDF, about 400 KB" },
+          { href: "/elv/samples/sample-camera-schedule.xlsx", title: "Sample camera schedule (Excel)", body: "Every camera with location, mount, height, facing, plan position and reach at each level of image detail, plus coverage by area.", size: "Excel, about 9 KB" },
+        ],
+      },
+      {
+        type: "demo",
+        id: "model",
+        heading: "Open the model behind these files",
+        lede: "Switch between the first layout and the layout after review, and click any camera to see its view. The figures above come from this model.",
+      },
+      {
+        type: "text",
+        id: "real-project",
+        heading: "What changes on a real project",
+        paragraphs: [
+          "The model is built from your drawings, the brief sets the required level of image detail for each area, and cameras go on the mounting points the building actually offers. The handover adds DWG drawings of the layout on your floor plans and the editable model file.",
+          "Figures from a model are plan-view estimates. Lighting, focus, compression and mounting tilt are checked on recorded footage at the positions that matter, and privacy masks are checked in both the live and the recorded views.",
+        ],
+        links: [{ href: ELV_CCTV, text: "How the CCTV design and coverage study works" }],
+      },
+    ],
+    faqs: [
+      { q: "Is this a real project?", a: "No. The building, cameras and figures were made up for this page to show what the deliverables look like. No client project is shown or described." },
+      { q: "Are the coverage figures measured?", a: "They are computed by the sample model: each camera's view is traced across a 0.5 metre grid, walls and columns block it, and image detail is worked out from resolution, lens and distance. They are plan-view estimates, not measurements on site." },
+      { q: "What do we receive on a real project?", a: "DWG drawings of the camera layout on your floor plans, the editable 3D model file, a coverage report like this one for your building, and the camera schedule in Excel." },
+      { q: "Can the study start from PDF drawings?", a: "Yes. If there is no CAD or BIM model, the floors are rebuilt in 3D from PDF or image drawings first." },
+    ],
+    related: [
+      { href: ELV_CCTV, text: "CCTV design and blind-spot study" },
+      { href: ELV_HUB, text: "ELV design consulting: all systems" },
     ],
   },
 };

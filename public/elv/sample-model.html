@@ -531,6 +531,11 @@ function home() {
   var tx = narrow ? 32 : 29.5, tz = narrow ? 18.5 : 31.5;
   controls.target.copy(P(tx, tz, 0));
   camera.position.copy(P(tx - 38 * k, tz + 70 * k, 76 * k));
+  if (Q.get("view") === "top") {
+    // Near plan view, used for the coverage maps on /elv-consulting/sample-deliverables.
+    controls.target.copy(P(32, 26, 0));
+    camera.position.copy(P(32, 26.5, 92 * Math.max(1, 1.3 / aspect)));
+  }
   controls.update();
 }
 window.addEventListener("resize", fit);
@@ -557,11 +562,49 @@ function frame() {
   }
 }
 
+if (Q.get("hideui")) document.querySelectorAll(".panel,.cam,.note").forEach(function (e) { e.style.display = "none"; });
+
+// ?export=1 writes the model's own figures as JSON (used for the sample deliverables page and report).
+function exportFigures() {
+  var keep = state.layout, out = { layouts: {}, areas: [], cameras: [] };
+  var AREAS = ROOMS.filter(function (r) { return r.k === "req"; }).map(function (r) { return { n: r.n, f: function (x, z) { return x > r.x0 && x < r.x1 && z > r.z0 && z < r.z1; } }; })
+    .concat([
+      { n: "Car park and yard, west half", f: function (x, z) { return z > 30 && x < 28; } },
+      { n: "Car park and yard, east half", f: function (x, z) { return z > 30 && x >= 28 && x < 52; } },
+      { n: "Driveway and vehicle gate", f: function (x, z) { return z > 30 && x >= 52; } }
+    ]);
+  ["before", "after"].forEach(function (L) {
+    state.layout = L;
+    var cv = coverage();
+    out.layouts[L] = { cameras: cv.cams, observed1: cv.pct1, observed2: cv.pct2, blind: cv.blind, privacy_views: cv.privCams, privacy_masks: cv.maskedCams };
+    AREAS.forEach(function (a, ai) {
+      var tot = 0, one = 0, two = 0;
+      for (var n = 0; n < ZONE.length; n++) {
+        if (ZONE[n] !== "req") continue;
+        var x = (n % NX + 0.5) * CELL, z = (((n / NX) | 0) + 0.5) * CELL;
+        if (!a.f(x, z)) continue;
+        tot++; if (cv.count[n] >= 1) one++; if (cv.count[n] >= 2) two++;
+      }
+      out.areas[ai] = out.areas[ai] || { area: a.n, m2: tot * CELL * CELL };
+      out.areas[ai][L] = { observed1: Math.round(100 * one / tot), observed2: Math.round(100 * two / tot), blind: Math.round(100 * (tot - one) / tot) };
+    });
+  });
+  state.layout = keep;
+  var compass = function (yaw) { var d = ((yaw % 360) + 360 + 90) % 360; return ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][Math.round(d / 45) % 8]; };
+  CAMS.forEach(function (c) {
+    out.cameras.push({ id: c.id, location: c.name, height_m: c.h, mount: c.pole ? "pole" : "wall", facing: compass(c.yaw), added_after_review: !!c.added,
+      sees_privacy_zone: c.seesPrivacy, x_m: c.x, y_m: c.z });
+  });
+  out.reach_m = {}; BANDS.forEach(function (b) { out.reach_m[b.k] = +reach(b.ppm).toFixed(1); out.reach_m[b.k + "_ppm"] = b.ppm; });
+  var pEl = document.createElement("pre"); pEl.id = "export"; pEl.textContent = JSON.stringify(out); document.body.appendChild(pEl);
+}
+
 var pre = Q.get("cam");
 if (pre) state.sel = CAMS.find(function (c) { return c.id === pre && (state.layout === "after" || !c.added); }) || null;
 home();
 update();
 frame();
+if (Q.get("export")) exportFigures();
 })();
 </script>
 </body>
