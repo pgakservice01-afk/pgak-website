@@ -7,7 +7,8 @@
 //
 // Posts "published today" = insight files ADDED to origin/main today (IST),
 // by anyone (this pipeline, Codex, a person), that still exist. The daily
-// quota tops up to config.posts_per_day so two automations never double-post.
+// quota tops up to today's entry in config.posts_schedule (weekday -> posts; missing = 0)
+// so two automations never double-post.
 import { writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import {
@@ -68,14 +69,18 @@ try {
   sitemapError = String(e.message || e);
 }
 
+const weekday = new Intl.DateTimeFormat("en-GB", { timeZone: CONFIG.timezone, weekday: "long" }).format(new Date());
+const postsToday = Number((CONFIG.posts_schedule || {})[weekday] || 0);
+
 const inv = {
   generated_at: new Date().toISOString(),
   today,
-  weekday: new Intl.DateTimeFormat("en-GB", { timeZone: CONFIG.timezone, weekday: "long" }).format(new Date()),
+  weekday,
   head: git(["rev-parse", "--short", "HEAD"]),
-  posts_per_day: CONFIG.posts_per_day,
+  posts_due_today: postsToday,
+  elv_post_day: CONFIG.elv_post_day === weekday,
   today_added: todayAdded,
-  quota_remaining: Math.max(0, CONFIG.posts_per_day - todayAdded.length),
+  quota_remaining: Math.max(0, postsToday - todayAdded.length),
   live_count: live.length,
   draft_count: drafts.length,
   parse_errors: [...live, ...drafts].filter((p) => p.parseError).map((p) => ({ slug: p.slug, error: p.parseError })),
@@ -95,6 +100,7 @@ const recent = [...live].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 15)
 console.log(`Date (IST): ${inv.today} ${inv.weekday} | origin/main @ ${inv.head}`);
 console.log(`Live posts: ${inv.live_count} | Drafts (topics reserved): ${inv.draft_count} | Sitemap URLs: ${inv.sitemap_count} (${inv.sitemap_source || "none"})${sitemapError ? ` (ERROR: ${sitemapError})` : ""}`);
 console.log(`Insights added to main today: ${todayAdded.length}${todayAdded.length ? " -> " + todayAdded.map((x) => `${x.slug} (${x.author})`).join(", ") : ""}`);
+console.log(`Posts due today (${weekday}): ${postsToday}${inv.elv_post_day ? " (ELV design topic day)" : ""}`);
 console.log(`QUOTA_REMAINING=${inv.quota_remaining}`);
 if (inv.parse_errors.length) console.log(`PARSE_ERRORS=${JSON.stringify(inv.parse_errors)}`);
 console.log("15 most recent live posts:");

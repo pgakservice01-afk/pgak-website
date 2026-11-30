@@ -10,7 +10,7 @@
 // a web search was run, so the run must record only results WebSearch really returned.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
-import { STATE_DIR, todayIST, fetchText } from "./lib.mjs";
+import { STATE_DIR, PIPELINE_DIR, INSIGHTS_DIR, todayIST, fetchText } from "./lib.mjs";
 
 const TRENDS_URL = "https://trends.google.com/trending/rss?geo=IN";
 const trendsFile = join(STATE_DIR, "trends.json");
@@ -50,6 +50,24 @@ const load = (f, what) => {
 };
 const today = todayIST();
 
+// Content plan (ops/seo-pipeline/plan/): one primary query per page, and the commodity test.
+const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+const toks = (s) => new Set(norm(s).split(" ").filter(Boolean));
+let register = [];
+try {
+  register = JSON.parse(readFileSync(join(PIPELINE_DIR, "plan", "pages.json"), "utf8")).pages.filter((p) => p.primary_query);
+} catch {
+  fails.push("plan register ops/seo-pipeline/plan/pages.json missing or not valid JSON");
+}
+let livePaths = new Set();
+try {
+  livePaths = new Set(JSON.parse(readFileSync(join(STATE_DIR, "inventory.json"), "utf8")).sitemap_paths || []);
+} catch {
+  /* inventory missing: evidence paths cannot be checked; reported below */
+}
+const PROOF_TYPES = ["first_party", "original_data", "unique_table", "point_of_view"];
+const STATIC_PROOF = new Set(["/elv/sample-model.html"]);
+
 const trends = load(trendsFile, "Trends record (run: research.mjs trends)");
 if (trends && trends.date !== today) fails.push(`Trends record is from ${trends.date}, not today (${today})`);
 
@@ -75,6 +93,40 @@ if (rec) {
       } catch {
         fails.push(`${slug}: not a web address: ${u}`);
       }
+    }
+    // One primary query per page: the post may not take a query the plan gives another page.
+    const kw = norm(p.keyword);
+    for (const r of register) {
+      if (r.page === `/insights/${slug}`) continue;
+      const a = toks(kw), b = toks(r.primary_query);
+      const inter = [...a].filter((t) => b.has(t)).length;
+      const jac = inter / new Set([...a, ...b]).size;
+      if (kw === norm(r.primary_query) || jac >= 0.75)
+        fails.push(`${slug}: keyword "${p.keyword}" is the primary query of ${r.page} ("${r.primary_query}") in the content plan; pick another query`);
+    }
+    // Commodity test: at least two kinds of proof, one of them first-party or original data that the post links.
+    const proof = Array.isArray(p.commodity) ? p.commodity : [];
+    const kinds = new Set(proof.map((x) => x && x.type).filter((t) => PROOF_TYPES.includes(t)));
+    if (proof.some((x) => x && x.type === "named_author")) fails.push(`${slug}: named_author is not allowed (the byline is not the writer)`);
+    if (kinds.size < 2) fails.push(`${slug}: commodity test needs 2 kinds of proof from ${PROOF_TYPES.join(", ")} (found ${kinds.size})`);
+    const firstParty = proof.filter((x) => x && ["first_party", "original_data"].includes(x.type));
+    if (!firstParty.length) fails.push(`${slug}: commodity test needs first_party or original_data`);
+    let body = "";
+    try {
+      body = readFileSync(join(INSIGHTS_DIR, `${slug}.md`), "utf8");
+    } catch {
+      /* post file missing: check_post reports it */
+    }
+    for (const x of firstParty) {
+      const ev = String(x.evidence || "");
+      if (!ev.startsWith("/")) {
+        fails.push(`${slug}: ${x.type} evidence must be a page of our site (path), got "${ev}"`);
+        continue;
+      }
+      const path = ev.split("#")[0];
+      if (!livePaths.has(path) && !STATIC_PROOF.has(path)) fails.push(`${slug}: ${x.type} evidence ${path} is not a live page`);
+      if (body && !body.includes(`](${ev}`)) fails.push(`${slug}: the post does not link its ${x.type} evidence ${ev}`);
+      if (!x.what || String(x.what).length < 20) fails.push(`${slug}: say what the ${x.type} evidence shows (what, 20+ characters)`);
     }
     if (urls.length < 3) {
       fails.push(`${slug}: ${urls.length} result pages recorded; need 3 or more (https, not our own site)`);

@@ -1,0 +1,57 @@
+{
+ "changes": [
+  {
+   "id": "C-2026-11-25-audit",
+   "source": "session",
+   "date": "2026-11-25",
+   "sha": "126761c",
+   "pages": "133 pages (site audit: titles, 40 descriptions, 21 H1s)",
+   "metric": "Search Console clicks and impressions per page, 14 days after vs 11-24 Nov",
+   "revert_rule": "Per page: if clicks fall more than 30% with no Google update, revert that page's title only (needs a working session: the commit touched many pages).",
+   "checks": [
+    {
+     "date": "2026-12-09",
+     "result": null
+    },
+    {
+     "date": "2026-12-25",
+     "result": null
+    }
+   ]
+  },
+  {
+   "id": "C-2026-11-29-home",
+   "source": "codex",
+   "date": "2026-11-29",
+   "sha": "e1b3274",
+   "pages": "/",
+   "metric": "Search Console clicks to / excluding 'pgak' queries",
+   "revert_rule": "Report only (Codex change): if clicks fall more than 30% with no Google update, flag it for the owner.",
+   "checks": [
+    {
+     "date": "2026-12-13",
+     "result": null
+    }
+   ]
+  },
+  {
+   "id": "C-2026-11-29-elv",
+   "source": "session",
+   "date": "2026-11-29",
+   "sha": "c9294c4",
+   "pages": "/elv-consulting, /elv-consulting/cctv-design, /elv-consulting/network-cabling-design",
+   "metric": "Indexed or not (URL inspection); impressions and clicks per page; ELV consulting leads",
+   "revert_rule": "Nothing to revert. Request indexing again if not indexed by the first check. No retitles before the second check.",
+   "checks": [
+    {
+     "date": "2026-12-13",
+     "result": null
+    },
+    {
+     "date": "2026-12-29",
+     "result": null
+    }
+   ]
+  }
+ ]
+}

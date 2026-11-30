@@ -17,6 +17,8 @@ one consolidated report email goes out every day: `REPORT.md`.
 | `REPORT.md` | the cloud ↔ Mac hand-off and the consolidated daily report |
 | `config.json` | site, email, posts per day, categories |
 | `bin/preflight.sh` | Sunday guard, sync to `origin/main`, `npm ci`, inventory + today's quota |
+| `bin/plan.mjs` | The SEO content plan (`plan/`): daily status, research results, the next allowed page change, checkpoints, page snapshot, reverts |
+| `bin/plan_commit.sh` | Ships one READY plan change (only its files, after a passing build) and logs its checkpoints |
 | `bin/inventory.mjs` | live posts, drafts, live URLs; `--check-topic` duplicate check |
 | `bin/suggest.py` | Google + Bing autocomplete questions |
 | `bin/pick_cover.mjs` | best unused photo from `library/` for an article |

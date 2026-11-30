@@ -1,0 +1,217 @@
+{
+ "rules": {
+  "freeze_until": "2026-12-13",
+  "min_days_between_changes_per_page": 14,
+  "max_changes_per_day": 1,
+  "max_research_per_day": 2,
+  "snapshot_max_age_days": 3,
+  "note": "Only items in this file may change a page. Items with needs_owner=true wait until the owner says yes; record the yes in owner_ok with the date and their words."
+ },
+ "items": [
+  {
+   "id": "R1",
+   "kind": "research",
+   "status": "ready",
+   "page": "/ai-intruder-detection",
+   "query": "intruder detection system",
+   "ask": "Look at the live Google results in India for the query. Is the searcher a buyer of physical intruder/perimeter detection, or is it mostly network intrusion detection (IT security), definitions or jobs?",
+   "if_not_buyer": {
+    "set_primary": "intruder detection",
+    "note": "'intruder detection system' results are IT network security; primary changed to 'intruder detection' (100-1K, bid Rs164)."
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "research",
+   "status": "ready",
+   "page": "/biometric-attendance",
+   "query": "biometric attendance system",
+   "ask": "Live results in India: are they mostly fingerprint/face machine sellers (eSSL, ZKTeco, Realtime) or software and camera-based attendance?",
+   "if_not_buyer": {
+    "set_primary": "ai attendance system",
+    "note": "'biometric attendance system' results are machine sellers; keep 'ai attendance system'."
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "research",
+   "status": "ready",
+   "page": "/elv-consulting",
+   "query": "elv system",
+   "ask": "Live results in India: definitions and courses, or ELV design and contracting firms?",
+   "if_not_buyer": {
+    "set_primary": "elv consultant",
+    "note": "'elv system' is definition searches; it becomes a section of /elv-consulting, not a page."
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "research",
+   "status": "ready",
+   "page": "/elv-consulting/network-cabling-design",
+   "query": "structured cabling",
+   "ask": "Live results in India: installers and contractors, definitions, or design consultants?",
+   "if_not_buyer": {
+    "set_primary": null,
+    "note": "'structured cabling' searchers want installers; the page keeps no primary query until a design-intent query is found."
+   }
+  },
+  {
+   "id": "R5",
+   "kind": "research",
+   "status": "ready",
+   "page": "/ai-cctv-ludhiana",
+   "query": "cctv camera ludhiana",
+   "ask": "Live results: local shops and installers (map pack, directories) or product pages? Does /ai-cctv-ludhiana fit what ranks?",
+   "if_not_buyer": {
+    "set_primary": "cctv installation ludhiana",
+    "note": "'cctv camera ludhiana' is shop and product intent."
+   }
+  },
+  {
+   "id": "R6",
+   "kind": "research",
+   "status": "ready",
+   "page": "/insights/ai-cctv-price-in-india-what-it-should-cost",
+   "query": null,
+   "ask": "Read the article. For every rupee figure (e.g. Rs40,000, Rs600), is it a sourced market example with a link in the same paragraph, or could it read as a PGAK price? List any that break the no-public-prices rule. Report only; do not edit the article."
+  },
+  {
+   "id": "R7",
+   "kind": "research",
+   "status": "ready",
+   "page": "/insights/face-recognition-attendance-vs-biometric-machine",
+   "query": "face attendance machine",
+   "ask": "Live results in India: machine shopping pages, or comparisons? Would a rework of the existing comparison article fit, with a 'when to choose the machine' section?"
+  },
+  {
+   "id": "M1",
+   "kind": "research",
+   "part": "mac",
+   "status": "ready",
+   "page": null,
+   "query": null,
+   "ask": "Keyword Planner (Discover new keywords, India, English): retry seeds that returned no data on 30 Nov with variants: attendance system for factory / factory attendance system; construction site attendance system / labour attendance app; cctv attendance system; school security system / school cctv; retail shop security system / shop cctv; home security system / home cctv; ppe kit detection / ppe detection camera; virtual fencing cctv; cctv monitoring service; desk tracking / desk occupancy; late mark policy; cctv installation ludhiana. Record volume range and top-of-page bid (high) for each."
+  },
+  {
+   "id": "M2",
+   "kind": "research",
+   "part": "mac",
+   "status": "ready",
+   "page": null,
+   "query": null,
+   "ask": "Bing Webmaster Tools: is www.pgak.co.in added and is the sitemap submitted? Look only; if not signed in, record 'not signed in'."
+  },
+  {
+   "id": "Q1",
+   "kind": "change",
+   "status": "ready",
+   "page": "/",
+   "earliest": "2026-12-13",
+   "needs_owner": false,
+   "summary": "Home: move title, description and H1 off 'video analytics software' (owned by /video-analytics-software) onto 'AI CCTV for existing cameras'.",
+   "page_specific_files": [
+    "app/page.tsx"
+   ],
+   "replace": [
+    {
+     "file": "app/page.tsx",
+     "find": "title: \"AI CCTV Video Analytics & Security Assessment India | PGAK\",",
+     "to": "title: \"AI CCTV for Your Existing Cameras, Assessed On Site | PGAK\","
+    },
+    {
+     "file": "app/page.tsx",
+     "find": "\"PGAK helps factories, warehouses, offices and institutions assess existing CCTV, plan new installations and evaluate practical AI video analytics.\",",
+     "to": "\"AI CCTV for cameras you already own: we check each camera's view and stream first, then scope the analytics your site can actually use.\","
+    },
+    {
+     "file": "app/page.tsx",
+     "find": "<h1 id=\"hero-heading\">AI video analytics software for your existing CCTV</h1>",
+     "to": "<h1 id=\"hero-heading\">AI CCTV for the cameras you already have</h1>"
+    }
+   ],
+   "metric": "Search Console, page /: clicks excluding 'pgak' queries, impressions and position for 'ai cctv'; also /video-analytics-software position for 'video analytics software'.",
+   "revert_rule": "If clicks to / (excluding 'pgak' queries) fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change only."
+  },
+  {
+   "id": "Q2",
+   "kind": "change",
+   "status": "blocked",
+   "page": "/insights/what-is-video-analytics-software",
+   "needs_owner": true,
+   "summary": "Merge: move the best section of /insights/what-is-video-analytics-software into /video-analytics-software as one H2, then 301 the article to it.",
+   "manual": true
+  },
+  {
+   "id": "Q3",
+   "kind": "change",
+   "status": "blocked",
+   "page": "/insights/video-analytics-software-for-existing-cctv",
+   "needs_owner": true,
+   "summary": "Owner's 25 Nov article: merge into /insights/add-ai-to-existing-cctv-cameras, or give it a query neither page has. Owner to choose.",
+   "manual": true
+  },
+  {
+   "id": "Q4",
+   "kind": "change",
+   "status": "blocked",
+   "page": "/insights/cctv-footage-storage-how-many-days",
+   "needs_owner": true,
+   "summary": "Merge the 18 Nov duplicate into /insights/cctv-storage-how-many-days with a 301.",
+   "manual": true
+  },
+  {
+   "id": "Q5",
+   "kind": "change",
+   "status": "ready",
+   "page": "/ai-intruder-detection",
+   "earliest": "2026-12-14",
+   "needs_owner": false,
+   "depends_on": [
+    "R1"
+   ],
+   "summary": "Title onto the primary query 'intruder detection system' (or 'intruder detection' if R1 changed it).",
+   "page_specific_files": [
+    "app/ai-intruder-detection/page.tsx"
+   ],
+   "replace": [
+    {
+     "file": "app/ai-intruder-detection/page.tsx",
+     "find": "title: \"AI Intruder Detection for Your Existing CCTV | PGAK\",",
+     "to": "title: \"Intruder Detection System on Your Existing CCTV | PGAK\","
+    }
+   ],
+   "use_only_if": "R1 verdict is buyer or mixed. If R1 set the primary to 'intruder detection', do not apply; mark this item 'skipped' and leave the title as it is.",
+   "metric": "Search Console, page /ai-intruder-detection: clicks, impressions and position for 'intruder detection system' and 'intruder detection'.",
+   "revert_rule": "If clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert the title only."
+  },
+  {
+   "id": "Q6",
+   "kind": "change",
+   "status": "ready",
+   "page": "/smart-perimeter-protection",
+   "earliest": "2026-12-15",
+   "needs_owner": false,
+   "summary": "Title onto its primary query 'perimeter intrusion detection system'.",
+   "page_specific_files": [],
+   "replace": [
+    {
+     "file": "lib/solutions.ts",
+     "find": "      \"Smart Perimeter Protection — Virtual Fencing | PGAK\",",
+     "to": "      \"Perimeter Intrusion Detection System on CCTV | PGAK\","
+    }
+   ],
+   "metric": "Search Console, page /smart-perimeter-protection: clicks, impressions and position for 'perimeter intrusion detection system'.",
+   "revert_rule": "If clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert the title only."
+  },
+  {
+   "id": "Q7",
+   "kind": "change",
+   "status": "blocked",
+   "page": "/face-recognition-attendance-system",
+   "needs_owner": false,
+   "manual": true,
+   "summary": "Rewrite the template paragraphs it shares (47-51%) with /factory-security, /multi-site-cctv-monitoring, /ai-intruder-detection and /ai-cctv-for-warehouses so most of its text is its own. Needs a working session with the owner, not the daily run."
+  }
+ ]
+}

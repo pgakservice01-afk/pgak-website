@@ -1,0 +1,966 @@
+{
+ "pages": {
+  "/platform/vms-integration": {
+   "hash": "1f76eabcb70688e3",
+   "last_changed": "2026-11-30"
+  },
+  "/platform/deployment": {
+   "hash": "2953a2d42c703b9a",
+   "last_changed": "2026-11-30"
+  },
+  "/platform": {
+   "hash": "a24699f19bcb43a6",
+   "last_changed": "2026-11-30"
+  },
+  "/": {
+   "hash": "d77d1bd9ce1d3389",
+   "last_changed": "2026-11-30"
+  },
+  "/platform/capabilities": {
+   "hash": "fbab72413e2c4542",
+   "last_changed": "2026-11-30"
+  },
+  "/platform/compatibility": {
+   "hash": "656e5248081850e2",
+   "last_changed": "2026-11-30"
+  },
+  "/resources/evidence": {
+   "hash": "47cf4012281c073a",
+   "last_changed": "2026-11-30"
+  },
+  "/resources": {
+   "hash": "847e2d3241a317c8",
+   "last_changed": "2026-11-30"
+  },
+  "/resources/scope-worksheet": {
+   "hash": "09fa23bf20f425cc",
+   "last_changed": "2026-11-30"
+  },
+  "/partners": {
+   "hash": "f04d7acc2adb3619",
+   "last_changed": "2026-11-30"
+  },
+  "/resources/evaluation-method": {
+   "hash": "d8fe5da157212303",
+   "last_changed": "2026-11-30"
+  },
+  "/resources/storage-bandwidth": {
+   "hash": "75cabaf62182d506",
+   "last_changed": "2026-11-30"
+  },
+  "/industries": {
+   "hash": "a2ea3c5b2861a850",
+   "last_changed": "2026-11-30"
+  },
+  "/features": {
+   "hash": "27f1360fdfb12f50",
+   "last_changed": "2026-11-30"
+  },
+  "/solutions": {
+   "hash": "7797386689021b51",
+   "last_changed": "2026-11-30"
+  },
+  "/free-audit": {
+   "hash": "abb3b9d1aa4a28f0",
+   "last_changed": "2026-11-30"
+  },
+  "/pricing": {
+   "hash": "39fa0b95391ee87e",
+   "last_changed": "2026-11-30"
+  },
+  "/book-demo": {
+   "hash": "3fa525c6084d2fec",
+   "last_changed": "2026-11-30"
+  },
+  "/roi-calculator": {
+   "hash": "e76d1d37b82b0767",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/retrofit-vs-replacement": {
+   "hash": "c4dc45e3621852b1",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators": {
+   "hash": "c70ca87e1191a20a",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/cctv-storage": {
+   "hash": "a8bb16b1142a22ee",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/bandwidth-and-cloud-cost": {
+   "hash": "568b6baabf6ee43e",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/shrinkage-reduction": {
+   "hash": "1c57b2debbd4e968",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/attendance-admin-time": {
+   "hash": "2819d7f808e4b58b",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/investigation-time": {
+   "hash": "5e1381c145a5b4cc",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/false-alarm-cost": {
+   "hash": "07338dc8a3df3b61",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/retail-contribution": {
+   "hash": "6152e98148dd3b4b",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/multi-site-travel": {
+   "hash": "6482815e348c030c",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/anpr-gate-time": {
+   "hash": "ab4373c35ad4d5f8",
+   "last_changed": "2026-11-30"
+  },
+  "/calculators/electricity-cost": {
+   "hash": "723c53feaddf0f2b",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/case-studies": {
+   "hash": "341f9d7cd78b2243",
+   "last_changed": "2026-11-30"
+  },
+  "/insights": {
+   "hash": "6d6924701096dc2f",
+   "last_changed": "2026-11-30"
+  },
+  "/nri-property-security": {
+   "hash": "6ed466081488ce15",
+   "last_changed": "2026-11-30"
+  },
+  "/areas-we-serve": {
+   "hash": "f82f38e66e1989aa",
+   "last_changed": "2026-11-30"
+  },
+  "/elv-consulting": {
+   "hash": "048f77f2ab1d0e5b",
+   "last_changed": "2026-11-30"
+  },
+  "/elv-consulting/cctv-design": {
+   "hash": "ff2e97c53a4c00ea",
+   "last_changed": "2026-11-30"
+  },
+  "/elv-consulting/network-cabling-design": {
+   "hash": "e51dc3c0b0292a64",
+   "last_changed": "2026-11-30"
+  },
+  "/contact": {
+   "hash": "0601517d7ba7df00",
+   "last_changed": "2026-11-30"
+  },
+  "/about": {
+   "hash": "532855f8e78e10cb",
+   "last_changed": "2026-11-30"
+  },
+  "/leadership": {
+   "hash": "aeaf5cc8912c020a",
+   "last_changed": "2026-11-30"
+  },
+  "/our-story": {
+   "hash": "4c9398b4872010ec",
+   "last_changed": "2026-11-30"
+  },
+  "/brochure": {
+   "hash": "3e8213d9cefafc9b",
+   "last_changed": "2026-11-30"
+  },
+  "/privacy": {
+   "hash": "9b4f0e3405187bed",
+   "last_changed": "2026-11-30"
+  },
+  "/terms": {
+   "hash": "206d2ca161388cef",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-intruder-detection": {
+   "hash": "642b437fdcb32beb",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-for-offices": {
+   "hash": "6d2b72e4b2b8ec88",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-for-warehouses": {
+   "hash": "1b339fc55d0f4a0f",
+   "last_changed": "2026-11-30"
+  },
+  "/factory-security": {
+   "hash": "cf8d882117a4d99f",
+   "last_changed": "2026-11-30"
+  },
+  "/ppe-kit-detection": {
+   "hash": "06d7be2fbe364e81",
+   "last_changed": "2026-11-30"
+  },
+  "/retail-shop-security": {
+   "hash": "2dc03db523a6e0cd",
+   "last_changed": "2026-11-30"
+  },
+  "/residential-security": {
+   "hash": "93413e15d9f9d96b",
+   "last_changed": "2026-11-30"
+  },
+  "/hospital-security": {
+   "hash": "7793ee14f3551c88",
+   "last_changed": "2026-11-30"
+  },
+  "/school-security": {
+   "hash": "a27659beaf3cd1fd",
+   "last_changed": "2026-11-30"
+  },
+  "/smart-perimeter-protection": {
+   "hash": "645f8c521f2b3dbf",
+   "last_changed": "2026-11-30"
+  },
+  "/biometric-attendance": {
+   "hash": "e2035debc13dbcce",
+   "last_changed": "2026-11-30"
+  },
+  "/face-recognition-attendance-system": {
+   "hash": "90e6df8c161635a5",
+   "last_changed": "2026-11-30"
+  },
+  "/cctv-installation-company": {
+   "hash": "01b017a5284010d5",
+   "last_changed": "2026-11-30"
+  },
+  "/video-analytics-software": {
+   "hash": "9d67ffdaece6f1f9",
+   "last_changed": "2026-11-30"
+  },
+  "/attendance-system-for-factories": {
+   "hash": "317bc5ca154859c3",
+   "last_changed": "2026-11-30"
+  },
+  "/attendance-system-for-warehouses": {
+   "hash": "6acac5023aaf3750",
+   "last_changed": "2026-11-30"
+  },
+  "/attendance-system-for-offices": {
+   "hash": "a37d79d83d60f4ec",
+   "last_changed": "2026-11-30"
+  },
+  "/desk-tracking": {
+   "hash": "7051756485d107ce",
+   "last_changed": "2026-11-30"
+  },
+  "/attendance-system-for-schools": {
+   "hash": "a573fe84deae0e97",
+   "last_changed": "2026-11-30"
+  },
+  "/attendance-system-for-construction-sites": {
+   "hash": "7dff137f33894d49",
+   "last_changed": "2026-11-30"
+  },
+  "/industrial-cctv": {
+   "hash": "c868a21e01e6ae47",
+   "last_changed": "2026-11-30"
+  },
+  "/commercial-cctv": {
+   "hash": "fd184973bbcaabc5",
+   "last_changed": "2026-11-30"
+  },
+  "/remote-cctv-monitoring": {
+   "hash": "4cdf1faa2f2378ad",
+   "last_changed": "2026-11-30"
+  },
+  "/multi-site-cctv-monitoring": {
+   "hash": "c0ee4e7dd185af31",
+   "last_changed": "2026-11-30"
+  },
+  "/anpr-number-plate-recognition": {
+   "hash": "a97a1acee2cda060",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-software-uae": {
+   "hash": "42fbaed45cd657ac",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-software-saudi-arabia": {
+   "hash": "605d89b449e48f19",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-software-qatar": {
+   "hash": "1e7c0d9a56b8c082",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-software-mexico": {
+   "hash": "815c6f18a683e440",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-software-colombia": {
+   "hash": "a3e55bb3521a9ca7",
+   "last_changed": "2026-11-30"
+  },
+  "/features/face-recognition": {
+   "hash": "b233ab19e7d922ca",
+   "last_changed": "2026-11-30"
+  },
+  "/features/false-alarm-filtering": {
+   "hash": "450c72ab3585ff1c",
+   "last_changed": "2026-11-30"
+  },
+  "/features/intrusion-alerts": {
+   "hash": "37f5c3e2bc81d643",
+   "last_changed": "2026-11-30"
+  },
+  "/features/attendance-automation": {
+   "hash": "e4a512eaa32da4e1",
+   "last_changed": "2026-11-30"
+  },
+  "/features/vehicle-and-anpr": {
+   "hash": "bb2ea1bf1eb5742c",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/natural-language-search": {
+   "hash": "19cc2783582e25f9",
+   "last_changed": "2026-11-30"
+  },
+  "/features/loitering-detection": {
+   "hash": "7f0be51ac91950ac",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/cross-camera-search": {
+   "hash": "8a9b24375fc62dcd",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/event-summaries": {
+   "hash": "62a49f25fa607b68",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/custom-text-alerts": {
+   "hash": "0dc136831acdb481",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/edge-ai": {
+   "hash": "978892cd8236a66c",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/object-classification": {
+   "hash": "8f856ab69794f708",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/virtual-perimeter": {
+   "hash": "613ed94541ec7686",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/loitering": {
+   "hash": "025ebaa7f2fd0c01",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/ptz-tracking": {
+   "hash": "ccb1211027947201",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/people-counting": {
+   "hash": "a3be0aad6d650aa2",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/tailgating": {
+   "hash": "89b113f741e44098",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/number-plates": {
+   "hash": "18f8cc331b71e6bc",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/queue-analytics": {
+   "hash": "b827f379edfae5f0",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/onsite-learning": {
+   "hash": "306f12119f21220c",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/scene-change": {
+   "hash": "897daba242cbddb5",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/ppe-detection": {
+   "hash": "68d5f859159fd7e8",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/sound-classification": {
+   "hash": "d197a10f4cef13cb",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/privacy-masking": {
+   "hash": "968d0f599eb72287",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/low-light-ai": {
+   "hash": "da57758027f8b44d",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/smoke-flame": {
+   "hash": "be7b1c0823c65285",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/abandoned-object": {
+   "hash": "45fe07f846abba47",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/onvif-integration": {
+   "hash": "617959472d7cbd5f",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-jalandhar": {
+   "hash": "46bcdd99dae31280",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/two-way-audio": {
+   "hash": "6278f024474cf059",
+   "last_changed": "2026-11-30"
+  },
+  "/features/guides/weapon-detection": {
+   "hash": "4da030093a68489f",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-ludhiana": {
+   "hash": "4c4a696bc703e44d",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-amritsar": {
+   "hash": "547fa097e4fd6080",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-chandigarh-mohali": {
+   "hash": "e8517bf805581663",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-patiala": {
+   "hash": "1abad38a323aa3d6",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-bathinda": {
+   "hash": "15c329a3e157e75d",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-mandi-gobindgarh": {
+   "hash": "231c2a084b75d6c1",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-khanna": {
+   "hash": "7008a9985bfd404c",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-moga": {
+   "hash": "58a04294fc5f4f75",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-hoshiarpur": {
+   "hash": "439138ae1c7d662d",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-batala": {
+   "hash": "fc593ea1f612ecd6",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-delhi-ncr": {
+   "hash": "fd8034342081c3d8",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-noida": {
+   "hash": "db1284bec05c70f6",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-gurugram": {
+   "hash": "0a94af63216b45fa",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-mumbai": {
+   "hash": "6a74e4ae2e9def9b",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-bengaluru": {
+   "hash": "e13f527db3a21d83",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-jaipur": {
+   "hash": "97ce7830ee264e7c",
+   "last_changed": "2026-11-30"
+  },
+  "/ai-cctv-coimbatore": {
+   "hash": "0cedec32539351d8",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/case-studies/retail-false-alarms-jaipur": {
+   "hash": "c9090f0f01db7797",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/case-studies/warehouse-shrinkage-ludhiana": {
+   "hash": "cdcf5b3f0d250131",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/case-studies/factory-gate-attendance-coimbatore": {
+   "hash": "0076204e10ff54b6",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/case-studies/housing-society-gate-log": {
+   "hash": "a512d957484d38a0",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-for-construction-site-india": {
+   "hash": "da415afd6edee7da",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-camera-mounting-height-guide": {
+   "hash": "eec69afa99a8b79d",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-camera-layout-plan-drawing": {
+   "hash": "faa670a32aede12e",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-for-school-bus-india-what-to-check": {
+   "hash": "7d7ad39fabbf5a96",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-camera-showing-offline-phone-app": {
+   "hash": "501f99c252aaf08f",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/can-hotel-give-cctv-footage-india": {
+   "hash": "79a44cd2c59480bb",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/view-cctv-camera-on-mobile-when-away": {
+   "hash": "133575f1cdef3bbc",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/review-cctv-footage-faster": {
+   "hash": "db36511b3491211f",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/digital-attendance-vs-time-attendance-system": {
+   "hash": "c1efe78be2e183c4",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ppe-vest-detection-existing-cctv": {
+   "hash": "c1e080b2be256062",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/can-cctv-footage-be-enhanced": {
+   "hash": "c3e1b2dccdf6d8e2",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/video-analytics-software-for-existing-cctv": {
+   "hash": "5215d5949e427794",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/top-ai-video-analytics-for-factories": {
+   "hash": "79f2278cb566496c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-long-does-a-cctv-camera-last": {
+   "hash": "e318e535170637a5",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-video-loss-causes-how-to-trace": {
+   "hash": "2ab806d96538fd2c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-cctv-without-subscription": {
+   "hash": "a245c7387e7771be",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/download-cctv-footage-to-usb-keep-original": {
+   "hash": "c7c903eddbc9b613",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/wireless-cctv-camera-night-vision-recorder-guide": {
+   "hash": "55c4f58906b74f93",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/solar-cctv-camera-farm-no-mains-power": {
+   "hash": "36302251574fe1dc",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/school-cctv-budget-what-to-ask-before-you-buy": {
+   "hash": "c859a45d92db5588",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/what-decides-how-many-cameras-one-ai-server-handles": {
+   "hash": "6cd4c2d68b5c768c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-to-tell-if-cctv-camera-really-has-ai": {
+   "hash": "f917a788e95a49ee",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-nvr-vs-analytics-box-existing-ip-cameras": {
+   "hash": "331857857b177e64",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/poe-switch-cctv-camera-power-budget": {
+   "hash": "0c57defe1639446c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-to-test-cctv-night-vision": {
+   "hash": "d896f03552297d49",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-maintenance-checklist-for-business": {
+   "hash": "7ba5ae13dcaa85be",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/who-can-view-cctv-footage-at-work": {
+   "hash": "950dc83c0fa5154c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-readiness-audit-checklist": {
+   "hash": "b2e5d5ac4110cc54",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-power-backup-checklist": {
+   "hash": "782cecb523f7e85a",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-footage-storage-how-many-days": {
+   "hash": "6d8bf4dfcd34b493",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-timestamps-match-dispatch-records": {
+   "hash": "5d2ae6705ba45c0a",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-counting-vs-sku-verification": {
+   "hash": "431fcc3eede48574",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/compare-ai-video-analytics-suppliers-india": {
+   "hash": "c70db9944198c788",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-total-cost-of-ownership-5-years": {
+   "hash": "141b6d55eab1b002",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/pharmacy-medical-store-security": {
+   "hash": "55a2c9b6280f25a1",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/textile-unit-security-attendance": {
+   "hash": "6b35b4398cc008a9",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/showroom-retail-shrinkage": {
+   "hash": "85688eccb76e11a7",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/rice-sheller-grain-mandi-security": {
+   "hash": "efd654a9b4a05714",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/housing-society-gate-management": {
+   "hash": "6b0a395081632983",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cold-storage-monitoring-cameras": {
+   "hash": "af3d88f1d4e76c1d",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/jewellery-shop-security-india": {
+   "hash": "a7471fdc7aef4487",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/restaurant-kitchen-attendance-hygiene": {
+   "hash": "929246576fd0ddba",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/hotel-security-and-staff-attendance": {
+   "hash": "2fcf22e939d38f9b",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/petrol-pump-security-cameras": {
+   "hash": "097d40cf62fb3b3a",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-signage-requirements-india": {
+   "hash": "bb4a6f095b6ce0b6",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-workplace-privacy-india": {
+   "hash": "19d9091ccc607fb2",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/what-to-do-day-after-a-theft": {
+   "hash": "7f1d5ce264a5c765",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/people-counting-footfall-cctv": {
+   "hash": "ee5036d7e372c75b",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/does-ai-work-with-tapo-imou-qubo-cameras": {
+   "hash": "cf21df5af4f251ca",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-footage-legal-evidence-india": {
+   "hash": "b6a28fea2a640dd4",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/anpr-number-plate-recognition-when-it-works": {
+   "hash": "ea2bae1844291f75",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-monsoon-failures": {
+   "hash": "20fbd46aac3c09ba",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-blind-spots-where-thieves-look": {
+   "hash": "0bd32849345d2c59",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ip-vs-analogue-cameras-india": {
+   "hash": "1f64c2e4ee64e5bf",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-new-rule-2026-india-stqc-er-compliance": {
+   "hash": "44d08b1081296042",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/loitering-detection-explained": {
+   "hash": "e4a6f0a63024a3d7",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/dvr-vs-nvr-which-do-you-have": {
+   "hash": "920e76e8f804fc99",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-storage-how-many-days": {
+   "hash": "0ec62622d2f288df",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/face-recognition-low-light-gate": {
+   "hash": "ec3f78ff787f2ab7",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/camera-resolution-vs-distance": {
+   "hash": "46d381656d959e9e",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-many-photos-face-enrolment": {
+   "hash": "295698171e7b91f2",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-cabling-corner-cutting": {
+   "hash": "202b1aad7b22e3c5",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/can-a-photo-fool-face-attendance": {
+   "hash": "7fb45cdbb5bbd744",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/masks-helmets-turbans-face-recognition": {
+   "hash": "944446635adcb833",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/face-recognition-accuracy-what-affects-it": {
+   "hash": "fd7db8201e387d11",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/late-mark-policy-design": {
+   "hash": "7aa3d404de5ab1a7",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/attendance-seasonal-peak-workforce": {
+   "hash": "b937a7fb13e3f679",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/onboarding-employee-into-attendance": {
+   "hash": "ab07a1c4e3efb8ae",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/attendance-24x7-three-shift-operation": {
+   "hash": "2a0ccdff759e1e57",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/overtime-disputes-common-causes": {
+   "hash": "1fc12d970edd84f4",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/migrating-attendance-system-without-losing-history": {
+   "hash": "65109e377a93d309",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/employee-refuses-biometric-consent": {
+   "hash": "15dcb9ec6b8dcd9c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/attendance-data-retention-what-to-delete": {
+   "hash": "75b5007f9ba1181b",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/geofencing-attendance-field-staff": {
+   "hash": "a4c37f88ef5aab8a",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/biometric-attendance-machine-price-in-india": {
+   "hash": "6c001cb22c85dc37",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/fingerprint-attendance-system-why-it-fails": {
+   "hash": "5d89753e37c7b160",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/what-to-check-before-buying-attendance-system": {
+   "hash": "a8ed3c63e5dc3d2c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/what-is-video-analytics-software": {
+   "hash": "a2d432924d06fa53",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/shift-management-attendance-india": {
+   "hash": "2f9ebdfc2b852161",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/reuse-existing-cctv-or-replace": {
+   "hash": "0d5c8295042c5da5",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/attendance-leave-management-integration": {
+   "hash": "9aad7377886f04d1",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/replace-attendance-register-with-camera": {
+   "hash": "87fb5343ea904c7e",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/night-shift-attendance-tracking": {
+   "hash": "26b7c10a582a7d60",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/multi-location-attendance-management": {
+   "hash": "6764d9bd8c407ac1",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-to-stop-proxy-attendance": {
+   "hash": "bf7516596033a357",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-to-choose-a-cctv-installation-company": {
+   "hash": "dd86568f759b138e",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-camera-offline-how-to-know": {
+   "hash": "4793c0d8db14fe77",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-many-cameras-does-a-warehouse-need": {
+   "hash": "dd211063d4de5d9b",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/biometric-attendance-payroll-integration": {
+   "hash": "2e764fbbf1edac9f",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-amc-what-should-it-include": {
+   "hash": "8202959bad92a34e",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/attendance-system-for-contract-labour": {
+   "hash": "d0cd0201980ff6d3",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-cctv-false-alarms-how-to-reduce": {
+   "hash": "549b7cda887c34da",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/attendance-records-law-india": {
+   "hash": "6d4c92b8dccaae06",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-cctv-vs-security-guard-cost": {
+   "hash": "0cf972eda0b9cd3f",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/aadhaar-based-attendance-and-aebas-explained": {
+   "hash": "cd7f6e5f686e6e04",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/add-ai-to-existing-cctv-cameras": {
+   "hash": "1862b7f040e78a6c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/is-ai-cctv-legal-in-india-dpdp-act": {
+   "hash": "0542e1a8c9e4a994",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/does-ai-cctv-work-without-internet": {
+   "hash": "da7de602e31d8035",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-cctv-vs-normal-cctv": {
+   "hash": "f5d64b3ea0ccc43c",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/cctv-camera-tampering-detection": {
+   "hash": "38226a869d4347d6",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-many-cctv-cameras-does-a-factory-need": {
+   "hash": "a9d75a8c822fa96b",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-cctv-price-in-india-what-it-should-cost": {
+   "hash": "e44268d456abf529",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/best-ai-cctv-camera-for-warehouses-india": {
+   "hash": "e776f8e6a6a09b55",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-does-ai-intruder-detection-work": {
+   "hash": "0d0bd6633009aee3",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/face-recognition-attendance-vs-biometric-machine": {
+   "hash": "679c7adfcac9f593",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/stop-threats-before-they-happen": {
+   "hash": "d8b256fefbf7bf41",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/nobody-can-watch-120-camera-feeds": {
+   "hash": "1144479875dcdac9",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/1000-alerts-only-one-is-real": {
+   "hash": "9cd9d11abba85b7a",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/where-to-place-cctv-cameras-for-ai-detection": {
+   "hash": "de1b787385f2f3ed",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/ai-cctv-for-small-shops-worth-it": {
+   "hash": "3f085feda2544794",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/why-biometric-attendance-machines-fail-at-the-factory-gate": {
+   "hash": "d65e4c7b4694ebdf",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/how-many-of-your-cameras-can-actually-recognize-a-face": {
+   "hash": "129480d6765947b2",
+   "last_changed": "2026-11-30"
+  },
+  "/insights/your-dvr-records-the-theft-it-doesnt-stop-it": {
+   "hash": "6013ef6d3d5bac4b",
+   "last_changed": "2026-11-30"
+  }
+ },
+ "snapshot_date": "2026-11-30",
+ "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
+}

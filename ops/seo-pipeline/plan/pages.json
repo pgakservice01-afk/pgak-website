@@ -1,0 +1,2716 @@
+{
+ "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
+ "updated": "2026-11-30",
+ "pages": [
+  {
+   "page": "/",
+   "primary_query": "ai cctv",
+   "primary_label": "ai cctv (100–1K, bid ₹80)",
+   "primary_data": "100–1K, bid ₹80",
+   "supporting": [
+    "pgak",
+    "ai cctv software"
+   ],
+   "status": "Proposed",
+   "note": "Stop competing with /video-analytics-software: move the H1 and title off 'video analytics software'. Not before 13 Dec (edited 29 Nov).",
+   "impressions_90d": 889,
+   "clicks_90d": 81
+  },
+  {
+   "page": "/about",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 338,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/contact",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 321,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/ai-cctv-bengaluru",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 236,
+   "clicks_90d": 4
+  },
+  {
+   "page": "/pricing",
+   "primary_query": null,
+   "primary_label": "Not a price target",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Guide rule: no real prices, no price page. Owner rule: no public prices. Keep for quotes, not for 'price' queries.",
+   "impressions_90d": 231,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/features",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 183,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/ai-intruder-detection",
+   "primary_query": "intruder detection system",
+   "primary_label": "intruder detection system (1K–10K, bid ₹139)",
+   "primary_data": "1K–10K, bid ₹139",
+   "supporting": [
+    "intruder detection"
+   ],
+   "status": "Proposed",
+   "note": "Check first: 'network intruder detection' is a different (IT) intent.",
+   "impressions_90d": 171,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/ai-cctv-ludhiana",
+   "primary_query": "cctv camera ludhiana",
+   "primary_label": "cctv camera ludhiana (100–1K, bid ₹12)",
+   "primary_data": "100–1K, bid ₹12",
+   "supporting": [
+    "cctv installation ludhiana"
+   ],
+   "status": "Proposed",
+   "note": "Only city where PGAK installs with its own team.",
+   "impressions_90d": 167,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/ai-cctv-chandigarh-mohali",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 151,
+   "clicks_90d": 9
+  },
+  {
+   "page": "/video-analytics-software",
+   "primary_query": "video analytics software",
+   "primary_label": "video analytics software (100–1K, bid ₹153)",
+   "primary_data": "100–1K, bid ₹153",
+   "supporting": [
+    "ai video analytics",
+    "cctv video analytics software"
+   ],
+   "status": "Proposed",
+   "note": "Four pages chase this query; this page should own it. Position 37–58 now.",
+   "impressions_90d": 150,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/areas-we-serve",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 143,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/cctv-installation-company",
+   "primary_query": "cctv installation company",
+   "primary_label": "cctv installation company (100–1K, bid ₹43)",
+   "primary_data": "100–1K, bid ₹43",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "'near me' queries (10K–100K) are won by the Business Profile, which is unverified.",
+   "impressions_90d": 130,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/solutions",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 127,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-noida",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 127,
+   "clicks_90d": 7
+  },
+  {
+   "page": "/ai-cctv-delhi-ncr",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 124,
+   "clicks_90d": 7
+  },
+  {
+   "page": "/ai-cctv-for-offices",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "GSC: 'ai cctv camera for attendance' position 11.",
+   "impressions_90d": 119,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/features/guides/ppe-detection",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 111,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 109,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/intrusion-alerts",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 106,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/ai-cctv-mumbai",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 101,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/ai-cctv-for-warehouses",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "warehouse cctv"
+   ],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 97,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/smart-perimeter-protection",
+   "primary_query": "perimeter intrusion detection system",
+   "primary_label": "perimeter intrusion detection system (100–1K, bid ₹136)",
+   "primary_data": "100–1K, bid ₹136",
+   "supporting": [
+    "perimeter intrusion detection"
+   ],
+   "status": "Proposed",
+   "note": "Must not target 'intruder detection system' (assigned to /ai-intruder-detection).",
+   "impressions_90d": 90,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/biometric-attendance",
+   "primary_query": "ai attendance system",
+   "primary_label": "ai attendance system (100–1K, bid ₹103)",
+   "primary_data": "100–1K, bid ₹103",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Check first: 'biometric attendance system' (1K–10K) searchers want fingerprint machines, which PGAK does not sell. Must not target 'face recognition attendance system'.",
+   "impressions_90d": 86,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/face-recognition-attendance-system",
+   "primary_query": "face recognition attendance system",
+   "primary_label": "face recognition attendance system (1K–10K, bid ₹148)",
+   "primary_data": "1K–10K, bid ₹148",
+   "supporting": [
+    "face attendance system",
+    "attendance system using face recognition"
+   ],
+   "status": "Proposed",
+   "note": "Overlaps /biometric-attendance; shares about half its text with other template pages.",
+   "impressions_90d": 83,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/hospital-security",
+   "primary_query": "hospital security system",
+   "primary_label": "hospital security system (10–100)",
+   "primary_data": "10–100",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "GSC: 'hospital cctv and access control' at position 66.",
+   "impressions_90d": 79,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/industrial-cctv",
+   "primary_query": "industrial cctv",
+   "primary_label": "industrial cctv (100–1K, bid ₹57)",
+   "primary_data": "100–1K, bid ₹57",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Overlaps /factory-security; position 29.",
+   "impressions_90d": 78,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/residential-security",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Keyword Planner returned no data.",
+   "impressions_90d": 75,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/features/loitering-detection",
+   "primary_query": "loitering detection",
+   "primary_label": "loitering detection (100–1K)",
+   "primary_data": "100–1K",
+   "supporting": [
+    "loitering detection system"
+   ],
+   "status": "Proposed",
+   "note": "/insights/loitering-detection-explained must not target this.",
+   "impressions_90d": 75,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/ai-cctv-mandi-gobindgarh",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 72,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/face-recognition",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 66,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/vehicle-and-anpr",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 66,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/ai-cctv-gurugram",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 59,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-jaipur",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 59,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/school-security",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Keyword Planner returned no data.",
+   "impressions_90d": 57,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/retail-shop-security",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Keyword Planner returned no data.",
+   "impressions_90d": 51,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/ai-cctv-amritsar",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 50,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/attendance-system-for-warehouses",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Cluster page.",
+   "impressions_90d": 46,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/remote-cctv-monitoring",
+   "primary_query": "remote cctv monitoring",
+   "primary_label": "remote cctv monitoring (10–100, bid ₹76)",
+   "primary_data": "10–100, bid ₹76",
+   "supporting": [],
+   "status": "Proposed",
+   "note": null,
+   "impressions_90d": 44,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/attendance-system-for-offices",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Cluster page.",
+   "impressions_90d": 43,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/book-demo",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 40,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/attendance-system-for-factories",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Cluster page; no data for 'attendance system for factory'.",
+   "impressions_90d": 31,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/attendance-system-for-schools",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Cluster page.",
+   "impressions_90d": 30,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/attendance-system-for-construction-sites",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Cluster page; no data for 'construction site attendance system'.",
+   "impressions_90d": 30,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/ai-cctv-jalandhar",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 27,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/roi-calculator",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 24,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/factory-security",
+   "primary_query": "factory security system",
+   "primary_label": "factory security system (10–100, bid ₹155)",
+   "primary_data": "10–100, bid ₹155",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Shares 48–51% of its text with 3 other template pages.",
+   "impressions_90d": 24,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/terms",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 19,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-coimbatore",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 18,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/features/false-alarm-filtering",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 15,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/attendance-automation",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 15,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-khanna",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 14,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-hoshiarpur",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 14,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/ai-cctv-software-colombia",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Country page; under 15 impressions in 90 days.",
+   "impressions_90d": 12,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-batala",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 11,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-moga",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 10,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/custom-text-alerts",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 8,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-software-saudi-arabia",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Country page; under 15 impressions in 90 days.",
+   "impressions_90d": 7,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/commercial-cctv",
+   "primary_query": "commercial cctv",
+   "primary_label": "commercial cctv (100–1K, bid ₹30)",
+   "primary_data": "100–1K, bid ₹30",
+   "supporting": [],
+   "status": "Proposed",
+   "note": null,
+   "impressions_90d": 6,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-software-mexico",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Country page; under 15 impressions in 90 days.",
+   "impressions_90d": 6,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/partners",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/multi-site-cctv-monitoring",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No Keyword Planner data; shares half its text with template pages.",
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-software-qatar",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Country page; under 15 impressions in 90 days.",
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-software-uae",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Country page; under 15 impressions in 90 days.",
+   "impressions_90d": 1,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/platform",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/platform/compatibility",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/platform/deployment",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/platform/capabilities",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/platform/vms-integration",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/resources",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/resources/evidence",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/resources/evaluation-method",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/resources/scope-worksheet",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/resources/storage-bandwidth",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Tool query 'cctv storage calculator' (1K–10K) belongs to /calculators/cctv-storage.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/industries",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/free-audit",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/retrofit-vs-replacement",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/cctv-storage",
+   "primary_query": "cctv storage calculator",
+   "primary_label": "cctv storage calculator (1K–10K)",
+   "primary_data": "1K–10K",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Article cctv-storage-how-many-days keeps the 'how many days' queries.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/bandwidth-and-cloud-cost",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/shrinkage-reduction",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/investigation-time",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/attendance-admin-time",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/false-alarm-cost",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/multi-site-travel",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/anpr-gate-time",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/retail-contribution",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/electricity-cost",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/nri-property-security",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/elv-consulting",
+   "primary_query": "elv consultant",
+   "primary_label": "elv consultant (10–100)",
+   "primary_data": "10–100",
+   "supporting": [
+    "elv design"
+   ],
+   "status": "Proposed",
+   "note": "Check first: 'elv system' (1K–10K) looks like definition searches.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/elv-consulting/cctv-design",
+   "primary_query": "cctv design",
+   "primary_label": "cctv design (10–100)",
+   "primary_data": "10–100",
+   "supporting": [
+    "cctv layout",
+    "cctv camera placement",
+    "cctv blind spot"
+   ],
+   "status": "Proposed",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/elv-consulting/network-cabling-design",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "structured cabling"
+   ],
+   "status": "Proposed",
+   "note": "Check first: 'structured cabling' searchers want installers; we design only.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/leadership",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/our-story",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/brochure",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/privacy",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ppe-kit-detection",
+   "primary_query": "ppe detection",
+   "primary_label": "ppe detection (100–1K)",
+   "primary_data": "100–1K",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "/features/guides/ppe-detection must not target this.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/desk-tracking",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No data; check the claims register before promoting.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/anpr-number-plate-recognition",
+   "primary_query": "anpr system",
+   "primary_label": "anpr system (100–1K, bid ₹42)",
+   "primary_data": "100–1K, bid ₹42",
+   "supporting": [
+    "number plate recognition system",
+    "anpr camera"
+   ],
+   "status": "Proposed",
+   "note": "ANPR is 'limited pilot' in the claims register: the page must not claim more.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/natural-language-search",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/cross-camera-search",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/event-summaries",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/edge-ai",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/object-classification",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/virtual-perimeter",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/loitering",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/number-plates",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/ptz-tracking",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/people-counting",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/queue-analytics",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/tailgating",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/onsite-learning",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/scene-change",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/sound-classification",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/privacy-masking",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/low-light-ai",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/smoke-flame",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/weapon-detection",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/abandoned-object",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/two-way-audio",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/features/guides/onvif-integration",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Must not target a query owned by a solution page.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-patiala",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-cctv-bathinda",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [
+    "cctv camera <city>"
+   ],
+   "status": "Hold",
+   "note": "City page; check first whether PGAK serves that city before targeting 'cctv camera <city>'.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-storage-how-many-days",
+   "primary_query": "cctv camera storage capacity in days",
+   "primary_label": "cctv camera storage capacity in days (100–1K)",
+   "primary_data": "100–1K",
+   "supporting": [
+    "how many days cctv footage is stored"
+   ],
+   "status": "Done",
+   "note": "2,406 impressions, position 8. Keep.",
+   "impressions_90d": 2406,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/aadhaar-based-attendance-and-aebas-explained",
+   "primary_query": "aebas",
+   "primary_label": "aebas (1K–10K)",
+   "primary_data": "1K–10K",
+   "supporting": [
+    "aebas attendance"
+   ],
+   "status": "Done",
+   "note": "Halo: government staff, not buyers.",
+   "impressions_90d": 1407,
+   "clicks_90d": 4
+  },
+  {
+   "page": "/insights/attendance-records-law-india",
+   "primary_query": "is attendance register mandatory",
+   "primary_label": "is attendance register mandatory",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 841,
+   "clicks_90d": 7
+  },
+  {
+   "page": "/insights/ai-cctv-price-in-india-what-it-should-cost",
+   "primary_query": "ai cctv camera price",
+   "primary_label": "ai cctv camera price (100–1K)",
+   "primary_data": "100–1K",
+   "supporting": [
+    "ai camera price"
+   ],
+   "status": "Proposed",
+   "note": "Check: the ₹ figures in it against the no-public-prices rule. /pricing must not target price queries.",
+   "impressions_90d": 540,
+   "clicks_90d": 8
+  },
+  {
+   "page": "/insights/employee-refuses-biometric-consent",
+   "primary_query": "no biometric",
+   "primary_label": "no biometric",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 419,
+   "clicks_90d": 7
+  },
+  {
+   "page": "/insights/biometric-attendance-machine-price-in-india",
+   "primary_query": "बायोमेट्रिक मशीन की कीमत",
+   "primary_label": "बायोमेट्रिक मशीन की कीमत",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 227,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/fingerprint-attendance-system-why-it-fails",
+   "primary_query": "fingerprint attendance system",
+   "primary_label": "fingerprint attendance system (1K–10K)",
+   "primary_data": "1K–10K",
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Overlaps why-biometric-attendance-machines-fail-at-the-factory-gate ('diagnose before replacing').",
+   "impressions_90d": 226,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/does-ai-cctv-work-without-internet",
+   "primary_query": "can an ai video surveillance system operate if the internet connection is lost?",
+   "primary_label": "can an ai video surveillance system operate if the internet connection is lost?",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 211,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/attendance-system-for-contract-labour",
+   "primary_query": "contract attendance",
+   "primary_label": "contract attendance",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 204,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/how-to-stop-proxy-attendance",
+   "primary_query": "proxy attendance",
+   "primary_label": "proxy attendance (100–1K)",
+   "primary_data": "100–1K",
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 203,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/add-ai-to-existing-cctv-cameras",
+   "primary_query": "ai nvr for existing ip cameras",
+   "primary_label": "ai nvr for existing ip cameras",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 186,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/insights/cctv-new-rule-2026-india-stqc-er-compliance",
+   "primary_query": "cctv",
+   "primary_label": "cctv",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 169,
+   "clicks_90d": 5
+  },
+  {
+   "page": "/insights/camera-resolution-vs-distance",
+   "primary_query": "distance resolution",
+   "primary_label": "distance resolution",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 169,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/attendance-data-retention-what-to-delete",
+   "primary_query": "mp board",
+   "primary_label": "mp board",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 151,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/how-many-cctv-cameras-does-a-factory-need",
+   "primary_query": "camera setup for factory",
+   "primary_label": "camera setup for factory",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 145,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/how-does-ai-intruder-detection-work",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Must not target 'intruder detection system'.",
+   "impressions_90d": 143,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/how-many-of-your-cameras-can-actually-recognize-a-face",
+   "primary_query": "faces",
+   "primary_label": "faces",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 140,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/is-ai-cctv-legal-in-india-dpdp-act",
+   "primary_query": "in india",
+   "primary_label": "in india",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 125,
+   "clicks_90d": 5
+  },
+  {
+   "page": "/insights/best-ai-cctv-camera-for-warehouses-india",
+   "primary_query": "india ai cctv market",
+   "primary_label": "india ai cctv market",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 109,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/cctv-amc-what-should-it-include",
+   "primary_query": "cctv amc",
+   "primary_label": "cctv amc (100–1K, bid ₹49)",
+   "primary_data": "100–1K, bid ₹49",
+   "supporting": [],
+   "status": "Done",
+   "note": "Position 23.",
+   "impressions_90d": 104,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/cctv-camera-offline-how-to-know",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 101,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/attendance-leave-management-integration",
+   "primary_query": "leave and attendance",
+   "primary_label": "leave and attendance",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 90,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/late-mark-policy-design",
+   "primary_query": "late mark",
+   "primary_label": "late mark",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 85,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/can-a-photo-fool-face-attendance",
+   "primary_query": "impose face on picture",
+   "primary_label": "impose face on picture",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 75,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/why-biometric-attendance-machines-fail-at-the-factory-gate",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 70,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/attendance-24x7-three-shift-operation",
+   "primary_query": "night attendance",
+   "primary_label": "night attendance",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 66,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/migrating-attendance-system-without-losing-history",
+   "primary_query": "attendance system migration testing",
+   "primary_label": "attendance system migration testing",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 60,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/your-dvr-records-the-theft-it-doesnt-stop-it",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 60,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/shift-management-attendance-india",
+   "primary_query": "night shift",
+   "primary_label": "night shift",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 56,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/reuse-existing-cctv-or-replace",
+   "primary_query": "both",
+   "primary_label": "both",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 55,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/night-shift-attendance-tracking",
+   "primary_query": "night attendance",
+   "primary_label": "night attendance",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 50,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/where-to-place-cctv-cameras-for-ai-detection",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 40,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/face-recognition-attendance-vs-biometric-machine",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 37,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/masks-helmets-turbans-face-recognition",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 36,
+   "clicks_90d": 3
+  },
+  {
+   "page": "/insights/how-many-cameras-does-a-warehouse-need",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 35,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-footage-storage-how-many-days",
+   "primary_query": null,
+   "primary_label": "Merge",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Duplicate of cctv-storage-how-many-days (published 18 Nov). 301 into it.",
+   "impressions_90d": 34,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/ai-cctv-vs-normal-cctv",
+   "primary_query": "ai camera vs normal camera",
+   "primary_label": "ai camera vs normal camera",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 34,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/how-to-choose-a-cctv-installation-company",
+   "primary_query": "www.pgak.co.in",
+   "primary_label": "www.pgak.co.in",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 33,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-camera-tampering-detection",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 30,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/case-studies",
+   "primary_query": null,
+   "primary_label": "Not a search target (brand, navigation or legal)",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 29,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/face-recognition-accuracy-what-affects-it",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 21,
+   "clicks_90d": 2
+  },
+  {
+   "page": "/insights/ai-cctv-false-alarms-how-to-reduce",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 17,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/overtime-disputes-common-causes",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 15,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/ai-cctv-vs-security-guard-cost",
+   "primary_query": "www.pgak.co.in",
+   "primary_label": "www.pgak.co.in",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 14,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/ai-cctv-for-small-shops-worth-it",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 14,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/how-many-photos-face-enrolment",
+   "primary_query": "www.pgak.co.in",
+   "primary_label": "www.pgak.co.in",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 13,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/onboarding-employee-into-attendance",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 13,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/what-decides-how-many-cameras-one-ai-server-handles",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 11,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-timestamps-match-dispatch-records",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 11,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/dvr-vs-nvr-which-do-you-have",
+   "primary_query": "dvr check",
+   "primary_label": "dvr check",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 11,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-signage-requirements-india",
+   "primary_query": "cctv quotes",
+   "primary_label": "cctv quotes",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 10,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/biometric-attendance-payroll-integration",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 10,
+   "clicks_90d": 1
+  },
+  {
+   "page": "/insights/geofencing-attendance-field-staff",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 9,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/ai-nvr-vs-analytics-box-existing-ip-cameras",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 8,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/petrol-pump-security-cameras",
+   "primary_query": "cctv for petrol pump",
+   "primary_label": "cctv for petrol pump",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 8,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/replace-attendance-register-with-camera",
+   "primary_query": "ورقيا",
+   "primary_label": "ورقيا",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 8,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/how-to-test-cctv-night-vision",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 6,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/jewellery-shop-security-india",
+   "primary_query": "cctv camera for jewellery shop",
+   "primary_label": "cctv camera for jewellery shop",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 6,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/what-to-do-day-after-a-theft",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 6,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/loitering-detection-explained",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Must not target 'loitering detection' (feature page owns it).",
+   "impressions_90d": 6,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/case-studies/factory-gate-attendance-coimbatore",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Case study.",
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/solar-cctv-camera-farm-no-mains-power",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/how-to-tell-if-cctv-camera-really-has-ai",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-counting-vs-sku-verification",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/stop-threats-before-they-happen",
+   "primary_query": "pgak",
+   "primary_label": "pgak",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/1000-alerts-only-one-is-real",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 5,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/case-studies/warehouse-shrinkage-ludhiana",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Case study.",
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/case-studies/housing-society-gate-log",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Case study.",
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/review-cctv-footage-faster",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/who-can-view-cctv-footage-at-work",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-readiness-audit-checklist",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-footage-legal-evidence-india",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 4,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-power-backup-checklist",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 3,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-total-cost-of-ownership-5-years",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 3,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/showroom-retail-shrinkage",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 3,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/hotel-security-and-staff-attendance",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 3,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-cabling-corner-cutting",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 3,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/attendance-seasonal-peak-workforce",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 3,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/pharmacy-medical-store-security",
+   "primary_query": "www.pgak.co.in",
+   "primary_label": "www.pgak.co.in",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Done",
+   "note": null,
+   "impressions_90d": 2,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/people-counting-footfall-cctv",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": null,
+   "impressions_90d": 2,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/view-cctv-camera-on-mobile-when-away",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 1,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/ppe-vest-detection-existing-cctv",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 1,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/poe-switch-cctv-camera-power-budget",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 1,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-maintenance-checklist-for-business",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 1,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/case-studies/retail-false-alarms-jaipur",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "Case study.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-for-construction-site-india",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-camera-mounting-height-guide",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-camera-layout-plan-drawing",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-for-school-bus-india-what-to-check",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-camera-showing-offline-phone-app",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/can-hotel-give-cctv-footage-india",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/digital-attendance-vs-time-attendance-system",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/can-cctv-footage-be-enhanced",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/ai-cctv-without-subscription",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/video-analytics-software-for-existing-cctv",
+   "primary_query": null,
+   "primary_label": "Retarget",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Published 25 Nov; competes with /video-analytics-software and /insights/add-ai-to-existing-cctv-cameras. Owner's article: decide merge or new query.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/top-ai-video-analytics-for-factories",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/how-long-does-a-cctv-camera-last",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/download-cctv-footage-to-usb-keep-original",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-video-loss-causes-how-to-trace",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/wireless-cctv-camera-night-vision-recorder-guide",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/school-cctv-budget-what-to-ask-before-you-buy",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Waiting",
+   "note": "Published in November; judge after 30 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/compare-ai-video-analytics-suppliers-india",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/textile-unit-security-attendance",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/rice-sheller-grain-mandi-security",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/housing-society-gate-management",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cold-storage-monitoring-cameras",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/restaurant-kitchen-attendance-hygiene",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-workplace-privacy-india",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/does-ai-work-with-tapo-imou-qubo-cameras",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/anpr-number-plate-recognition-when-it-works",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-monsoon-failures",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/cctv-blind-spots-where-thieves-look",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/ip-vs-analogue-cameras-india",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/face-recognition-low-light-gate",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/what-to-check-before-buying-attendance-system",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/what-is-video-analytics-software",
+   "primary_query": null,
+   "primary_label": "Merge",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Proposed",
+   "note": "Definition post competing with /video-analytics-software. Move its best section there, then 301.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/multi-location-attendance-management",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/nobody-can-watch-120-camera-feeds",
+   "primary_query": null,
+   "primary_label": "None yet",
+   "primary_data": null,
+   "supporting": [],
+   "status": "Hold",
+   "note": "No impressions in 90 days.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  }
+ ]
+}
