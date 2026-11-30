@@ -344,5 +344,202 @@
    "lighting"
   ],
   "scene": "A commercial parking lot at night with lamp posts, parked cars without visible plates, and cameras on the light poles."
+ },
+ {
+  "id": "open-plan-office-evening",
+  "tags": [
+   "office",
+   "open-plan",
+   "desks",
+   "evening",
+   "ceiling",
+   "dome-camera",
+   "workplace"
+  ],
+  "scene": "An open-plan Indian office in the evening with empty desks, chairs pushed in and soft overhead lights, a small white dome camera on the ceiling near a pillar."
+ },
+ {
+  "id": "small-shop-counter-day",
+  "tags": [
+   "shop",
+   "counter",
+   "retail",
+   "small-business",
+   "daytime",
+   "camera",
+   "kirana"
+  ],
+  "scene": "A small Indian general store counter in daylight with neatly stacked packets on shelves behind it, a cash drawer closed, a compact camera mounted in the top corner."
+ },
+ {
+  "id": "school-bus-interior",
+  "tags": [
+   "school",
+   "bus",
+   "interior",
+   "seats",
+   "camera",
+   "transport",
+   "empty"
+  ],
+  "scene": "The empty interior of a yellow Indian school bus with rows of blue seats and windows letting in morning light, a small camera fixed near the front roof."
+ },
+ {
+  "id": "restaurant-kitchen-steel",
+  "tags": [
+   "restaurant",
+   "kitchen",
+   "commercial",
+   "steel",
+   "hygiene",
+   "camera",
+   "indoor"
+  ],
+  "scene": "A clean commercial restaurant kitchen with stainless steel counters, hanging ladles and covered pots, no people, a dome camera on the ceiling above the pass."
+ },
+ {
+  "id": "warehouse-racking-aisle",
+  "tags": [
+   "warehouse",
+   "racking",
+   "aisle",
+   "pallets",
+   "forklift",
+   "camera",
+   "indoor",
+   "logistics"
+  ],
+  "scene": "A long warehouse aisle between tall pallet racks loaded with plain cardboard boxes, a parked forklift at the far end, a bullet camera on a rack upright."
+ },
+ {
+  "id": "factory-assembly-line",
+  "tags": [
+   "factory",
+   "assembly",
+   "line",
+   "conveyor",
+   "workshop",
+   "camera",
+   "manufacturing"
+  ],
+  "scene": "An Indian factory assembly line with a conveyor belt carrying metal parts, workbenches on both sides with no people, cameras mounted high on a steel beam."
+ },
+ {
+  "id": "apartment-lift-lobby",
+  "tags": [
+   "apartment",
+   "lift",
+   "lobby",
+   "residential",
+   "society",
+   "camera",
+   "indoor",
+   "night"
+  ],
+  "scene": "A residential apartment lift lobby at night with two closed steel lift doors, a marble floor and a small dome camera above the doors."
+ },
+ {
+  "id": "clinic-waiting-area",
+  "tags": [
+   "clinic",
+   "waiting",
+   "area",
+   "healthcare",
+   "chairs",
+   "camera",
+   "indoor"
+  ],
+  "scene": "A small Indian clinic waiting area with rows of plastic chairs, a closed reception window and a potted plant, a dome camera in the ceiling corner."
+ },
+ {
+  "id": "auto-workshop-bay",
+  "tags": [
+   "garage",
+   "auto",
+   "workshop",
+   "car",
+   "service",
+   "camera",
+   "industrial"
+  ],
+  "scene": "An Indian car service workshop bay with a car on a hydraulic lift, tool trolleys and an oil-stained floor, a bullet camera on the back wall, no people."
+ },
+ {
+  "id": "junction-box-pole",
+  "tags": [
+   "pole",
+   "junction-box",
+   "outdoor",
+   "cabling",
+   "street",
+   "camera",
+   "installation"
+  ],
+  "scene": "A metal outdoor junction box strapped to a pole beside a bullet camera, cables running neatly in conduit, an Indian street with trees blurred behind."
+ },
+ {
+  "id": "cable-tray-ceiling",
+  "tags": [
+   "cable",
+   "tray",
+   "ceiling",
+   "cabling",
+   "network",
+   "installation",
+   "building"
+  ],
+  "scene": "A false-ceiling opening in an office corridor showing a metal cable tray with bundled network cables, a ladder below, no people, plain grey tones."
+ },
+ {
+  "id": "bus-depot-night",
+  "tags": [
+   "bus",
+   "depot",
+   "night",
+   "transport",
+   "parking",
+   "yard",
+   "camera",
+   "floodlight"
+  ],
+  "scene": "A city bus depot at night with several plain unbranded buses parked in rows under floodlights, a pole-mounted camera overlooking the yard."
+ },
+ {
+  "id": "godown-shutter-day",
+  "tags": [
+   "godown",
+   "shutter",
+   "warehouse",
+   "daytime",
+   "market",
+   "camera",
+   "exterior"
+  ],
+  "scene": "A row of closed godown shutters in an Indian wholesale market during the day, a two-wheeler parked outside, a bullet camera above one shutter."
+ },
+ {
+  "id": "college-corridor",
+  "tags": [
+   "college",
+   "corridor",
+   "education",
+   "classrooms",
+   "camera",
+   "indoor"
+  ],
+  "scene": "A college building corridor with classroom doors on one side and windows on the other, afternoon light on the floor, a dome camera on the ceiling, empty."
+ },
+ {
+  "id": "billing-counter-supermarket",
+  "tags": [
+   "supermarket",
+   "billing",
+   "counter",
+   "checkout",
+   "retail",
+   "camera",
+   "indoor"
+  ],
+  "scene": "A supermarket billing counter after closing with a conveyor belt, a barcode scanner and a closed till, aisles behind, a camera on the ceiling above the counter."
  }
 ]
