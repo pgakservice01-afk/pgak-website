@@ -901,9 +901,12 @@
   {
    "page": "/calculators/cctv-storage",
    "primary_query": "cctv storage calculator",
-   "primary_label": "cctv storage calculator (1K–10K)",
+   "primary_label": "cctv storage calculator (1K–10K worldwide)",
    "primary_data": "1K–10K",
-   "supporting": [],
+   "supporting": [
+    "cctv hard disk calculator",
+    "nvr storage calculator"
+   ],
    "status": "Proposed",
    "note": "Article cctv-storage-how-many-days keeps the 'how many days' queries.",
    "impressions_90d": 0,
@@ -2724,6 +2727,22 @@
    ],
    "status": "Shipped 2026-11-30",
    "note": "New 30 Nov: sample report, schedule and model from the made-up building. Must not target 'cctv camera layout plan' (the 30 Nov article owns it).",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/calculators/cctv-lens",
+   "primary_query": "cctv lens calculator",
+   "primary_label": "cctv lens calculator (100–1K worldwide)",
+   "primary_data": "100–1K",
+   "supporting": [
+    "camera fov calculator",
+    "cctv field of view calculator",
+    "cctv pixel density calculator",
+    "dori calculator"
+   ],
+   "status": "Shipped 2026-11-30",
+   "note": "New 30 Nov (owner: 'go full throttle on seo… all over the globe'). Worldwide tool for integrators and consultants; closes on ELV 'Book a call'. Keyword Planner worldwide 30 Nov: cctv lens calculator 100–1K, camera fov calculator 100–1K, field of view / pixel density / dori calculators 10–100 each.",
    "impressions_90d": 0,
    "clicks_90d": 0
   }

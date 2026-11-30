@@ -354,7 +354,7 @@
    "page": "/insights/camera-resolution-vs-distance",
    "earliest": "2026-12-01",
    "needs_owner": false,
-   "summary": "Internal link: one in-body link from the resolution-vs-distance article (169 impressions) to /elv-consulting/cctv-design, now that both use the same pixel-density values.",
+   "summary": "Internal links: one in-body sentence in the resolution-vs-distance article (169 impressions) linking the new CCTV lens calculator (/calculators/cctv-lens) and /elv-consulting/cctv-design, which use the same pixel-density values.",
    "page_specific_files": [
     "content/insights/camera-resolution-vs-distance.md"
    ],
@@ -362,11 +362,49 @@
     {
      "file": "content/insights/camera-resolution-vs-distance.md",
      "find": "Do not label an 80-pixels/metre example as meeting the cited 125-pixels/metre recognition benchmark. Nor does 160 meet the cited 250 identification benchmark. Even a higher calculated figure still needs the relevant real-world test.",
-     "to": "Do not label an 80-pixels/metre example as meeting the cited 125-pixels/metre recognition benchmark. Nor does 160 meet the cited 250 identification benchmark. Even a higher calculated figure still needs the relevant real-world test. To see these levels plotted camera by camera on a building model, try the [CCTV design and blind-spot study](/elv-consulting/cctv-design) sample."
+     "to": "Do not label an 80-pixels/metre example as meeting the cited 125-pixels/metre recognition benchmark. Nor does 160 meet the cited 250 identification benchmark. Even a higher calculated figure still needs the relevant real-world test. To work out the figure for your own camera, lens and distance, use the [CCTV lens and pixel density calculator](/calculators/cctv-lens); to see these levels plotted camera by camera on a building model, see the [CCTV design and blind-spot study](/elv-consulting/cctv-design) sample."
     }
    ],
-   "metric": "Search Console clicks to the article and to /elv-consulting/cctv-design.",
+   "metric": "Search Console clicks to the article, to /calculators/cctv-lens and to /elv-consulting/cctv-design.",
    "revert_rule": "If clicks to the article fall more than 30% against the 14 days before deploy, with no Google update in between, remove the link. Under 10 clicks before: report only."
+  },
+  {
+   "id": "Q8",
+   "kind": "change",
+   "status": "ready",
+   "manual": true,
+   "page": "/calculators/cctv-storage",
+   "earliest": "2026-12-14",
+   "needs_owner": false,
+   "summary": "Storage calculator upgrade for worldwide searches ('cctv storage calculator' 1K–10K, 'cctv hard disk calculator' 1K–10K, 'nvr storage calculator' 100–1K worldwide; Keyword Planner 30 Nov 2026). Add an optional 'Don't know your bitrate?' helper (resolution, codec, frame rate, scene activity → a labelled rough starting range, never a measured figure), a short FAQ (hard disk size for N cameras, H.264 vs H.265, days per TB), and one link to /calculators/cctv-lens. Keep the title and the primary query.",
+   "page_specific_files": [
+    "app/calculators/cctv-storage/page.tsx",
+    "components/calc/StorageCalc.tsx"
+   ],
+   "metric": "Search Console, /calculators/cctv-storage: impressions, clicks and position for 'cctv storage calculator', 'cctv hard disk calculator', 'nvr storage calculator', worldwide and India.",
+   "revert_rule": "If clicks to the page fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change only. Under 10 clicks before: report only.",
+   "note": "Manual: a Claude session builds it (component code, not an exact text replacement). Indexed on 30 Nov 2026 after an indexing request; it had no impressions before."
+  },
+  {
+   "id": "Q9",
+   "kind": "change",
+   "status": "ready",
+   "page": "/elv-consulting/cctv-design",
+   "earliest": "2026-12-14",
+   "needs_owner": false,
+   "summary": "Related link from the CCTV design page to the new CCTV lens calculator (/calculators/cctv-lens), which uses the same pixel-density values as the page's bands table.",
+   "page_specific_files": [
+    "lib/elv.ts"
+   ],
+   "replace": [
+    {
+     "file": "lib/elv.ts",
+     "find": "      { href: ELV_HUB, text: \"ELV design consulting: all systems\" },\n      { href: ELV_NETWORK, text: \"Network, Wi-Fi and structured cabling design\" },\n      { href: ELV_SAMPLE, text: \"Sample deliverables: report, schedule and model\" },",
+     "to": "      { href: ELV_HUB, text: \"ELV design consulting: all systems\" },\n      { href: ELV_NETWORK, text: \"Network, Wi-Fi and structured cabling design\" },\n      { href: ELV_SAMPLE, text: \"Sample deliverables: report, schedule and model\" },\n      { href: \"/calculators/cctv-lens\", text: \"CCTV lens and pixel density calculator\" },"
+    }
+   ],
+   "metric": "Search Console clicks to /elv-consulting/cctv-design and /calculators/cctv-lens; data-cta clicks.",
+   "revert_rule": "If clicks to /elv-consulting/cctv-design fall more than 30% against the 14 days before deploy, with no Google update in between, remove the link. Under 10 clicks before: report only."
   }
  ]
 }

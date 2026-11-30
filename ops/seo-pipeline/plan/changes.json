@@ -84,6 +84,26 @@
      "result": null
     }
    ]
+  },
+  {
+   "id": "C-2026-11-30-lens-calc",
+   "source": "session",
+   "date": "2026-11-30",
+   "sha": "2cb8e36",
+   "pages": "/calculators/cctv-lens (new); card added on /calculators (hub copy 'Twelve tools' → 'Thirteen tools'); calculator frame gains optional review date, FAQ and closing (other calculators unchanged)",
+   "change": "New worldwide tool: CCTV lens, field of view and pixels-per-metre calculator with reach and lens tables, FAQ, ELV 'Book a call' close. Owner: 'go full throttle on seo of this website and make it rank as high as we can all over the globe'.",
+   "metric": "Indexed or not; impressions, clicks and position for 'cctv lens calculator' and 'camera fov calculator' worldwide; lens-calc-* data-cta clicks; ELV consulting leads",
+   "revert_rule": "Nothing to revert. Request indexing again if not indexed by the first check.",
+   "checks": [
+    {
+     "date": "2026-12-14",
+     "result": null
+    },
+    {
+     "date": "2026-12-30",
+     "result": null
+    }
+   ]
   }
  ]
 }
