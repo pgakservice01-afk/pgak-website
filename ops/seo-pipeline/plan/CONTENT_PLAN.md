@@ -157,3 +157,35 @@ Adopted as written. pgak.co.in already enforces part of it in code: titles 50–
 - **Live results checks** (the "check first" notes): biometric attendance system, elv system, structured cabling, cctv camera <city>, network intruder vs intruder detection.
 - **Seeds Keyword Planner returned no data for**, to retry with variants: attendance system for factory, construction site attendance, cctv attendance system, school/retail/home security system, ppe kit detection, virtual fencing, cctv monitoring service, multi site cctv monitoring, desk tracking, late mark policy, cctv installation ludhiana.
 - **Bing Webmaster Tools** submission status.
+
+---
+
+## 11. Aggressive phase (from 30 Nov 2026)
+
+Owner, 30 Nov: *"now i want to aggressively proceed towards the seo for the consultancy services and the seo of the website"*. Same rules (one primary query per page, one change per page per 14 days, commodity test, no invented claims), run harder:
+
+| Lever | Before | Now |
+| --- | --- | --- |
+| Page changes | 1 a day, blanket freeze to 13 Dec | Up to 3 a day on different pages; each page waits 14 days from its own last change (articles use their exact git date) |
+| Posts | Mon, Wed, Fri | One a day, Monday to Saturday, each passing the commodity test; ELV topics on Mon, Wed, Fri |
+| ELV internal links | Menu and footer only | In-body links queued from the PoE-budget and camera-placement articles (L1, L2) |
+| Indexing | Mac part, up to 10 a day | Requested 30 Nov: the 3 ELV pages, `/anpr-number-plate-recognition` (Google had never seen it) and `/calculators/cctv-storage` (discovered, not indexed) |
+
+Earliest dates the 14-day rule allows: L1 8 Dec; Q4 and L2 9 Dec; Q3 10 Dec; Q1, Q2, Q5 14 Dec; Q6 15 Dec (three a day).
+
+### ELV demand (Keyword Planner, 30 Nov 2026; raw rows in the owner's reports folder)
+
+| Market | Biggest terms | Buyer signal |
+| --- | --- | --- |
+| India | elv system (1K–10K, likely definitions); cctv camera design (100–1K); structured cabling (100–1K, bid ₹101) | elv consultant / design: 10–100 |
+| UAE | elv contractor, elv company dubai, elv system integrators, top elv companies (10–100 each) | Very high bids: ₹417–539 a click. Dubai buyers also search "SIRA approved consultants" (₹517) |
+| Saudi Arabia | low current systems (100–1K), the Gulf name for ELV; cctv system design, access control design (10–100) | No bid data |
+
+Search for ELV consulting is small everywhere (tens to hundreds a month), but each searcher is worth a lot. SEO will bring a trickle of high-value enquiries, not volume; referrals, LinkedIn and direct outreach stay the main channel.
+
+### Waiting for the owner
+
+1. **E1, image-detail bands.** The ELV sample uses 62.5/125/250/500 px/m; the site's own article cites 25/63/125/250. Align them, or say the sample uses stricter targets.
+2. **Gulf ELV page.** A page for UAE and Saudi projects targeting "low current systems" and "ELV consultant". It must say plainly whether PGAK holds SIRA (Dubai) or other local approvals; if not, that designs go to the client's approved local consultant or contractor.
+3. **Sample deliverables page.** A page showing a sample coverage report and camera schedule from the made-up building: first-party proof for buyers, and an answer to "cctv layout plan" and "cctv system design" searches. Build after E1.
+4. **Off-site work only the owner can do:** verify the three Google Business Profiles ("cctv installation near me" is 10K–100K a month and goes to verified profiles); a link to `/elv-consulting` from Secured Engineers' site; ELV categories on the existing IndiaMART, Justdial and Sulekha listings; LinkedIn posts of the sample model and ELV articles; and stopping the Codex page edits (email to Ankur drafted).

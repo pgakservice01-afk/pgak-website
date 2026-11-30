@@ -64,7 +64,8 @@ function blockers(item, q, st, ch) {
     const dep = q.items.find((x) => x.id === d);
     if (!dep || !["done", "shipped", "skipped"].includes(dep.status)) why.push(`waits for ${d}`);
   }
-  if (ch.changes.some((c) => c.source === "plan" && c.date === today)) why.push("a plan change already shipped today");
+  const shippedToday = ch.changes.filter((c) => c.source === "plan" && c.date === today).length;
+  if (shippedToday >= (r.max_changes_per_day || 1)) why.push(`${shippedToday} plan changes already shipped today (limit ${r.max_changes_per_day || 1})`);
   const minGap = r.min_days_between_changes_per_page;
   const ps = st.pages[item.page];
   if (!st.snapshot_date || days(st.snapshot_date, today) > r.snapshot_max_age_days)

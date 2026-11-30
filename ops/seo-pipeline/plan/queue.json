@@ -1,11 +1,11 @@
 {
  "rules": {
-  "freeze_until": "2026-12-13",
+  "freeze_until": "2026-11-30",
   "min_days_between_changes_per_page": 14,
-  "max_changes_per_day": 1,
+  "max_changes_per_day": 3,
   "max_research_per_day": 2,
   "snapshot_max_age_days": 3,
-  "note": "Only items in this file may change a page. Items with needs_owner=true wait until the owner says yes; record the yes in owner_ok with the date and their words."
+  "note": "Only items in this file may change a page. Items with needs_owner=true wait until the owner says yes; record the yes in owner_ok with the date and their words. 30 Nov 2026, owner: \"aggressively proceed\": the blanket freeze ended and up to 3 page changes a day are allowed, each on a different page, each page still at most once per 14 days (the guide's own rule)."
  },
  "items": [
   {
@@ -107,7 +107,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/",
-   "earliest": "2026-12-13",
+   "earliest": "2026-12-01",
    "needs_owner": false,
    "summary": "Home: move title, description and H1 off 'video analytics software' (owned by /video-analytics-software) onto 'AI CCTV for existing cameras'.",
    "page_specific_files": [
@@ -138,7 +138,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/video-analytics-software",
-   "earliest": "2026-12-16",
+   "earliest": "2026-12-01",
    "needs_owner": true,
    "owner_ok": {
     "date": "2026-11-30",
@@ -173,7 +173,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/insights/add-ai-to-existing-cctv-cameras",
-   "earliest": "2026-12-17",
+   "earliest": "2026-12-01",
    "needs_owner": true,
    "owner_ok": {
     "date": "2026-11-30",
@@ -214,7 +214,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/insights/cctv-footage-storage-how-many-days",
-   "earliest": "2026-12-15",
+   "earliest": "2026-12-01",
    "needs_owner": true,
    "owner_ok": {
     "date": "2026-11-30",
@@ -243,7 +243,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/ai-intruder-detection",
-   "earliest": "2026-12-18",
+   "earliest": "2026-12-01",
    "needs_owner": false,
    "depends_on": [
     "R1"
@@ -268,7 +268,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/smart-perimeter-protection",
-   "earliest": "2026-12-19",
+   "earliest": "2026-12-01",
    "needs_owner": false,
    "summary": "Title onto its primary query 'perimeter intrusion detection system'.",
    "page_specific_files": [],
@@ -290,6 +290,57 @@
    "needs_owner": false,
    "manual": true,
    "summary": "Rewrite the template paragraphs it shares (47-51%) with /factory-security, /multi-site-cctv-monitoring, /ai-intruder-detection and /ai-cctv-for-warehouses so most of its text is its own. Needs a working session with the owner, not the daily run."
+  },
+  {
+   "id": "L1",
+   "kind": "change",
+   "status": "ready",
+   "page": "/insights/poe-switch-cctv-camera-power-budget",
+   "earliest": "2026-12-01",
+   "needs_owner": false,
+   "summary": "Internal link: one in-body link from the PoE budget article to /elv-consulting/network-cabling-design.",
+   "page_specific_files": [
+    "content/insights/poe-switch-cctv-camera-power-budget.md"
+   ],
+   "replace": [
+    {
+     "file": "content/insights/poe-switch-cctv-camera-power-budget.md",
+     "find": "A simple cabinet record should show the switch model, ports, camera names, uplink, power source, UPS circuit and last change date. It reduces fault-finding time and prevents unplanned changes from creating a gap in recording.",
+     "to": "A simple cabinet record should show the switch model, ports, camera names, uplink, power source, UPS circuit and last change date. It reduces fault-finding time and prevents unplanned changes from creating a gap in recording.\n\nFor a new building, power budgets, switch locations and cable routes are worked out at design stage instead; see [network, Wi-Fi and structured cabling design](/elv-consulting/network-cabling-design)."
+    }
+   ],
+   "metric": "Search Console clicks to the article and to /elv-consulting/network-cabling-design.",
+   "revert_rule": "If clicks to the article fall more than 30% against the 14 days before deploy, with no Google update in between, remove the link. Under 10 clicks before: report only."
+  },
+  {
+   "id": "L2",
+   "kind": "change",
+   "status": "ready",
+   "page": "/insights/where-to-place-cctv-cameras-for-ai-detection",
+   "earliest": "2026-12-01",
+   "needs_owner": false,
+   "summary": "Internal link: one in-body link from the camera-placement article to /elv-consulting/cctv-design.",
+   "page_specific_files": [
+    "content/insights/where-to-place-cctv-cameras-for-ai-detection.md"
+   ],
+   "replace": [
+    {
+     "file": "content/insights/where-to-place-cctv-cameras-for-ai-detection.md",
+     "find": "Use the [pilot worksheet](/resources/evaluation-method) for the event record. A passed demonstration at one position does not approve every camera on the site.",
+     "to": "Use the [pilot worksheet](/resources/evaluation-method) for the event record. A passed demonstration at one position does not approve every camera on the site. For a building that is still on drawings, the same check can be run on a 3D model before any camera is installed: see [CCTV design and blind-spot study](/elv-consulting/cctv-design)."
+    }
+   ],
+   "metric": "Search Console clicks to the article and to /elv-consulting/cctv-design.",
+   "revert_rule": "If clicks to the article fall more than 30% against the 14 days before deploy, with no Google update in between, remove the link. Under 10 clicks before: report only."
+  },
+  {
+   "id": "E1",
+   "kind": "change",
+   "status": "blocked",
+   "page": "/elv-consulting/cctv-design",
+   "needs_owner": true,
+   "manual": true,
+   "summary": "Align the ELV sample's image-detail bands with the planning values the site's own article cites (detect 25, observe 63, recognise 125, identify 250 px/m), or say plainly that the sample uses stricter targets. Today they are double (62.5/125/250/500) and differ from /insights/camera-resolution-vs-distance. Owner to choose; changes the demo, the CCTV design page table and FAQ."
   }
  ]
 }

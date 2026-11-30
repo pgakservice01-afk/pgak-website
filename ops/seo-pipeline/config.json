@@ -28,9 +28,16 @@
   "library_low_warning": 9,
   "posts_schedule": {
     "Monday": 1,
+    "Tuesday": 1,
     "Wednesday": 1,
-    "Friday": 1
+    "Thursday": 1,
+    "Friday": 1,
+    "Saturday": 1
   },
-  "posts_schedule_note": "Owner asked to slow the pipeline on 30 Nov 2026 (was 3 a day). Monday's post is the ELV design topic.",
-  "elv_post_day": "Monday"
+  "posts_schedule_note": "30 Nov 2026: owner slowed posting from 3 a day ('Slow it down'), then asked to 'aggressively proceed': one post a day Monday to Saturday, each passing the commodity test. ELV design topics on Monday, Wednesday and Friday.",
+  "elv_post_days": [
+    "Monday",
+    "Wednesday",
+    "Friday"
+  ]
 }

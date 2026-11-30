@@ -109,7 +109,7 @@ Send with `send_message` to pgak.service01@gmail.com, with `htmlBody` and a plai
 Subject numbers: `n` = posts published (state `deploy succeeded` or `public URL verified`); `a` = `indexnow.urls` if `http` was 200 or 202, else 0; `b` = `google_requests.done`. Use ✅ only if both parts ran, neither has `attention` items, and every post was published (or no post was due).
 
 Sections, in this order:
-1. **Blogs** — each post: linked title → state ("verified live" if the cloud or the Mac part's `live_checks` verified it, else "published — live check pending"); cover (photo id or diagram). If none was due: "No post due today (posts go out Monday, Wednesday and Friday)", or "0 written — already published today by someone else".
+1. **Blogs** — each post: linked title → state ("verified live" if the cloud or the Mac part's `live_checks` verified it, else "published — live check pending"); cover (photo id or diagram). If none was due: "No post due today (Sunday)", or "0 written — already published today by someone else".
 2. **Indexing** — IndexNow: a URLs (HTTP …). Google "Request indexing": b done, or skipped (reason). Index status: indexed of inspected, with up to 3 not-indexed examples. Sitemap last read by Google.
 3. **Content plan** — research done today (both parts, one line each); the page change shipped (page, what changed, its check dates) or why none could ship; checkpoints run and their verdicts; anything reverted; items waiting for the owner (only on Mondays, or when one is new).
 4. **Search Console (last 7 days vs the 7 before)** — clicks and impressions with the change; top query; "latest day partial" if noted.

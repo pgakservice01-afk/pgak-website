@@ -78,7 +78,7 @@ const inv = {
   weekday,
   head: git(["rev-parse", "--short", "HEAD"]),
   posts_due_today: postsToday,
-  elv_post_day: CONFIG.elv_post_day === weekday,
+  elv_post_day: (CONFIG.elv_post_days || []).includes(weekday),
   today_added: todayAdded,
   quota_remaining: Math.max(0, postsToday - todayAdded.length),
   live_count: live.length,

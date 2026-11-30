@@ -8,8 +8,8 @@ Nothing in this folder is served by the website (Next.js only serves `app/` and 
 ## 0. Scope and hard limits
 
 The owner authorised this routine to, without asking first:
-- publish up to the day's quota of NEW insight posts (since 30 Nov 2026: **one post on Monday, Wednesday and Friday, none on other days**, counting posts anyone else added to `main` that day; `config.json` → `posts_schedule`) by pushing them to `main` through `PD/bin/publish.sh` (Vercel deploys `main` to production);
-- work the SEO content plan in `PD/plan/` every run (step 8): record research results in its files, and ship **at most one page change a day**, only a queue item that `plan.mjs next` reports READY, with exactly its listed replacements and deletions (a merge deletes the merged article and adds its redirect), through `PD/bin/plan_commit.sh`;
+- publish up to the day's quota of NEW insight posts (since 30 Nov 2026: **one post a day, Monday to Saturday**, counting posts anyone else added to `main` that day; `config.json` → `posts_schedule`) by pushing them to `main` through `PD/bin/publish.sh` (Vercel deploys `main` to production);
+- work the SEO content plan in `PD/plan/` every run (step 8): record research results in its files, and ship **at most three page changes a day, each on a different page** (`queue.json` → `max_changes_per_day`), only a queue item that `plan.mjs next` reports READY, with exactly its listed replacements and deletions (a merge deletes the merged article and adds its redirect), through `PD/bin/plan_commit.sh`;
 - use photos from the pre-generated Codex cover library in `PD/library/images/` (and delete each one once used);
 - submit up to 10 URLs a day to IndexNow, and use a Search Console connector read-only if one is attached;
 - email a brief daily report to pgak.service01@gmail.com with the Gmail connector, and create, read and delete the pipeline's own `PGAKPIPE…` drafts in that mailbox as `PD/REPORT.md` describes (never read, change or delete any other email).
@@ -64,7 +64,7 @@ Record which sources worked and which were unavailable (with the reason) — nev
 `node ops/seo-pipeline/bin/inventory.mjs --check-topic "<working title>" "<main keyword>"`
 - `TOO_CLOSE` → reject. `CHECK_ANGLE` → read the closest titles; reject unless the search intent is clearly different (log why if kept).
 - Today's topics must not overlap each other. Log each topic, keyword, supporting questions and evidence.
-- **ELV day:** Monday's post is an ELV design topic (step 2). Wednesday's and Friday's are not.
+- **ELV days:** on Monday, Wednesday and Friday the post is an ELV design topic (step 2); Tuesday, Thursday and Saturday are not. Good ELV angles (Keyword Planner, 30 Nov 2026): CCTV layout plans and camera placement, CCTV system design, coverage and blind-spot checks, low current (ELV) systems for Gulf projects, structured cabling design, access control design basics. Searches are small (10–1K a month) but the buyers are architects, MEP consultants and contractors, so write for them.
 - **One primary query per page:** read `PD/plan/pages.json` first. Never target a page's `primary_query`; support a money page with a sub-question instead, and link to it.
 
 ## 4. Write each post
@@ -117,7 +117,7 @@ The plan is `PD/plan/CONTENT_PLAN.md` (rules), `pages.json` (each page's primary
 
 1. `node ops/seo-pipeline/bin/plan.mjs status`.
 2. **Research (up to 2 cloud items a run, `part` not `mac`).** Do what the item's `ask` says: for a query, run WebSearch for it as searched in India and read what kind of page ranks (buyer pages, shops, definitions, jobs, IT topics). Record it: `node ops/seo-pipeline/bin/plan.mjs record-research <id> --verdict buyer|not_buyer|mixed|report --finding "<what you saw>" --results <url1>,<url2>,<url3>` (only result pages WebSearch really returned). `not_buyer` applies the item's `if_not_buyer` change to `pages.json`. Report items (no query) use `--verdict report`.
-3. **One page change at most.** `node ops/seo-pipeline/bin/plan.mjs next`. Only on `READY <id>`: read the item, honour any `use_only_if` (if it says not to apply, set the item's status to `skipped` with a reason in `queue.json`), then `node ops/seo-pipeline/bin/plan.mjs apply <id>` and `bash ops/seo-pipeline/bin/plan_commit.sh <id>` → `PLAN_SHIPPED sha=<sha>`. Then `node scripts/indexnow.mjs <page path>`. On `PLAN_FAIL`: `git checkout -- .` for the item's files, set the item's status to `blocked` with the reason, and report it. `NONE` is normal; report the first reason.
+3. **Up to three page changes, one at a time.** `node ops/seo-pipeline/bin/plan.mjs next`; after each ship run it again, and stop at `NONE`. Only on `READY <id>`: read the item, honour any `use_only_if` (if it says not to apply, set the item's status to `skipped` with a reason in `queue.json`), then `node ops/seo-pipeline/bin/plan.mjs apply <id>` and `bash ops/seo-pipeline/bin/plan_commit.sh <id>` → `PLAN_SHIPPED sha=<sha>`. Then `node scripts/indexnow.mjs <page path>`. On `PLAN_FAIL`: `git checkout -- .` for the item's files, set the item's status to `blocked` with the reason, and report it. `NONE` is normal; report the first reason.
 4. Commit research results: if `PD/plan/*.json` changed, `git add ops/seo-pipeline/plan && git -c user.name="PGAK SEO Pipeline (Claude)" -c user.email="pgak.service01@gmail.com" commit -m "Plan: research <ids>"`, then push (`git pull --rebase` and retry on rejection, never force).
 5. Never edit a page that is not the READY item, never change an item's replacements, and never mark an owner's yes yourself (`owner_ok` is recorded only from the owner's words).
 
