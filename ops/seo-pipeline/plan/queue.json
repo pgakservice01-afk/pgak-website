@@ -5,7 +5,10 @@
   "max_changes_per_day": 3,
   "max_research_per_day": 2,
   "snapshot_max_age_days": 3,
-  "note": "Only items in this file may change a page. Items with needs_owner=true wait until the owner says yes; record the yes in owner_ok with the date and their words. 30 Nov 2026, owner: \"aggressively proceed\": the blanket freeze ended and up to 3 page changes a day are allowed, each on a different page, each page still at most once per 14 days (the guide's own rule)."
+  "note": "Only items in this file may change a page. Items with needs_owner=true wait until the owner says yes; record the yes in owner_ok with the date and their words. 30 Nov 2026, owner: \"aggressively proceed\": the blanket freeze ended and up to 3 page changes a day are allowed, each on a different page, each page still at most once per 14 days (the guide's own rule).",
+  "post_cadence": "backlog",
+  "backlog_clear_share": 0.1,
+  "post_cadence_note": "Owner, 30 Nov 2026: 'Yes, 3 a week' (cut new posts to 3 a week until the indexing backlog clears; 79 of 241 sitemap URLs not indexed that day). 'backlog' = config posts_schedule_backlog; 'normal' = config posts_schedule. The Mac part runs plan.mjs cadence-check daily and switches to 'normal' once not-indexed URLs are at most backlog_clear_share of the sitemap."
  },
  "items": [
   {

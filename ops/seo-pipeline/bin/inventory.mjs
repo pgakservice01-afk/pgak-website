@@ -7,13 +7,14 @@
 //
 // Posts "published today" = insight files ADDED to origin/main today (IST),
 // by anyone (this pipeline, Codex, a person), that still exist. The daily
-// quota tops up to today's entry in config.posts_schedule (weekday -> posts; missing = 0)
-// so two automations never double-post.
+// quota tops up to today's entry in the active schedule (lib.mjs postSchedule:
+// config.posts_schedule, or posts_schedule_backlog while plan rules.post_cadence
+// is "backlog"; weekday -> posts; missing = 0) so two automations never double-post.
 import { writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import {
   CONFIG, STATE_DIR, INSIGHTS_DIR, DRAFTS_DIR, listPosts, todayIST, git,
-  sitemapUrls, pathOf, topicScore,
+  sitemapUrls, pathOf, topicScore, postSchedule,
 } from "./lib.mjs";
 
 const args = process.argv.slice(2);
@@ -70,7 +71,8 @@ try {
 }
 
 const weekday = new Intl.DateTimeFormat("en-GB", { timeZone: CONFIG.timezone, weekday: "long" }).format(new Date());
-const postsToday = Number((CONFIG.posts_schedule || {})[weekday] || 0);
+const sched = postSchedule(weekday);
+const postsToday = sched.posts;
 
 const inv = {
   generated_at: new Date().toISOString(),
@@ -78,7 +80,8 @@ const inv = {
   weekday,
   head: git(["rev-parse", "--short", "HEAD"]),
   posts_due_today: postsToday,
-  elv_post_day: (CONFIG.elv_post_days || []).includes(weekday),
+  post_cadence: sched.cadence,
+  elv_post_day: sched.elv,
   today_added: todayAdded,
   quota_remaining: Math.max(0, postsToday - todayAdded.length),
   live_count: live.length,
@@ -100,7 +103,7 @@ const recent = [...live].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 15)
 console.log(`Date (IST): ${inv.today} ${inv.weekday} | origin/main @ ${inv.head}`);
 console.log(`Live posts: ${inv.live_count} | Drafts (topics reserved): ${inv.draft_count} | Sitemap URLs: ${inv.sitemap_count} (${inv.sitemap_source || "none"})${sitemapError ? ` (ERROR: ${sitemapError})` : ""}`);
 console.log(`Insights added to main today: ${todayAdded.length}${todayAdded.length ? " -> " + todayAdded.map((x) => `${x.slug} (${x.author})`).join(", ") : ""}`);
-console.log(`Posts due today (${weekday}): ${postsToday}${inv.elv_post_day ? " (ELV design topic day)" : ""}`);
+console.log(`Posts due today (${weekday}): ${postsToday}${inv.elv_post_day ? " (ELV design topic day)" : ""} | cadence: ${sched.cadence}${sched.cadence === "backlog" ? " (Mon, Wed, Fri until the indexing backlog clears)" : ""}`);
 console.log(`QUOTA_REMAINING=${inv.quota_remaining}`);
 if (inv.parse_errors.length) console.log(`PARSE_ERRORS=${JSON.stringify(inv.parse_errors)}`);
 console.log("15 most recent live posts:");

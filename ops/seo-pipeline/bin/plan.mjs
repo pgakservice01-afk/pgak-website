@@ -20,7 +20,7 @@
 import { readFileSync, writeFileSync, existsSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
-import { PIPELINE_DIR, REPO, CONFIG, todayIST, git, sitemapUrls, pathOf, fetchSite } from "./lib.mjs";
+import { PIPELINE_DIR, REPO, CONFIG, todayIST, git, sitemapUrls, pathOf, fetchSite, postSchedule } from "./lib.mjs";
 
 const PLAN = join(PIPELINE_DIR, "plan");
 const F = { pages: "pages.json", queue: "queue.json", changes: "changes.json", state: "page_state.json" };
@@ -108,7 +108,8 @@ function due(print = true) {
 if (cmd === "status") {
   const q = load("queue"), st = load("state");
   const weekday = new Intl.DateTimeFormat("en-GB", { timeZone: CONFIG.timezone, weekday: "long" }).format(new Date());
-  console.log(`Today ${today} (${weekday}) | posts due today: ${(CONFIG.posts_schedule || {})[weekday] || 0} | freeze on existing pages until ${q.rules.freeze_until}${today >= q.rules.freeze_until ? " (over)" : ""}`);
+  const ps = postSchedule(weekday);
+  console.log(`Today ${today} (${weekday}) | posts due today: ${ps.posts}${ps.elv ? " (ELV)" : ""} | post cadence: ${ps.cadence} | freeze on existing pages until ${q.rules.freeze_until}${today >= q.rules.freeze_until ? " (over)" : ""}`);
   console.log(`Page snapshot: ${st.snapshot_date || "never"}`);
   const research = q.items.filter((x) => x.kind === "research" && x.status === "ready");
   console.log(`Research ready (cloud): ${research.filter((x) => x.part !== "mac").map((x) => x.id).join(", ") || "none"}`);
@@ -117,6 +118,32 @@ if (cmd === "status") {
   process.stdout.write("Next page change: ");
   next();
   due();
+  process.exit(0);
+}
+
+// cadence-check <not_indexed> <sitemap_urls>: the Mac part runs this daily with
+// index_state.py summary numbers. Owner, 30 Nov 2026: "Yes, 3 a week" until the
+// indexing backlog clears; once not-indexed <= rules.backlog_clear_share of the
+// sitemap, switch rules.post_cadence to "normal" (one-way; the owner decides after).
+if (cmd === "cadence-check") {
+  const q = load("queue");
+  const notIdx = Number(a1), total = Number(a2);
+  if (!Number.isFinite(notIdx) || !Number.isFinite(total) || total <= 0) {
+    console.log("usage: plan.mjs cadence-check <not_indexed> <sitemap_urls>");
+    process.exit(2);
+  }
+  const share = notIdx / total, limit = q.rules.backlog_clear_share ?? 0.1;
+  const pct = (x) => `${Math.round(x * 1000) / 10}%`;
+  if ((q.rules.post_cadence || "normal") !== "backlog") {
+    console.log(`CADENCE_NORMAL already | not indexed ${notIdx}/${total} (${pct(share)})`);
+  } else if (share <= limit) {
+    q.rules.post_cadence = "normal";
+    q.rules.post_cadence_switched = { date: today, not_indexed: notIdx, sitemap_urls: total };
+    save("queue", q);
+    console.log(`CADENCE_SWITCHED normal | not indexed ${notIdx}/${total} (${pct(share)}) <= ${pct(limit)}: daily posts (Mon-Sat) resume from tomorrow's cloud run`);
+  } else {
+    console.log(`CADENCE_BACKLOG kept | not indexed ${notIdx}/${total} (${pct(share)}) > ${pct(limit)}: posts stay Mon, Wed, Fri`);
+  }
   process.exit(0);
 }
 

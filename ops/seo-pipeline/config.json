@@ -34,10 +34,19 @@
     "Friday": 1,
     "Saturday": 1
   },
-  "posts_schedule_note": "30 Nov 2026: owner slowed posting from 3 a day ('Slow it down'), then asked to 'aggressively proceed': one post a day Monday to Saturday, each passing the commodity test. ELV design topics on Monday, Wednesday and Friday.",
+  "posts_schedule_note": "30 Nov 2026: owner slowed posting from 3 a day ('Slow it down'), then asked to 'aggressively proceed' (one post a day Monday to Saturday, ELV topics on Monday, Wednesday and Friday). Later on 30 Nov, with 79 of 241 sitemap URLs not indexed, the owner chose 'Yes, 3 a week' until the indexing backlog clears: while plan/queue.json rules.post_cadence is 'backlog', posts_schedule_backlog and elv_post_days_backlog apply (Mon, Wed, Fri; ELV on Mon and Fri). The Mac part switches it to 'normal' (posts_schedule, elv_post_days) once no more than rules.backlog_clear_share of sitemap URLs are not indexed.",
   "elv_post_days": [
     "Monday",
     "Wednesday",
+    "Friday"
+  ],
+  "posts_schedule_backlog": {
+    "Monday": 1,
+    "Wednesday": 1,
+    "Friday": 1
+  },
+  "elv_post_days_backlog": [
+    "Monday",
     "Friday"
   ]
 }

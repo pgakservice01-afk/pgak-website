@@ -21,6 +21,26 @@ export function loadSharp() {
 }
 
 /** Today's date in IST as YYYY-MM-DD. */
+/**
+ * Today's post quota and ELV flag. Owner, 30 Nov 2026: "Yes, 3 a week" until the
+ * indexing backlog clears. plan/queue.json rules.post_cadence picks the schedule:
+ * "backlog" -> config.posts_schedule_backlog / elv_post_days_backlog,
+ * anything else -> config.posts_schedule / elv_post_days.
+ */
+export function postSchedule(weekday) {
+  let cadence = "normal";
+  try {
+    const q = JSON.parse(readFileSync(join(PIPELINE_DIR, "plan", "queue.json"), "utf8"));
+    cadence = (q.rules && q.rules.post_cadence) || "normal";
+  } catch {
+    /* no plan yet: normal schedule */
+  }
+  const backlog = cadence === "backlog" && CONFIG.posts_schedule_backlog;
+  const sched = backlog ? CONFIG.posts_schedule_backlog : CONFIG.posts_schedule || {};
+  const elvDays = (backlog ? CONFIG.elv_post_days_backlog : CONFIG.elv_post_days) || [];
+  return { cadence: backlog ? "backlog" : "normal", posts: Number(sched[weekday] || 0), elv: elvDays.includes(weekday) };
+}
+
 export function todayIST() {
   return new Intl.DateTimeFormat("en-CA", {
     timeZone: CONFIG.timezone,
