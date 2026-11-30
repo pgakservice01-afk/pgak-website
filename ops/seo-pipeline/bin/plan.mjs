@@ -17,7 +17,7 @@
 //   node plan.mjs revert <changeId>            git revert a plan-made change (Mac part)
 //   node plan.mjs snapshot [--baseline YYYY-MM-DD]   crawl the live site, update page_state.json
 //   node plan.mjs owner-ok <id> "<owner's words>"    record the owner's yes for a needs_owner item
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { PIPELINE_DIR, REPO, CONFIG, todayIST, git, sitemapUrls, pathOf, fetchSite } from "./lib.mjs";
@@ -126,7 +126,7 @@ if (cmd === "next") {
 
 if (cmd === "files") {
   const it = load("queue").items.find((x) => x.id === a1) || die(`no item ${a1}`);
-  const files = [...new Set((it.replace || []).map((r) => r.file))];
+  const files = [...new Set([...(it.replace || []).map((r) => r.file), ...(it.delete || [])])];
   console.log([...files, ...Object.values(F).map((f) => `ops/seo-pipeline/plan/${f}`)].join("\n"));
   process.exit(0);
 }
@@ -136,16 +136,22 @@ if (cmd === "apply") {
   const it = q.items.find((x) => x.id === a1) || die(`no item ${a1}`);
   const why = blockers(it, q, st, ch);
   if (why.length) die(`${a1} cannot ship today: ${why.join("; ")}`);
-  if (!it.replace?.length) die(`${a1} has no exact replacements (manual item)`);
-  for (const r of it.replace) {
+  if (!it.replace?.length && !it.delete?.length) die(`${a1} has no exact replacements (manual item)`);
+  for (const d of it.delete || []) if (!existsSync(join(REPO, d))) die(`${d} is already gone — the page changed; mark the item blocked and report it`);
+  for (const r of it.replace || []) {
     const p = join(REPO, r.file);
     const s = readFileSync(p, "utf8");
     const n = s.split(r.find).length - 1;
     if (n !== 1) die(`${r.file}: expected the text exactly once, found ${n} — the page changed; mark the item blocked and report it`);
     const title = r.to.match(/title: "([^"]+)"/)?.[1] || (/\| PGAK"/.test(r.to) ? r.to.match(/"([^"]+\| PGAK)"/)?.[1] : null);
     if (title && (title.length < 50 || title.length > 60)) die(`title "${title}" is ${title.length} characters (50-60 allowed)`);
-    writeFileSync(p, s.replace(r.find, r.to));
+    // {{today}} lets an item set a visible "updated" date to the day it ships.
+    writeFileSync(p, s.replace(r.find, () => r.to.replaceAll("{{today}}", today)));
     console.log(`changed ${r.file}`);
+  }
+  for (const d of it.delete || []) {
+    unlinkSync(join(REPO, d));
+    console.log(`deleted ${d}`);
   }
   console.log(`APPLIED ${a1}`);
   process.exit(0);
@@ -164,6 +170,22 @@ if (cmd === "ship") {
     checks: [{ date: addDays(today, 14), result: null }, { date: addDays(today, 30), result: null }],
   });
   if (st.pages[it.page]) st.pages[it.page].last_changed = today;
+  // A merged article leaves the register: its query now belongs to the receiving page.
+  const pages = load("pages");
+  for (const d of it.delete || []) {
+    const m = d.match(/^content\/insights\/([a-z0-9-]+)\.md$/);
+    const pg = m && pages.pages.find((p) => p.page === `/insights/${m[1]}`);
+    if (pg) {
+      pg.primary_query = null;
+      pg.primary_label = `Merged into ${it.merge_into || it.page}`;
+      pg.status = `Shipped ${today}`;
+      pg.note = `${it.id}: 301 to ${it.merge_into || it.page}`;
+    }
+  }
+  const recv = pages.pages.find((p) => p.page === it.page);
+  if (recv && !(it.delete || []).some((d) => d.includes(it.page.replace(/^\/insights\//, "")))) recv.status = `Shipped ${today}`;
+  pages.updated = today;
+  save("pages", pages);
   save("queue", q);
   save("changes", ch);
   save("state", st);
@@ -225,26 +247,46 @@ if (cmd === "record-check") {
 }
 
 if (cmd === "revert") {
+  // Reverses the item's own text replacements and restores the files it deleted, so a later
+  // change next to it (another redirect, say) does not block the undo.
   const ch = load("changes"), q = load("queue"), st = load("state");
   const c = ch.changes.find((x) => x.id === a1) || die(`no change ${a1}`);
-  if (c.source !== "plan" || !c.sha) die(`${a1} was not made by the plan; report it to the owner instead`);
-  // A push that had to rebase rewrites the sha, so find the change commit by its subject too.
+  if (c.source !== "plan") die(`${a1} was not made by the plan; report it to the owner instead`);
+  const it = q.items.find((x) => x.id === c.item) || die(`no queue item ${c.item}`);
   const bySubject = git(["log", "--format=%h %s", "--fixed-strings", `--grep=Plan ${c.item}: `])
-    .split("\n").filter((l) => l && !/log change and checkpoints/.test(l)).map((l) => l.split(" ")[0]);
+    .split("\n").filter((l) => l && !/log change and checkpoints/.test(l) && !/^\S+ Revert/.test(l)).map((l) => l.split(" ")[0]);
   if (bySubject.length !== 1) die(`expected one change commit for ${c.item}, found ${bySubject.length}`);
-  c.sha = bySubject[0];
-  const touched = git(["show", "--name-only", "--format=", c.sha]).split("\n").filter(Boolean);
-  const it = q.items.find((x) => x.id === c.item);
-  const allowed = new Set((it?.replace || []).map((r) => r.file));
-  if (touched.some((f) => !allowed.has(f))) die(`${c.sha} touched files outside the item: ${touched.join(", ")}`);
-  git(["revert", "--no-edit", c.sha]);
+  const sha = bySubject[0];
+  const shipped = it.shipped_on || c.date;
+  const touched = [];
+  for (const r of it.replace || []) {
+    const p = join(REPO, r.file);
+    const s = readFileSync(p, "utf8");
+    const to = r.to.replaceAll("{{today}}", shipped);
+    // An insertion (new text placed before or after the anchor) is undone by removing only the
+    // inserted text, which still works when another change was later inserted at the same anchor.
+    const ins = to.endsWith(r.find) ? to.slice(0, to.length - r.find.length) : to.startsWith(r.find) ? to.slice(r.find.length) : null;
+    const target = ins ?? to;
+    const n = s.split(target).length - 1;
+    if (n !== 1) die(`${r.file}: the shipped text is not there exactly once (found ${n}); the page changed since — report it to the owner`);
+    writeFileSync(p, s.replace(target, () => (ins === null ? r.find : "")));
+    touched.push(r.file);
+  }
+  for (const d of it.delete || []) {
+    git(["checkout", `${sha}^`, "--", d]);
+    touched.push(d);
+  }
+  git(["add", "--", ...new Set(touched)]);
+  git(["-c", "user.name=PGAK SEO Pipeline (Claude)", "-c", "user.email=pgak.service01@gmail.com", "commit", "--quiet",
+    "-m", `Revert "Plan ${c.item}: ${it.summary}"`, "-m", `Revert rule met at checkpoint (${a1}).`]);
   c.reverted_on = today;
-  if (it) it.status = "reverted";
-  if (st.pages[c.pages]) st.pages[c.pages].last_changed = today;
+  c.sha = sha;
+  it.status = "reverted";
+  if (st.pages[it.page]) st.pages[it.page].last_changed = today;
   save("changes", ch);
   save("queue", q);
   save("state", st);
-  console.log(`REVERTED ${a1} (${c.sha}); commit the plan files and push`);
+  console.log(`REVERTED ${a1} (${sha}); push with push_plan.sh`);
   process.exit(0);
 }
 

@@ -136,36 +136,114 @@
   {
    "id": "Q2",
    "kind": "change",
-   "status": "blocked",
-   "page": "/insights/what-is-video-analytics-software",
+   "status": "ready",
+   "page": "/video-analytics-software",
+   "earliest": "2026-12-16",
    "needs_owner": true,
-   "summary": "Merge: move the best section of /insights/what-is-video-analytics-software into /video-analytics-software as one H2, then 301 the article to it.",
-   "manual": true
+   "owner_ok": {
+    "date": "2026-11-30",
+    "words": "Yes, all three (30 Nov 2026, answering: can the pipeline go ahead with the merges?)"
+   },
+   "summary": "Merge /insights/what-is-video-analytics-software into /video-analytics-software: add its 'Where the software runs' table as one section, then 301 the article.",
+   "page_specific_files": [
+    "app/video-analytics-software/page.tsx",
+    "content/insights/what-is-video-analytics-software.md"
+   ],
+   "replace": [
+    {
+     "file": "app/video-analytics-software/page.tsx",
+     "find": "      <section>\n        <h2>Analytics is not the same as a VMS</h2>",
+     "to": "      <section>\n        <h2>Where the software runs</h2>\n        <p>\n          Analytics may run in a supported camera, on equipment at the site, in\n          a hosted service or across a combination. Ask which arrangement is\n          proposed rather than assuming one model fits every installation.\n        </p>\n        <div className=\"buyer-table-wrap\">\n          <table className=\"buyer-table\">\n            <thead>\n              <tr>\n                <th scope=\"col\">Question</th>\n                <th scope=\"col\">Why it matters to the purchase</th>\n              </tr>\n            </thead>\n            <tbody>\n              <tr>\n                <td>Which component processes video?</td>\n                <td>Identifies equipment, support and capacity requirements.</td>\n              </tr>\n              <tr>\n                <td>What video leaves the site?</td>\n                <td>Clarifies access, bandwidth and handling arrangements.</td>\n              </tr>\n              <tr>\n                <td>What stops during an interruption?</td>\n                <td>Separates recording, analysis, remote viewing and message delivery.</td>\n              </tr>\n              <tr>\n                <td>How are channels and features licensed?</td>\n                <td>Makes expansion and renewal costs visible.</td>\n              </tr>\n              <tr>\n                <td>Who maintains the configuration?</td>\n                <td>Establishes ownership after commissioning.</td>\n              </tr>\n            </tbody>\n          </table>\n        </div>\n        <p>\n          Request a diagram of the proposed video and alert path. A claim that a\n          system &ldquo;works offline&rdquo; needs to say exactly which functions\n          keep working, and under which conditions.\n        </p>\n      </section>\n      <section>\n        <h2>Analytics is not the same as a VMS</h2>"
+    },
+    {
+     "file": "next.config.mjs",
+     "find": "      // The old WordPress site's real pages.",
+     "to": "      // Content plan merge (definition post competing with the money page): permanent, so the old article's signals move to the page that keeps the query.\n      {\n        source: \"/insights/what-is-video-analytics-software\",\n        destination: \"/video-analytics-software\",\n        permanent: true,\n      },\n\n      // The old WordPress site's real pages."
+    }
+   ],
+   "delete": [
+    "content/insights/what-is-video-analytics-software.md"
+   ],
+   "metric": "Search Console, /video-analytics-software: clicks, impressions and position for 'video analytics software', 'ai video analytics' and 'cctv video analytics software'.",
+   "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
+   "merge_into": "/video-analytics-software"
   },
   {
    "id": "Q3",
    "kind": "change",
-   "status": "blocked",
-   "page": "/insights/video-analytics-software-for-existing-cctv",
+   "status": "ready",
+   "page": "/insights/add-ai-to-existing-cctv-cameras",
+   "earliest": "2026-12-17",
    "needs_owner": true,
-   "summary": "Owner's 25 Nov article: merge into /insights/add-ai-to-existing-cctv-cameras, or give it a query neither page has. Owner to choose.",
-   "manual": true
+   "owner_ok": {
+    "date": "2026-11-30",
+    "words": "Yes, all three (30 Nov 2026, answering: can the pipeline go ahead with the merges?)"
+   },
+   "summary": "Merge the owner's 25 Nov article /insights/video-analytics-software-for-existing-cctv into /insights/add-ai-to-existing-cctv-cameras: add its 'who will act on the alerts' section, mark the article updated, then 301.",
+   "page_specific_files": [
+    "content/insights/add-ai-to-existing-cctv-cameras.md",
+    "content/insights/video-analytics-software-for-existing-cctv.md"
+   ],
+   "replace": [
+    {
+     "file": "content/insights/add-ai-to-existing-cctv-cameras.md",
+     "find": "## What should the pilot record?",
+     "to": "## Who will act on the alerts?\n\nAn alert is only worth having if someone owns it. Before you buy, decide whether the response sits with security, operations, HR, EHS, building staff or a remote owner.\n\nReports need an owner too. If nobody reviews the plate logs, attendance events or safety exceptions, the software becomes another screen that nobody trusts. Name the person who receives each alert, their working hours and who covers for them before the pilot starts.\n\n## What should the pilot record?"
+    },
+    {
+     "file": "content/insights/add-ai-to-existing-cctv-cameras.md",
+     "find": "updated: \"2026-10-27\"",
+     "to": "updated: \"{{today}}\""
+    },
+    {
+     "file": "next.config.mjs",
+     "find": "      // The old WordPress site's real pages.",
+     "to": "      // Content plan merge (owner's 25 Nov article, same intent as the add-AI checklist): permanent, so the old article's signals move to the page that keeps the query.\n      {\n        source: \"/insights/video-analytics-software-for-existing-cctv\",\n        destination: \"/insights/add-ai-to-existing-cctv-cameras\",\n        permanent: true,\n      },\n\n      // The old WordPress site's real pages."
+    }
+   ],
+   "delete": [
+    "content/insights/video-analytics-software-for-existing-cctv.md",
+    "public/insights/covers/video-analytics-software-for-existing-cctv.webp"
+   ],
+   "metric": "Search Console, /insights/add-ai-to-existing-cctv-cameras: clicks, impressions and position for 'add ai to existing cctv' and 'ai camera for existing cctv'.",
+   "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
+   "merge_into": "/insights/add-ai-to-existing-cctv-cameras"
   },
   {
    "id": "Q4",
    "kind": "change",
-   "status": "blocked",
+   "status": "ready",
    "page": "/insights/cctv-footage-storage-how-many-days",
+   "earliest": "2026-12-15",
    "needs_owner": true,
-   "summary": "Merge the 18 Nov duplicate into /insights/cctv-storage-how-many-days with a 301.",
-   "manual": true
+   "owner_ok": {
+    "date": "2026-11-30",
+    "words": "Yes, all three (30 Nov 2026, answering: can the pipeline go ahead with the merges?)"
+   },
+   "summary": "Merge the 18 Nov duplicate /insights/cctv-footage-storage-how-many-days into /insights/cctv-storage-how-many-days with a 301. The receiving article is not edited.",
+   "page_specific_files": [
+    "content/insights/cctv-footage-storage-how-many-days.md"
+   ],
+   "replace": [
+    {
+     "file": "next.config.mjs",
+     "find": "      // The old WordPress site's real pages.",
+     "to": "      // Content plan merge (duplicate of the storage-days article): permanent, so the old article's signals move to the page that keeps the query.\n      {\n        source: \"/insights/cctv-footage-storage-how-many-days\",\n        destination: \"/insights/cctv-storage-how-many-days\",\n        permanent: true,\n      },\n\n      // The old WordPress site's real pages."
+    }
+   ],
+   "delete": [
+    "content/insights/cctv-footage-storage-how-many-days.md"
+   ],
+   "metric": "Search Console, /insights/cctv-storage-how-many-days: clicks, impressions and position for 'cctv camera storage capacity in days' and 'how many days cctv footage is stored'.",
+   "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
+   "merge_into": "/insights/cctv-storage-how-many-days"
   },
   {
    "id": "Q5",
    "kind": "change",
    "status": "ready",
    "page": "/ai-intruder-detection",
-   "earliest": "2026-12-14",
+   "earliest": "2026-12-18",
    "needs_owner": false,
    "depends_on": [
     "R1"
@@ -190,7 +268,7 @@
    "kind": "change",
    "status": "ready",
    "page": "/smart-perimeter-protection",
-   "earliest": "2026-12-15",
+   "earliest": "2026-12-19",
    "needs_owner": false,
    "summary": "Title onto its primary query 'perimeter intrusion detection system'.",
    "page_specific_files": [],

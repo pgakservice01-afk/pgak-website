@@ -78,10 +78,10 @@ Status values are the guide's: Proposed, Shipped (date), Waiting, Hold, Done. KD
 | Other solution pages (warehouses, offices, school, retail, residential, multi-site, desk tracking, NRI) | None yet: Keyword Planner returned no data or under 100 a month | none | None | Hold |
 | `/about`, `/contact`, `/leadership`, hubs, legal pages | Not a search target | none | None | Done |
 
-**Overlaps to remove (each is one change on the receiving page, so not before 13 Dec):**
+**Overlaps to remove** (owner approved all three on 30 Nov 2026: "Yes, all three"; queue items Q4, Q2, Q3, scheduled from 15, 16 and 17 Dec, one a day, each subject to the 14-day rule):
 1. `/insights/cctv-footage-storage-how-many-days` → 301 to `/insights/cctv-storage-how-many-days`.
 2. `/insights/what-is-video-analytics-software` → move its best section into `/video-analytics-software`, then 301. Definition posts are the weakest page type.
-3. `/insights/video-analytics-software-for-existing-cctv` (your 25 Nov article): either merge it into `/insights/add-ai-to-existing-cctv-cameras` (186 impressions), or give it a query neither page has. Your call.
+3. `/insights/video-analytics-software-for-existing-cctv` (the owner's 25 Nov article) → its "who will act on the alerts" section moves into `/insights/add-ai-to-existing-cctv-cameras` (186 impressions), which is marked updated, then 301.
 4. Loitering, intruder detection and PPE: each article or guide gets a "must not target X" note, and its title moves off the feature or solution page's query.
 
 ## 4. New pages, in priority order
@@ -148,7 +148,8 @@ Adopted as written. pgak.co.in already enforces part of it in code: titles 50–
 **Decisions this plan needs from you:**
 - ~~The daily pipeline (3 posts a day)~~ **Decided 30 Nov:** slowed to one post on Monday, Wednesday and Friday, each checked for first-party proof.
 - **The Codex automation that edits existing pages almost daily.** Under the 14-day rule it needs to stop or to log its changes in one place that every writer checks first. It runs outside this session, so only you can change it.
-- **A primary-query register.** A file in the repo mapping each page to its primary query, which the pipeline's checker reads so no new post takes another page's query. The duplicate on 18 Nov is what this would have stopped.
+- ~~A primary-query register~~ **Done 30 Nov:** `pages.json`, checked by `research.mjs` before any post publishes.
+- ~~The three merges~~ **Approved 30 Nov** ("Yes, all three"): queue items Q4, Q2, Q3 from 15 Dec.
 
 ## 10. Still to research
 
