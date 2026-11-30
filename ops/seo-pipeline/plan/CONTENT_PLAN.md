@@ -187,5 +187,44 @@ Search for ELV consulting is small everywhere (tens to hundreds a month), but ea
 
 1. ~~E1, image-detail bands~~ **Done 30 Nov** (owner: "Use standard values"): the ELV sample and CCTV design page use 25/62.5/125/250 px/m, with coverage judged at the Observe level. The resolution-vs-distance article can now link to the CCTV design page (L3).
 2. **Gulf ELV page.** A page for UAE and Saudi projects targeting "low current systems" and "ELV consultant". It must say plainly whether PGAK holds SIRA (Dubai) or other local approvals; if not, that designs go to the client's approved local consultant or contractor.
-3. **Sample deliverables page.** A page showing a sample coverage report and camera schedule from the made-up building: first-party proof for buyers, and an answer to "cctv layout plan" and "cctv system design" searches. Build after E1.
+3. ~~Sample deliverables page~~ **Done 30 Nov** (owner: "Build the sample deliverables page now"): `/elv-consulting/sample-deliverables`.
 4. **Off-site work only the owner can do:** verify the three Google Business Profiles ("cctv installation near me" is 10K–100K a month and goes to verified profiles); a link to `/elv-consulting` from Secured Engineers' site; ELV categories on the existing IndiaMART, Justdial and Sulekha listings; LinkedIn posts of the sample model and ELV articles; and stopping the Codex page edits (email to Ankur drafted).
+
+## 12. Worldwide push (from 30 Nov 2026)
+
+Owner, 30 Nov: *"we should go full throttle on seo of this website and make it rank as high as we can all over the globe"*. Full data and reasoning: the owner's report `global-seo-2026-11-30.md` (Search Console, Keyword Planner worldwide, Veritas).
+
+**Where it stands.**
+- 2 to 29 Nov: 23 clicks from about 1,400 impressions, 1,203 of them from India. Outside India, almost every impression is a "pgak" brand search.
+- 79 of the 241 sitemap URLs (33%) are not indexed, and 76 have never been crawled. They include 10 of the 11 calculators, /platform and /resources, and the posts written for questions AI engines are asked.
+- Indexing is the first bottleneck.
+
+**What can be won worldwide.** Tools and specific how-to answers, not vendor head terms. Keyword Planner, worldwide, 30 Nov:
+
+| Keyword | Worldwide / month | Page |
+| --- | --- | --- |
+| cctv storage calculator; cctv hard disk calculator | 1K–10K each | /calculators/cctv-storage |
+| nvr storage calculator | 100–1K | same |
+| cctv lens calculator; camera fov calculator | 100–1K each | /calculators/cctv-lens (new) |
+| cctv bandwidth / ip camera bandwidth calculator | 100–1K each | /calculators/bandwidth-and-cloud-cost |
+| vms software for cctv; video management software | 1K–10K each | none: PGAK is not a VMS (claims register) |
+
+**Rules added.**
+- The Mac part's 10 daily Google requests go to tools and money pages first (`bin/index_state.py` INDEX_PRIORITY), then AI-question posts, other posts, then feature guides.
+- Any page still "Discovered" after a request and two weeks counts as a quality signal: merge or improve it rather than add more pages beside it.
+- Never buy links. Never claim PGAK is a VMS.
+
+**Shipped 30 Nov.**
+- `/calculators/cctv-lens` (C-2026-11-30-lens-calc).
+- All 79 unindexed URLs sent to IndexNow.
+
+**Queued.**
+- L3 (9 Dec) now links the lens calculator.
+- Q8 (14 Dec, a working session): storage calculator bitrate helper and FAQ.
+- Q9 (14 Dec): CCTV design page links the lens calculator.
+
+**Next, after the indexing backlog clears.**
+- A bandwidth calculator upgrade.
+- A PoE power-budget tool.
+- A decision on the VMS cluster (/platform/vms-integration, or an honest guide).
+- Manual re-checks of the 5 AI questions (Veritas trial ends 2 Dec; nothing is bought).
