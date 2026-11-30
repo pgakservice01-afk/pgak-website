@@ -21,7 +21,7 @@
     "test:locations": "node --experimental-strip-types --test lib/locations.test.ts",
     "test:register": "node --experimental-strip-types --test lib/leadRegister.test.ts",
     "mock:register": "node scripts/mock-lead-register.cjs",
-    "test:calc": "node --experimental-strip-types --test lib/calc/engine.test.ts",
+    "test:calc": "node --experimental-strip-types --test lib/calc/engine.test.ts lib/calc/lens.test.ts",
     "test:ai-referrers": "node --experimental-strip-types --test lib/aiReferrers.test.ts",
     "geo:fetch": "node scripts/geo/fetch-sources.mjs",
     "geo:check": "node scripts/geo/fetch-sources.mjs --check",

@@ -59,7 +59,7 @@ export default function CalculatorsHub() {
               Work out the numbers before anyone quotes you
             </h1>
             <p className="mt-6 max-w-[66ch] text-[1.05rem] leading-relaxed text-ink-soft">
-              Twelve tools, built on one published set of formulas. They run entirely in your
+              Thirteen tools, built on one published set of formulas. They run entirely in your
               browser, they show a negative answer as readily as a positive one, and none of them
               assumes a PGAK price — you type in the quotation you were given.
             </p>

@@ -1,7 +1,7 @@
 import { FORMULA_VERSION } from "./engine.ts";
 
 /**
- * The twelve calculators, as records rather than routes.
+ * The calculators, as records rather than routes.
  *
  * `status` is the honest part: "live" means the tool is built and linked;
  * "planned" means it is specified and scheduled but NOT published, because a
@@ -119,6 +119,25 @@ export const CALCULATORS: CalculatorRecord[] = [
     relatedPath: "/multi-site-cctv-monitoring",
     relatedLabel: "Multi-site monitoring",
     cta: "Check your architecture",
+    status: "live",
+    formulaVersion: v,
+  },
+  {
+    id: "lens",
+    path: "/calculators/cctv-lens",
+    title: "CCTV lens calculator: field of view and pixels per metre",
+    question: "Which lens do I need, and how far can this camera identify or detect?",
+    summary:
+      "Enter the resolution and either the lens and sensor or the datasheet angle. Returns the field of view, the scene width and pixels per metre at your target, how far each detail level reaches, and the focal length each level needs.",
+    inputs: ["Pixels across the image", "Lens focal length (mm) and sensor size, or horizontal angle (°)", "Distance (m)", "Camera height (m)", "Target height (m)"],
+    method:
+      "Angle of view = 2 × arctan(sensor width ÷ (2 × focal length)). Line of sight = √(distance² + height difference²). Scene width = 2 × line of sight × tan(angle ÷ 2). Pixels per metre = pixels across ÷ scene width. Reach for a level = pixels across ÷ (2 × tan(angle ÷ 2) × px/m). Lens needed = sensor width × line of sight ÷ (pixels across ÷ px/m).",
+    limits:
+      "Geometry for an ideal lens: the best case, not a promise of image quality. Compression, low light and infrared, motion blur, focus, a dirty dome and the distortion of wide-angle lenses all take detail away, and a steep downward angle hides faces. Sensor widths are typical values; the angle on a camera's datasheet is more accurate. Check critical views on site.",
+    capability: "educational",
+    relatedPath: "/elv-consulting/cctv-design",
+    relatedLabel: "CCTV design and blind-spot study",
+    cta: "Book a call about your ELV design",
     status: "live",
     formulaVersion: v,
   },

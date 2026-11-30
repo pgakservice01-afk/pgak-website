@@ -6,7 +6,7 @@ import Nav from "@/components/Nav";
 import DealerForm from "@/components/sections/DealerForm";
 import Footer from "@/components/sections/Footer";
 import type { CalculatorRecord } from "@/lib/calc/registry";
-import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 
 /**
  * Shared frame for a calculator route.
@@ -20,10 +20,19 @@ export default function CalculatorPage({
   record,
   children,
   example,
+  reviewed = "23 September 2026",
+  faq,
+  closing,
 }: {
   record: CalculatorRecord;
   children: React.ReactNode;
   example: { inputs: string; result: string };
+  /** Date the formula and copy were last reviewed, as shown on the page. */
+  reviewed?: string;
+  /** Questions answered on the page (rendered and marked up). */
+  faq?: { q: string; a: string }[];
+  /** Replaces the business-case closing section and the dealer form. */
+  closing?: React.ReactNode;
 }) {
   const path = record.path!;
   const trail = [
@@ -45,6 +54,7 @@ export default function CalculatorPage({
         nodes={[
           webPageSchema({ path, name: record.title, description: record.summary }),
           breadcrumbSchema(trail),
+          ...(faq && faq.length ? [faqSchema(faq)] : []),
         ]}
       />
       <Nav />
@@ -79,7 +89,7 @@ export default function CalculatorPage({
               <p className="mt-2 text-[0.92rem] text-ink-soft">{example.inputs}</p>
               <p className="mt-1.5 text-[0.92rem] text-ink">{example.result}</p>
               <p className="mt-4 text-[0.82rem] text-ink-soft">
-                Formula version {record.formulaVersion}. Reviewed 23 September 2026.
+                Formula version {record.formulaVersion}. Reviewed {reviewed}.
               </p>
             </div>
             <div className="card p-6 sm:p-7">
@@ -95,6 +105,26 @@ export default function CalculatorPage({
           </div>
         </section>
 
+        {faq && faq.length > 0 && (
+          <section className="sec pt-0" aria-labelledby="calc-faq-h">
+            <div className="wrap">
+              <h2 id="calc-faq-h" className="display text-[clamp(1.4rem,2.6vw,1.9rem)]">
+                Questions
+              </h2>
+              <div className="mt-5 grid gap-4 lg:grid-cols-2">
+                {faq.map((f) => (
+                  <div key={f.q} className="card p-6">
+                    <h3 className="text-[1rem] font-semibold">{f.q}</h3>
+                    <p className="mt-2 text-[0.93rem] leading-relaxed text-ink-soft">{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {closing ?? (
+        <>
         <section className="sec pt-0">
           <div className="wrap">
             <div className="card p-7 sm:p-8">
@@ -114,6 +144,8 @@ export default function CalculatorPage({
         </section>
 
         <DealerForm />
+        </>
+        )}
       </main>
       <Footer />
     </>
