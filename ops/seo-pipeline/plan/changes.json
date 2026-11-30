@@ -52,6 +52,18 @@
      "result": null
     }
    ]
+  },
+  {
+   "id": "C-2026-11-30-elv-bands",
+   "source": "session",
+   "date": "2026-11-30",
+   "sha": null,
+   "pages": "/elv-consulting/cctv-design (table, FAQ) and the 3D sample model",
+   "change": "Image-detail bands switched to the commonly cited planning values (25/62.5/125/250 px/m); sample coverage judged at the Observe level. Owner: 'Use standard values'.",
+   "why_now": "A correctness fix on pages Google had not indexed yet (inspected 30 Nov: unknown / discovered), so there is no baseline to disturb; the ELV checkpoints of 13 and 29 Dec still apply.",
+   "metric": "Same as C-2026-11-29-elv",
+   "revert_rule": "Nothing to revert (correctness fix).",
+   "checks": []
   }
  ]
 }

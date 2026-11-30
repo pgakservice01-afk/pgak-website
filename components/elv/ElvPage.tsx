@@ -10,10 +10,10 @@ import { ELV_CCTV, ELV_HUB, type ElvBlock, type ElvPageData } from "@/lib/elv";
 
 /** Image-detail bands for a 4 MP (2560 px wide) camera with a 90° lens. */
 const BANDS = [
-  { k: "Identify", ppm: 500, use: "Face or plate review goal; verify recorded detail" },
-  { k: "Recognise", ppm: 250, use: "Known-person review goal; verify recorded detail" },
-  { k: "Observe", ppm: 125, use: "Clothing or action review goal; verify recorded detail" },
-  { k: "Detect", ppm: 62.5, use: "Presence review goal; verify recorded detail" },
+  { k: "Identify", ppm: 250, use: "Identify a person or read a plate; verify recorded detail" },
+  { k: "Recognise", ppm: 125, use: "Recognise a known person; verify recorded detail" },
+  { k: "Observe", ppm: 62.5, use: "See clothing and actions; verify recorded detail" },
+  { k: "Detect", ppm: 25, use: "See that someone is there; verify recorded detail" },
 ];
 const reach = (ppm: number) => (2560 / (2 * Math.tan(Math.PI / 4) * ppm)).toFixed(1);
 
@@ -90,7 +90,7 @@ function Block({ b, slug }: { b: ElvBlock; slug: string }) {
                     <th scope="col">Level</th>
                     <th scope="col">Pixels per metre</th>
                     <th scope="col">Reach</th>
-                    <th scope="col">Illustrative review goal</th>
+                    <th scope="col">Typical planning use</th>
                   </tr>
                 </thead>
                 <tbody>

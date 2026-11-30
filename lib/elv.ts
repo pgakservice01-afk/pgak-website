@@ -283,7 +283,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
         id: "bands",
         heading: "The four levels of image detail",
         lede:
-          "The sample uses illustrative image-detail bands in pixels per metre. The distances below use a 2560-pixel-wide image and a 90° horizontal field of view; they are geometric estimates for this example.",
+          "The sample uses the planning values commonly cited for CCTV design, in pixels per metre at the subject: 25, 62.5, 125 and 250. Coverage in the sample is judged at the Observe level. The distances below use a 2560-pixel-wide image and a 90° horizontal field of view; they are geometric estimates for this example.",
         note:
           "Lighting, focus, motion, viewing angle and compression affect usable detail. Confirm the required task on representative recorded footage, and verify proposed privacy masks in the live and recorded views. These example bands do not establish analytics performance.",
       },
@@ -318,7 +318,7 @@ export const ELV_PAGES: Record<string, ElvPageData> = {
       },
       {
         q: "What do identify, recognise, observe and detect mean?",
-        a: "They label illustrative review goals in this sample. Its bands use 500, 250, 125 and 62.5 pixels per metre to compare geometric reach. The numbers alone do not establish face or plate legibility, identification or analytics performance; agree the required task and verify it on representative recorded footage.",
+        a: "They are levels of image detail at the subject, in pixels per metre. The commonly cited planning values are 25 to detect that someone is there, 62.5 to observe clothing and actions, 125 to recognise a known person and 250 to identify a person or read a plate. The numbers alone do not establish face or plate legibility, identification or analytics performance; agree the required task and verify it on representative recorded footage.",
       },
       {
         q: "Can you check a camera layout that is already drawn?",

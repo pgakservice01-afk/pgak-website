@@ -90,7 +90,7 @@ html,body{margin:0;height:100%;background:#08111F;color:#E9EEF6;font:14px/1.45 I
     </div>
     <label class="tog"><input type="checkbox" id="blind" checked> Show blind spots</label>
     <div class="stats" id="stats"></div>
-    <p class="foot">Illustrative plan-view coverage of the marked area. Height, tilt and changing conditions are not included. Grey rooms are out of scope.</p>
+    <p class="foot">Share of the marked area seen at the Observe level (62.5 px/m) or better. Plan view only: height, tilt and changing conditions are not included. Grey rooms are out of scope.</p>
     <p class="line" id="line"></p>
     <p class="sub">Cameras · click one to see its view</p>
     <div class="chips" id="chips"></div>
@@ -188,14 +188,16 @@ var CAMS = [
   { id: "N4", name: "Lobby, north-east", x: 35.55, z: 18.45, h: 3.0, yaw: 140, added: true }
 ];
 var BANDS = [
-  { k: "Identify", ppm: 500, c: "#E23646", use: "Face, plate" },
-  { k: "Recognise", ppm: 250, c: "#FF8A1F", use: "Known person" },
-  { k: "Observe", ppm: 125, c: "#F5C842", use: "Clothing, action" },
-  { k: "Detect", ppm: 62.5, c: "#10AA80", use: "Presence" }
+  { k: "Identify", ppm: 250, c: "#E23646", use: "Face, plate" },
+  { k: "Recognise", ppm: 125, c: "#FF8A1F", use: "Known person" },
+  { k: "Observe", ppm: 62.5, c: "#F5C842", use: "Clothing, action" },
+  { k: "Detect", ppm: 25, c: "#10AA80", use: "Presence" }
 ];
 var TANH = Math.tan(HFOV * Math.PI / 360);
 function reach(ppm) { return RES / (2 * TANH * ppm); }
-var RMAX = reach(62.5);
+// Commonly cited planning values (owner chose them on 30 Nov 2026). Views are traced out to the
+// Detect level; coverage is judged at the Observe level, as design briefs usually ask.
+var RMAX = reach(25), COVER = reach(62.5);
 
 function crosses(ax, az, bx, bz, s) {
   var cx = s[0], cz = s[1], dx = s[2], dz = s[3];
@@ -246,7 +248,7 @@ function coverage() {
     for (var n = 0; n < c.dist.length; n++) {
       if (c.dist[n] < 0) continue;
       if (ZONE[n] === "privacy") { if (!masked(c)) priv[n] = 1; continue; }
-      count[n]++;
+      if (c.dist[n] <= COVER) count[n]++;
     }
   });
   var tot = 0, one = 0, two = 0;
@@ -309,7 +311,7 @@ function paint() {
         if (z === "privacy") col = "rgba(155,89,255,.62)";
         else {
           var ppm = RES / (2 * TANH * d);
-          col = ppm >= 500 ? "rgba(226,54,70,.62)" : ppm >= 250 ? "rgba(255,138,31,.58)" : ppm >= 125 ? "rgba(245,200,66,.55)" : "rgba(16,170,128,.5)";
+          col = ppm >= 250 ? "rgba(226,54,70,.62)" : ppm >= 125 ? "rgba(255,138,31,.58)" : ppm >= 62.5 ? "rgba(245,200,66,.55)" : "rgba(16,170,128,.5)";
         }
       }
     } else if (z === "req") {
@@ -436,8 +438,8 @@ function renderUI(cv) {
   document.querySelectorAll(".seg button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.layout === state.layout)); });
   $("blind").checked = state.blind;
   $("stats").innerHTML =
-    '<div class="stat g"><b>' + cv.pct1 + '%</b><span>seen by 1+ cameras</span></div>' +
-    '<div class="stat a"><b>' + cv.pct2 + '%</b><span>seen by 2+ cameras</span></div>' +
+    '<div class="stat g"><b>' + cv.pct1 + '%</b><span>observed by 1+ cameras</span></div>' +
+    '<div class="stat a"><b>' + cv.pct2 + '%</b><span>observed by 2+ cameras</span></div>' +
     '<div class="stat r"><b>' + cv.blind + '%</b><span>blind</span></div>';
   $("line").innerHTML = "<b>" + cv.cams + " cameras</b> · " +
     (cv.privCams ? cv.privCams + (cv.privCams === 1 ? " camera sees" : " cameras see") + " into the toilets" :
@@ -465,7 +467,7 @@ function renderUI(cv) {
     $("pipt").textContent = "CAMERA VIEW · " + sel.id;
     $("pipe").textContent = "4 MP · 90° · " + sel.h.toFixed(1) + " m";
   } else {
-    L.innerHTML = (state.blind ? '<span><i style="background:#E23646"></i>Blind</span>' : "") +
+    L.innerHTML = (state.blind ? '<span><i style="background:#E23646"></i>Blind (below Observe)</span>' : "") +
       '<span><i style="background:#F0AA32"></i>One camera</span><span><i style="background:#10AA80"></i>Two or more</span>' +
       '<span class="opt"><i style="background:#BCC5D1"></i>Privacy zone</span>' + (cv.privCams ? '<span><i style="background:#9B59FF"></i>Privacy zone in view</span>' : "") +
       '<span class="opt"><i style="background:#E5EAF1;border:1px solid #9FB0C8"></i>Not in scope</span>';

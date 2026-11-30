@@ -185,7 +185,7 @@ Search for ELV consulting is small everywhere (tens to hundreds a month), but ea
 
 ### Waiting for the owner
 
-1. **E1, image-detail bands.** The ELV sample uses 62.5/125/250/500 px/m; the site's own article cites 25/63/125/250. Align them, or say the sample uses stricter targets.
+1. ~~E1, image-detail bands~~ **Done 30 Nov** (owner: "Use standard values"): the ELV sample and CCTV design page use 25/62.5/125/250 px/m, with coverage judged at the Observe level. The resolution-vs-distance article can now link to the CCTV design page (L3).
 2. **Gulf ELV page.** A page for UAE and Saudi projects targeting "low current systems" and "ELV consultant". It must say plainly whether PGAK holds SIRA (Dubai) or other local approvals; if not, that designs go to the client's approved local consultant or contractor.
 3. **Sample deliverables page.** A page showing a sample coverage report and camera schedule from the made-up building: first-party proof for buyers, and an answer to "cctv layout plan" and "cctv system design" searches. Build after E1.
 4. **Off-site work only the owner can do:** verify the three Google Business Profiles ("cctv installation near me" is 10K–100K a month and goes to verified profiles); a link to `/elv-consulting` from Secured Engineers' site; ELV categories on the existing IndiaMART, Justdial and Sulekha listings; LinkedIn posts of the sample model and ELV articles; and stopping the Codex page edits (email to Ankur drafted).

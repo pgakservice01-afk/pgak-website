@@ -336,11 +336,37 @@
   {
    "id": "E1",
    "kind": "change",
-   "status": "blocked",
+   "status": "done",
    "page": "/elv-consulting/cctv-design",
    "needs_owner": true,
    "manual": true,
-   "summary": "Align the ELV sample's image-detail bands with the planning values the site's own article cites (detect 25, observe 63, recognise 125, identify 250 px/m), or say plainly that the sample uses stricter targets. Today they are double (62.5/125/250/500) and differ from /insights/camera-resolution-vs-distance. Owner to choose; changes the demo, the CCTV design page table and FAQ."
+   "summary": "Align the ELV sample's image-detail bands with the planning values the site's own article cites (detect 25, observe 63, recognise 125, identify 250 px/m), or say plainly that the sample uses stricter targets. Today they are double (62.5/125/250/500) and differ from /insights/camera-resolution-vs-distance. Owner to choose; changes the demo, the CCTV design page table and FAQ.",
+   "owner_ok": {
+    "date": "2026-11-30",
+    "words": "Use standard values"
+   },
+   "result": "Shipped 30 Nov in a working session: bands 25/62.5/125/250 px/m; sample coverage judged at the Observe level (62.5 px/m)."
+  },
+  {
+   "id": "L3",
+   "kind": "change",
+   "status": "ready",
+   "page": "/insights/camera-resolution-vs-distance",
+   "earliest": "2026-12-01",
+   "needs_owner": false,
+   "summary": "Internal link: one in-body link from the resolution-vs-distance article (169 impressions) to /elv-consulting/cctv-design, now that both use the same pixel-density values.",
+   "page_specific_files": [
+    "content/insights/camera-resolution-vs-distance.md"
+   ],
+   "replace": [
+    {
+     "file": "content/insights/camera-resolution-vs-distance.md",
+     "find": "Do not label an 80-pixels/metre example as meeting the cited 125-pixels/metre recognition benchmark. Nor does 160 meet the cited 250 identification benchmark. Even a higher calculated figure still needs the relevant real-world test.",
+     "to": "Do not label an 80-pixels/metre example as meeting the cited 125-pixels/metre recognition benchmark. Nor does 160 meet the cited 250 identification benchmark. Even a higher calculated figure still needs the relevant real-world test. To see these levels plotted camera by camera on a building model, try the [CCTV design and blind-spot study](/elv-consulting/cctv-design) sample."
+    }
+   ],
+   "metric": "Search Console clicks to the article and to /elv-consulting/cctv-design.",
+   "revert_rule": "If clicks to the article fall more than 30% against the 14 days before deploy, with no Google update in between, remove the link. Under 10 clicks before: report only."
   }
  ]
 }
