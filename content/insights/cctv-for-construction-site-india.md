@@ -12,14 +12,14 @@ faqs:
   - q: "What CCTV does a construction site need?"
     a: "Start with the gate, the material store and the site boundary. Add cameras where valuable material is kept or where vehicles enter. The system also needs reliable power, a way to record when the network drops, and a plan for who reviews alerts after hours."
   - q: "Can CCTV work on a construction site with no internet?"
-    a: "Yes, for recording. Cameras can record to a local recorder without internet. Remote viewing and alerts need a connection, such as a broadband line or a mobile data link, so decide early whether you need them."
+    a: "It can, if the selected system supports and is configured for local recording, with power, storage and required local links working. Verify playback after an authorised test. Off-site viewing, external notifications and cloud transfer need their configured connection."
   - q: "How do you stop cameras being moved or damaged on a building site?"
     a: "Mount them out of easy reach on fixed poles or structures, protect cables in conduit, and check views regularly. Plan to relocate cameras as work progresses, and keep the recorder in a locked, protected place."
 ---
 
 A construction site is a hard place for CCTV. The ground changes every week. Mains power may not exist yet. Cables get cut by machines. Material is stored in the open, and the site is empty at night.
 
-A system planned like an office installation often fails within a month. This guide covers the decisions that matter, in plain terms, so you can brief an installer.
+A design copied from a fixed office can miss changing site conditions. This guide covers the decisions to review so you can brief an installer.
 
 ## Decide what you are protecting
 
@@ -44,13 +44,13 @@ If you need number plates, plan the plate view as a separate task. Our post on [
 Many sites have temporary or interrupted power. A camera that loses power records nothing.
 
 - Ask where power will come from, and when. Temporary connections change as the building progresses.
-- Use a UPS or battery backup for the recorder and the network equipment, so a short power cut does not stop recording.
+- List every powered part of the recording path: cameras, any separate camera supplies or PoE switches, network links and recorder. Have the installer size and safely verify backup runtime for the agreed load; backing up only the recorder does not establish continued recording.
 - Have a qualified electrician make the connections.
 - Some installers use solar-powered and mobile-data camera kits for temporary sites. These can suit remote plots, but check battery capacity, night recording and how long storage lasts before relying on one.
 
 ## Plan for no internet
 
-Cameras do not need internet to record. A local recorder stores the video on site. Remote viewing, alerts and cloud backup do need a connection.
+A system configured for local recording can continue without an internet connection if its cameras, storage and required local links remain powered and functional. Confirm the supported recording mode and test playback after an authorised interruption. Off-site viewing, external notifications and cloud transfer depend on their configured connection.
 
 If the plot has no broadband, a mobile data link may be used for remote viewing. Check the data use first. Our post on [how many days a recorder can store](/insights/cctv-storage-how-many-days) is a good place to start on storage, and the [CCTV storage calculator](/calculators/cctv-storage) helps you size the disk.
 
@@ -102,7 +102,7 @@ Start with the gate, the material store and the site boundary. Add cameras where
 
 ### Can CCTV work on a construction site with no internet?
 
-Yes, for recording. Cameras can record to a local recorder without internet. Remote viewing and alerts need a connection, such as a broadband line or a mobile data link, so decide early whether you need them.
+It can, if the selected system supports and is configured for local recording, with power, storage and required local links working. Verify playback after an authorised test. Off-site viewing, external notifications and cloud transfer need their configured connection.
 
 ### How do you stop cameras being moved or damaged on a building site?
 

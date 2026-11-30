@@ -60,7 +60,7 @@ A cone drawn on a flat plan is optimistic. It passes through columns, partition 
 
 Check each cone against real obstructions. Look at shelving, planters, signage, door swing and a person standing close to the camera. Ask what a camera sees if a door is open or shut. Our post on [coverage and blind spots](/insights/cctv-blind-spots-where-thieves-look) turns a floor plan into a coverage test, and the same method works for a new building.
 
-Overlap deserves a note too. Where two views meet, say whether the overlap is intended. If it is not, the layout probably has one camera too many or one badly aimed.
+Overlap deserves a note too. Where two views meet, record which task each view serves. Review any overlap that has no stated purpose against the coverage brief, obstructions and required detail before deciding whether a camera should move or be removed.
 
 ## Keep private areas out of view
 
@@ -97,7 +97,7 @@ The best time to find a blind spot is before the cable is pulled. Two reviews ar
 1. A coverage review of the design drawing, before it is issued for pricing.
 2. A shop-drawing review, when the installer's drawings come back. Check that camera positions, heights and angles still match the design, and that no change has quietly opened a gap.
 
-After installation, check a sample of live views against the schedule. Record any camera that was moved and update the drawing.
+After installation, check representative live and recorded views against the schedule, including the required detail and proposed privacy masks. Record the conditions, exceptions and any camera that was moved, then update the drawing.
 
 ## A short checklist before you issue the drawing
 
