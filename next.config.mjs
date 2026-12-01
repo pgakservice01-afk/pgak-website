@@ -133,7 +133,7 @@ const nextConfig = {
               "default-src 'self'",
               "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://va.vercel-scripts.com",
               "style-src 'self' 'unsafe-inline'",
-              "img-src 'self' data: blob: https://www.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://c.clarity.ms https://startupfa.me https://smollaunch.com https://openlaunch.co https://huzzler.so https://www.scrolllaunch.com https://cdn.openhunts.com https://showmebest.ai https://neeed.directory https://data.altern.ai https://launchigniter.com https://tools.launchllama.co",
+              "img-src 'self' data: blob: https://www.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://c.clarity.ms https://startupfa.me https://smollaunch.com https://openlaunch.co https://huzzler.so https://www.scrolllaunch.com https://cdn.openhunts.com https://showmebest.ai https://neeed.directory https://data.altern.ai https://launchigniter.com https://tools.launchllama.co https://fazier.com",
               "font-src 'self' data:",
               "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://*.clarity.ms https://vitals.vercel-insights.com",
               "frame-src 'self' https://www.googletagmanager.com https://www.youtube.com https://www.google.com",

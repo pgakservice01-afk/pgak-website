@@ -68,6 +68,11 @@ const BADGES: Badge[] = [
     href: "https://tools.launchllama.co/products/pgak",
     img: { src: "https://tools.launchllama.co/featured-badge.png?v=2", alt: "Launch Llama Tools", w: 200, h: 52 },
   },
+  {
+    name: "Fazier",
+    href: "https://fazier.com",
+    img: { src: "https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light", alt: "Fazier badge", w: 250, h: 54 },
+  },
   // These three accept a plain text link instead of a badge.
   { name: "Aura++", href: "https://auraplusplus.com/projects/pgak" },
   { name: "Twelve Tools", href: "https://twelve.tools" },
