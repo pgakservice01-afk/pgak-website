@@ -7,6 +7,7 @@ import { BUSINESS } from "@/lib/seo";
 export default function MobileActions() {
   const [hidden, setHidden] = useState(false);
   const path = usePathname();
+  const isConsultancy = path === "/elv-consulting" || path.startsWith("/elv-consulting/");
   useEffect(() => {
     const tracked = new Set<Element>(),
       visible = new Set<Element>();
@@ -81,11 +82,11 @@ export default function MobileActions() {
         <span>WhatsApp</span>
       </a>
       <a
-        href="/free-audit"
+        href={isConsultancy ? "#book-call" : "/free-audit"}
         className="btn btn-primary"
-        data-cta="mobile-camera-check"
+        data-cta={isConsultancy ? "mobile-design-call" : "mobile-camera-check"}
       >
-        Check my cameras
+        {isConsultancy ? "Discuss design" : "Check my cameras"}
       </a>
     </nav>
   );
