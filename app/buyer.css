@@ -433,6 +433,34 @@ h3 {
   color: #075fc7;
   border-color: #075fc7;
 }
+.buyer-listed-on {
+  border-top: 1px solid #d5dee8;
+  margin-top: 40px;
+  padding-top: 24px;
+}
+.buyer-listed-on h2 {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+.buyer-listed-on ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.buyer-listed-on img {
+  display: block;
+  height: 36px;
+  width: auto;
+}
+.buyer-listed-on a {
+  font-size: 0.875rem;
+}
 .buyer-footer-base {
   display: flex;
   gap: 24px;

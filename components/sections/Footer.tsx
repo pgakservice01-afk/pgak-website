@@ -1,5 +1,6 @@
 import Logo from "@/components/Logo";
 import SocialIcon from "@/components/SocialIcon";
+import ListedOn from "@/components/sections/ListedOn";
 import { BUSINESS, SOCIAL_FOLLOW } from "@/lib/seo";
 const groups = [
   {
@@ -49,7 +50,7 @@ const groups = [
     ],
   },
 ];
-export default function Footer() {
+export default function Footer({ listedOn = false }: { listedOn?: boolean } = {}) {
   const a = BUSINESS.address;
   return (
     <footer id="contact" className="buyer-footer">
@@ -118,6 +119,9 @@ export default function Footer() {
             </nav>
           ))}
         </div>
+        {/* Directory badges: home page only, so the outbound links are not
+            repeated on every page (see ListedOn.tsx). */}
+        {listedOn && <ListedOn />}
         <div className="buyer-footer-base">
           <span>© 2026 PGAK Innovations</span>
           <a href="/privacy">Privacy</a>
