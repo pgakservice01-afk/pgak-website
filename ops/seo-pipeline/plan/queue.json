@@ -8,7 +8,7 @@
   "note": "Only items in this file may change a page. Items with needs_owner=true wait until the owner says yes; record the yes in owner_ok with the date and their words. 30 Nov 2026, owner: \"aggressively proceed\": the blanket freeze ended and up to 3 page changes a day are allowed, each on a different page, each page still at most once per 14 days (the guide's own rule).",
   "post_cadence": "normal",
   "backlog_clear_share": 0.1,
-  "post_cadence_note": "Owner, 30 Nov 2026: first 'Yes, 3 a week' (cut new posts to 3 a week until the indexing backlog clears), then 'Keep daily posts'. Cadence is 'normal' = config posts_schedule (one a day Monday to Saturday, ELV on Mon, Wed, Fri). 'backlog' (config posts_schedule_backlog, Mon/Wed/Fri) is kept only as an option and is not in use; only the owner can choose it again."
+  "post_cadence_note": "Owner, 30 Nov 2026: 'Yes, 3 a week', then 'Keep daily posts'; 1 Dec 2026: 'make it 3 posts per day'. Cadence 'normal' = config posts_schedule (three a day, Monday to Saturday). 'backlog' (config posts_schedule_backlog, Mon/Wed/Fri) is not in use; only the owner can choose it."
  },
  "items": [
   {

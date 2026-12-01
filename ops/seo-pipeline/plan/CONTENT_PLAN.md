@@ -167,7 +167,7 @@ Owner, 30 Nov: *"now i want to aggressively proceed towards the seo for the cons
 | Lever | Before | Now |
 | --- | --- | --- |
 | Page changes | 1 a day, blanket freeze to 13 Dec | Up to 3 a day on different pages; each page waits 14 days from its own last change (articles use their exact git date) |
-| Posts | Mon, Wed, Fri | One a day, Monday to Saturday, each passing the commodity test; ELV topics on Mon, Wed, Fri (owner, 30 Nov: "Keep daily posts") |
+| Posts | Mon, Wed, Fri | Three a day, Monday to Saturday, each passing the commodity test; one ELV topic on Mon, Wed, Fri (owner, 1 Dec: "make it 3 posts per day") |
 | ELV internal links | Menu and footer only | In-body links queued from the PoE-budget and camera-placement articles (L1, L2) |
 | Indexing | Mac part, up to 10 a day | Requested 30 Nov: the 3 ELV pages, `/anpr-number-plate-recognition` (Google had never seen it) and `/calculators/cctv-storage` (discovered, not indexed) |
 
@@ -213,7 +213,7 @@ Owner, 30 Nov: *"we should go full throttle on seo of this website and make it r
 - The Mac part's 10 daily Google requests go to tools and money pages first (`bin/index_state.py` INDEX_PRIORITY), then AI-question posts, other posts, then feature guides.
 - Any page still "Discovered" after a request and two weeks counts as a quality signal: merge or improve it rather than add more pages beside it.
 - Never buy links. Never claim PGAK is a VMS.
-- **Posts stay daily** (owner, 30 Nov: first "Yes, 3 a week", then "Keep daily posts"): one a day, Monday to Saturday, ELV topics on Monday, Wednesday and Friday. That makes the indexing order matter more. New posts are already first in the Mac part's daily requests, and the tools and money pages come next. A Mon/Wed/Fri option stays in the code (`rules.post_cadence` "backlog"), but only the owner can switch it on.
+- **Posts: three a day, Monday to Saturday** (owner, 1 Dec: "make it 3 posts per day", after "Keep daily posts" on 30 Nov). On Monday, Wednesday and Friday one of the three is an ELV topic. New posts go first in the Mac part's 10 daily Google requests, which leaves about 7 a day for the unindexed backlog. A Mon/Wed/Fri option stays in the code (`rules.post_cadence` "backlog"), but only the owner can switch it on.
 
 **Shipped 30 Nov.**
 - `/calculators/cctv-lens` (C-2026-11-30-lens-calc).

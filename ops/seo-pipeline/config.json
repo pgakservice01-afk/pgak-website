@@ -27,14 +27,14 @@
   },
   "library_low_warning": 9,
   "posts_schedule": {
-    "Monday": 1,
-    "Tuesday": 1,
-    "Wednesday": 1,
-    "Thursday": 1,
-    "Friday": 1,
-    "Saturday": 1
+    "Monday": 3,
+    "Tuesday": 3,
+    "Wednesday": 3,
+    "Thursday": 3,
+    "Friday": 3,
+    "Saturday": 3
   },
-  "posts_schedule_note": "30 Nov 2026: owner slowed posting from 3 a day ('Slow it down'), then asked to 'aggressively proceed': one post a day Monday to Saturday, each passing the commodity test, ELV design topics on Monday, Wednesday and Friday. Later the same day the owner briefly chose 'Yes, 3 a week' and then 'Keep daily posts': posts_schedule applies. posts_schedule_backlog (Mon, Wed, Fri; ELV Mon and Fri) is used only if plan/queue.json rules.post_cadence is set to 'backlog', which only the owner can ask for.",
+  "posts_schedule_note": "1 Dec 2026, owner: \"make it 3 posts per day\": three posts a day, Monday to Saturday, each passing the commodity test; on Monday, Wednesday and Friday one of the three is an ELV design topic. History: 3 a day until 30 Nov ('Slow it down'), then one a day ('aggressively proceed', 'Keep daily posts'). posts_schedule_backlog (Mon, Wed, Fri) is used only if plan/queue.json rules.post_cadence is set to 'backlog', which only the owner can ask for.",
   "elv_post_days": [
     "Monday",
     "Wednesday",

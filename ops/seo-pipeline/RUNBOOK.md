@@ -8,7 +8,7 @@ Nothing in this folder is served by the website (Next.js only serves `app/` and 
 ## 0. Scope and hard limits
 
 The owner authorised this routine to, without asking first:
-- publish up to the day's quota of NEW insight posts (since 30 Nov 2026: **one post a day, Monday to Saturday**; owner, 30 Nov: "Keep daily posts"; counting posts anyone else added to `main` that day; `bin/inventory.mjs` prints the day's quota) by pushing them to `main` through `PD/bin/publish.sh` (Vercel deploys `main` to production);
+- publish up to the day's quota of NEW insight posts (since 1 Dec 2026: **three posts a day, Monday to Saturday**; owner: "make it 3 posts per day"; counting posts anyone else added to `main` that day; `bin/inventory.mjs` prints the day's quota) by pushing them to `main` through `PD/bin/publish.sh` (Vercel deploys `main` to production);
 - work the SEO content plan in `PD/plan/` every run (step 8): record research results in its files, and ship **at most three page changes a day, each on a different page** (`queue.json` → `max_changes_per_day`), only a queue item that `plan.mjs next` reports READY, with exactly its listed replacements and deletions (a merge deletes the merged article and adds its redirect), through `PD/bin/plan_commit.sh`;
 - use photos from the pre-generated Codex cover library in `PD/library/images/` (and delete each one once used);
 - submit up to 10 URLs a day to IndexNow, and use a Search Console connector read-only if one is attached;
@@ -64,7 +64,7 @@ Record which sources worked and which were unavailable (with the reason) — nev
 `node ops/seo-pipeline/bin/inventory.mjs --check-topic "<working title>" "<main keyword>"`
 - `TOO_CLOSE` → reject. `CHECK_ANGLE` → read the closest titles; reject unless the search intent is clearly different (log why if kept).
 - Today's topics must not overlap each other. Log each topic, keyword, supporting questions and evidence.
-- **ELV days:** on Monday, Wednesday and Friday the post is an ELV design topic (step 2); Tuesday, Thursday and Saturday are not (`inventory.mjs` prints "ELV design topic day"). Good ELV angles (Keyword Planner, 30 Nov 2026): CCTV layout plans and camera placement, CCTV system design, coverage and blind-spot checks, low current (ELV) systems for Gulf projects, structured cabling design, access control design basics. Searches are small (10–1K a month) but the buyers are architects, MEP consultants and contractors, so write for them.
+- **ELV days:** on Monday, Wednesday and Friday exactly one of the day's posts is an ELV design topic (step 2); the others, and every post on Tuesday, Thursday and Saturday, are not (`inventory.mjs` prints "ELV design topic day"). Good ELV angles (Keyword Planner, 30 Nov 2026): CCTV layout plans and camera placement, CCTV system design, coverage and blind-spot checks, low current (ELV) systems for Gulf projects, structured cabling design, access control design basics. Searches are small (10–1K a month) but the buyers are architects, MEP consultants and contractors, so write for them.
 - **One primary query per page:** read `PD/plan/pages.json` first. Never target a page's `primary_query`; support a money page with a sub-question instead, and link to it.
 
 ## 4. Write each post
