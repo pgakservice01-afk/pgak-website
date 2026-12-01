@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "pages": [
   {
    "page": "/",
@@ -271,11 +271,11 @@
   {
    "page": "/biometric-attendance",
    "primary_query": "ai attendance system",
-   "primary_label": "ai attendance system (100–1K, bid ₹103)",
+   "primary_label": "ai attendance system",
    "primary_data": "100–1K, bid ₹103",
    "supporting": [],
    "status": "Proposed",
-   "note": "Check first: 'biometric attendance system' (1K–10K) searchers want fingerprint machines, which PGAK does not sell. Must not target 'face recognition attendance system'.",
+   "note": "'biometric attendance system' results are machine sellers; keep 'ai attendance system'. (research R2, 2026-12-01)",
    "impressions_90d": 86,
    "clicks_90d": 1
   },

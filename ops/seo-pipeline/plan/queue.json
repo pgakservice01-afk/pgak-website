@@ -14,25 +14,45 @@
   {
    "id": "R1",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/ai-intruder-detection",
    "query": "intruder detection system",
    "ask": "Look at the live Google results in India for the query. Is the searcher a buyer of physical intruder/perimeter detection, or is it mostly network intrusion detection (IT security), definitions or jobs?",
    "if_not_buyer": {
     "set_primary": "intruder detection",
     "note": "'intruder detection system' results are IT network security; primary changed to 'intruder detection' (100-1K, bid Rs164)."
+   },
+   "result": {
+    "date": "2026-12-01",
+    "verdict": "mixed",
+    "finding": "WebSearch (US-only tool, not India-localised): results are physical intrusion-detection definitions (CPNI, NRC), patents and student papers; no buyer or vendor pages seen. Not clearly buyer intent; primary query left unchanged, re-check with India results.",
+    "results": [
+     "https://CPNI.gov.uk/intrusion-detection",
+     "https://www.nrc.gov/security/domestic/phys-protect/intrusion",
+     "https://arxiv.org/abs/2406.05137"
+    ]
    }
   },
   {
    "id": "R2",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/biometric-attendance",
    "query": "biometric attendance system",
    "ask": "Live results in India: are they mostly fingerprint/face machine sellers (eSSL, ZKTeco, Realtime) or software and camera-based attendance?",
    "if_not_buyer": {
     "set_primary": "ai attendance system",
     "note": "'biometric attendance system' results are machine sellers; keep 'ai attendance system'."
+   },
+   "result": {
+    "date": "2026-12-01",
+    "verdict": "not_buyer",
+    "finding": "WebSearch (biometric attendance system India): results are IndiaMART machine-seller listings, vendor buying guides and glossaries; fingerprint-machine shopping intent. Keep 'ai attendance system' as primary.",
+    "results": [
+     "https://www.indiamart.com/sucomsecuritysolutions/biometric-attendance-system.html",
+     "https://truein.com/biometric-attendance-system",
+     "https://www.secureye.com/blog/biometric-attendance-system-in-india-the-complete-guide-2026"
+    ]
    }
   },
   {
