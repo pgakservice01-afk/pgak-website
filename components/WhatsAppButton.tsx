@@ -17,9 +17,12 @@ const WA_MESSAGE =
  * tag is the only record of where it came from.
  */
 export function waOpener(path: string): string {
+  const isConsultancy = path === "/elv-consulting" || path.startsWith("/elv-consulting/");
   const message = path === "/partners"
     ? "Hi PGAK team, I would like to discuss an integration or installation partnership."
-    : WA_MESSAGE;
+    : isConsultancy
+      ? "Hi PGAK team, I would like to discuss ELV design consulting for my project."
+      : WA_MESSAGE;
   return waHref(`${message}\n\n[via: ${path}]`);
 }
 

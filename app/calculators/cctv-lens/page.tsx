@@ -11,7 +11,7 @@ const record = CALCULATORS.find((c) => c.id === "lens")!;
 export const metadata: Metadata = pageMeta({
   title: "CCTV Lens Calculator: Field of View & Pixel Density | PGAK",
   description:
-    "Work out a CCTV camera's field of view, scene width and pixels per metre at any distance, how far it can identify or detect, and the lens you need.",
+    "Estimate a CCTV camera's field of view, scene width, pixel density and lens needs. Use the planning results to prepare recorded-view checks on site.",
   path: record.path!,
   keywords: [
     "CCTV lens calculator",
@@ -33,11 +33,11 @@ const FAQ = [
   },
   {
     q: "How many pixels per metre do I need to identify a person?",
-    a: "Commonly cited planning values are about 250 px/m to identify a person, 125 to recognise someone you know, 62.5 to observe clothing and actions, and 25 to detect that someone is there. Reading number plates also depends on the angle, vehicle speed, shutter speed and infrared glare, so test plate views on site.",
+    a: "Commonly cited human image-review planning values are about 250 px/m for Identify, 125 for Recognise, 62.5 for Observe and 25 for Detect. These are pixel-density guidelines, not a guarantee of identification, number-plate reading or AI detection. Lighting, angle, motion, focus and compression still matter; check representative recorded footage for the intended task.",
   },
   {
     q: "Which lens do I need to identify people at 10 metres?",
-    a: "For a 4 MP camera (2560 pixels across) on a sensor about 5.6 mm wide, about 5.5 mm, giving a view of about 54° and a scene 10.24 m wide. A 2 MP camera (1920 pixels across) on the same sensor needs about 7.3 mm (42°). The calculator works this out for your camera, distance and mounting height.",
+    a: "To reach the 250 px/m planning threshold with a 4 MP camera (2560 pixels across) on a sensor about 5.6 mm wide, the calculation gives about 5.5 mm, a view of about 54° and a scene 10.24 m wide. This does not establish that a person can be identified in the recorded image. A 2 MP camera (1920 pixels across) on the same sensor needs about 7.3 mm (42°). The calculator works this out for your camera, distance and mounting height.",
   },
   {
     q: "Does mounting height change the detail?",
@@ -59,7 +59,7 @@ export default function Page() {
         inputs:
           "A 4 MP camera (2560 pixels across) with a 2.8 mm lens on a sensor about 5.6 mm wide, which is a 90° view, looking at a target 10 m away at the camera's own height.",
         result:
-          "The scene is 20 m wide, so 128 px/m: Recognise. Identify holds to 5.1 m, Recognise to 10.2 m, Observe to 20.5 m and Detect to 51.2 m. To identify at 10 m it needs about a 5.5 mm lens (54°).",
+          "The scene is 20 m wide, giving 128 px/m in the Recognise planning band. The calculated threshold distances are 5.1 m for Identify, 10.2 m for Recognise, 20.5 m for Observe and 51.2 m for Detect. Reaching the 250 px/m planning threshold at 10 m requires about a 5.5 mm lens (54°) in this example. Verify the intended detail on representative recorded footage.",
       }}
       closing={
         <section className="sec pt-0">

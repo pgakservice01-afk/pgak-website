@@ -177,9 +177,9 @@ export default function LensCalc() {
           </div>
           <AssumptionNote>
             Pixels per metre = pixels across the image ÷ the width the camera sees at the target. The
-            detail levels use the commonly cited planning values of 250, 125, 62.5 and 25 px/m. This
-            is the geometric best case for an ideal lens; compression, low light and motion only take
-            detail away.
+            250, 125, 62.5 and 25 px/m bands are human image-review planning guidelines, not proof of
+            identification or AI performance. This is an ideal-lens geometric estimate; lighting,
+            motion, focus and compression affect actual detail. Check representative recorded views.
           </AssumptionNote>
         </div>
       </div>
@@ -188,7 +188,7 @@ export default function LensCalc() {
         <div className="card p-6 sm:p-7">
           <h2 className="text-[1.1rem] font-semibold">How far this camera reaches</h2>
           <p className="mt-2 text-[0.88rem] text-ink-soft">
-            The furthest point where each detail level still holds, with this camera and lens.
+            The calculated distance to each pixel-density planning threshold with these inputs; actual recorded detail needs a site check.
           </p>
           <div className="mt-4 overflow-x-auto">
             <table className="w-full text-left text-[0.9rem]">
@@ -235,7 +235,7 @@ export default function LensCalc() {
                   <tr key={b.k} className="border-b border-line last:border-b-0">
                     <th scope="row" className="py-2 pr-3 font-medium text-ink">{b.k}</th>
                     <td className="py-2 pr-3">
-                      {!(r.valid && r.slantM > 0) ? "—" : b.focalMm < 2 ? "Any common lens" : `${formatNumber(b.focalMm, 1)} mm`}
+                      {!(r.valid && r.slantM > 0) ? "—" : b.focalMm < 2 ? "Calculated below 2 mm" : `${formatNumber(b.focalMm, 1)} mm`}
                     </td>
                     <td className="py-2 pr-3">{r.valid && r.slantM > 0 && b.focalMm >= 2 ? `${formatNumber(b.hfovDeg, 1)}°` : "—"}</td>
                     <td className="py-2">{formatNumber(b.sceneWidthM, 2)} m</td>
@@ -245,9 +245,9 @@ export default function LensCalc() {
             </table>
           </div>
           <AssumptionNote>
-            A longer lens gives more detail and a narrower view, so one camera rarely does both. A
-            focal length below about 4 mm is a wide-angle lens: expect less detail near the edges of
-            the image than the centre.
+            For the same sensor, a longer focal length gives a narrower view and more pixels across
+            the target. Whether a view is wide depends on both focal length and sensor size. Check
+            the camera&apos;s stated angle and representative recorded detail, including the image edges.
           </AssumptionNote>
         </div>
       </div>
