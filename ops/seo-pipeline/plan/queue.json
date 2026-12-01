@@ -120,10 +120,16 @@
    "id": "M2",
    "kind": "research",
    "part": "mac",
-   "status": "ready",
+   "status": "done",
    "page": null,
    "query": null,
-   "ask": "Bing Webmaster Tools: is www.pgak.co.in added and is the sitemap submitted? Look only; if not signed in, record 'not signed in'."
+   "ask": "Bing Webmaster Tools: is www.pgak.co.in added and is the sitemap submitted? Look only; if not signed in, record 'not signed in'.",
+   "result": {
+    "date": "2026-12-01",
+    "verdict": "report",
+    "finding": "1 Dec 2026, owner asked to add the site: signed in to Bing Webmaster Tools with pgak.service01@gmail.com and imported the Search Console domain property (site https://pgak.co.in/, www URLs included; Search Console access is view-only). Sitemap https://www.pgak.co.in/sitemap.xml already known: last submitted 10 Oct, crawled 29 Nov, Success, 237 URLs. Site Explorer: 222 indexed, 0 errors, 10 warnings, 2 excluded (Google: 162 of 242). /calculators/cctv-lens and /calculators/cctv-storage indexed in Bing. Search Performance and AI Performance (Copilot citations): 0 so far (new account; data may take up to 48 h). Backlinks: 1 referring domain (google.com, 57 links), so no real external links; Bing's top recommendation is 'not enough inbound links from high quality domains'.",
+    "results": []
+   }
   },
   {
    "id": "Q1",

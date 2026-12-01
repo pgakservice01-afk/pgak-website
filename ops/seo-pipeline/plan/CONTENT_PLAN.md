@@ -215,6 +215,8 @@ Owner, 30 Nov: *"we should go full throttle on seo of this website and make it r
 - Never buy links. Never claim PGAK is a VMS.
 - **Posts: three a day, Monday to Saturday** (owner, 1 Dec: "make it 3 posts per day", after "Keep daily posts" on 30 Nov). On Monday, Wednesday and Friday one of the three is an ELV topic. New posts go first in the Mac part's 10 daily Google requests, which leaves about 7 a day for the unindexed backlog. A Mon/Wed/Fri option stays in the code (`rules.post_cadence` "backlog"), but only the owner can switch it on.
 
+**Bing Webmaster Tools, 1 Dec** (owner: "do this"). The site was imported from Search Console. Bing has indexed 222 pages to Google's 162, including /calculators/cctv-lens. Bing sees exactly 1 referring domain, google.com, so the site has no real links from other websites. That makes links the main gap for ranking anywhere. The Mac part can now read Bing's Search Performance and its AI Performance report (Copilot citations), both at 0 on day one.
+
 **Shipped 30 Nov.**
 - `/calculators/cctv-lens` (C-2026-11-30-lens-calc).
 - All 79 unindexed URLs sent to IndexNow.
