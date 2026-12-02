@@ -104,6 +104,27 @@
      "result": null
     }
    ]
+  },
+  {
+   "id": "P-2026-12-02-Q4",
+   "source": "plan",
+   "item": "Q4",
+   "date": "2026-12-02",
+   "sha": "031293c",
+   "pages": "/insights/cctv-footage-storage-how-many-days",
+   "change": "Merge the 18 Nov duplicate /insights/cctv-footage-storage-how-many-days into /insights/cctv-storage-how-many-days with a 301. The receiving article is not edited.",
+   "metric": "Search Console, /insights/cctv-storage-how-many-days: clicks, impressions and position for 'cctv camera storage capacity in days' and 'how many days cctv footage is stored'.",
+   "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
+   "checks": [
+    {
+     "date": "2026-12-16",
+     "result": null
+    },
+    {
+     "date": "2027-01-01",
+     "result": null
+    }
+   ]
   }
  ]
 }

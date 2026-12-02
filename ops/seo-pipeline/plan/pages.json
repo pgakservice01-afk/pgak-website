@@ -1805,11 +1805,11 @@
   {
    "page": "/insights/cctv-footage-storage-how-many-days",
    "primary_query": null,
-   "primary_label": "Merge",
+   "primary_label": "Merged into /insights/cctv-storage-how-many-days",
    "primary_data": null,
    "supporting": [],
-   "status": "Proposed",
-   "note": "Duplicate of cctv-storage-how-many-days (published 18 Nov). 301 into it.",
+   "status": "Shipped 2026-12-02",
+   "note": "Q4: 301 to /insights/cctv-storage-how-many-days",
    "impressions_90d": 34,
    "clicks_90d": 0
   },

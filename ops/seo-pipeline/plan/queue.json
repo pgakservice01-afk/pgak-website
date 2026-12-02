@@ -267,7 +267,7 @@
   {
    "id": "Q4",
    "kind": "change",
-   "status": "ready",
+   "status": "shipped",
    "page": "/insights/cctv-footage-storage-how-many-days",
    "earliest": "2026-12-01",
    "needs_owner": true,
@@ -291,7 +291,9 @@
    ],
    "metric": "Search Console, /insights/cctv-storage-how-many-days: clicks, impressions and position for 'cctv camera storage capacity in days' and 'how many days cctv footage is stored'.",
    "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
-   "merge_into": "/insights/cctv-storage-how-many-days"
+   "merge_into": "/insights/cctv-storage-how-many-days",
+   "shipped_on": "2026-12-02",
+   "sha": "031293c"
   },
   {
    "id": "Q5",
