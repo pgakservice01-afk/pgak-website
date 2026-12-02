@@ -12,7 +12,7 @@ faqs:
   - q: "Is a labour attendance app enough for contract workers?"
     a: "It can be, if every worker has a usable phone or a supervisor runs a shared device, and if someone reviews entries. An app that relies on self clock-in alone leaves more room for disputes on a large contract crew."
   - q: "Can a camera replace a labour attendance app?"
-    a: "A camera at the gate records who passed a point. It does not record which task or shift the worker was assigned. Many sites use the camera for entry and exit and a roster for shifts and contractors."
+    a: "A camera at the gate may capture a passage event. Linking it to an enrolled worker requires suitable capture, configured matching and review of uncertain results. The event does not establish the assigned task or shift; those require the roster and reconciliation."
   - q: "What should I test before choosing?"
     a: "Run a pilot on one real shift: enrolment time, unmatched entries, duplicates, corrections and review time. Decide the acceptable levels with HR and operations before you start."
 ---
@@ -23,7 +23,7 @@ Both can work. They solve different parts of the problem. This post compares the
 
 ## What each option records
 
-An app records a clock-in made by a worker or a supervisor. It can be tied to a phone, a location and a selfie. A camera at the gate records a person passing a point, and software can match the face to an enrolled worker.
+An app records a clock-in made by a worker or a supervisor. It can be tied to a phone, a location and a selfie. A suitable camera and recording setup can capture a person passing a point. Compatible, configured software may match a usable face image to an enrolled worker; unmatched or uncertain results need review.
 
 Neither one knows which task the worker was assigned or whether the contractor billed for the right shift. That information lives in the roster. So the first question is not "app or camera?". It is "what do we need to prove, and to whom?"
 
@@ -83,7 +83,7 @@ It can be, if every worker has a usable phone or a supervisor runs a shared devi
 
 ### Can a camera replace a labour attendance app?
 
-A camera at the gate records who passed a point. It does not record which task or shift the worker was assigned. Many sites use the camera for entry and exit and a roster for shifts and contractors.
+A camera at the gate may capture a passage event. Linking it to an enrolled worker requires suitable capture, configured matching and review of uncertain results. The event does not establish the assigned task or shift; those require the roster and reconciliation.
 
 ### What should I test before choosing?
 

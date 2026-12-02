@@ -55,7 +55,7 @@ Do not place cameras in these areas:
 
 Healthcare guidance in several countries says the same. [MedPro's guidance on surveillance cameras in healthcare practices](https://resource.medpro.com/video-surveillance-healthcare-practices) advises against cameras in exam rooms, bathrooms and break rooms, and recommends a written policy, signage and a risk review. It is a US source, so use it as a reference point, not as Indian law.
 
-Also check what a camera sees by accident. A camera in a corridor can look into a toilet when its door opens. In the sample building on our [CCTV design page](/elv-consulting/cctv-design), one camera saw into a toilet through a door. The fix was a privacy mask on that part of the view, tested on the live and recorded image. Our guide to [privacy masking](/features/guides/privacy-masking) explains the feature.
+Also check what a camera sees by accident. A camera in a corridor can look into a toilet when its door opens. In the made-up sample building on our [CCTV design page](/elv-consulting/cctv-design), a simulated camera view reaches into a toilet through a door. The model represents a privacy mask on that part of the view; this is not an installed-site test. A real installation needs the proposed mask checked in both live and recorded views. Our guide to [privacy masking](/features/guides/privacy-masking) explains the feature.
 
 ## Reception is the hardest spot
 
@@ -63,9 +63,9 @@ Reception mixes a theft risk with private talk. Place the camera to see the coun
 
 ## A worked example: seeing a face at the door
 
-Picture a camera at 3 m over a clinic door, 4 MP (2560 pixels wide), with a 90° horizontal view. It looks at a person 1.6 m tall who stands 5 m away. Our [CCTV lens calculator](/calculators/cctv-lens) gives about 246 pixels per metre at that spot. That is near the level used to identify a person.
+Picture a camera at 3 m over a clinic door, 4 MP (2560 pixels wide), with a 90° horizontal view. It looks at a person 1.6 m tall who stands 5 m away. Our [CCTV lens calculator](/calculators/cctv-lens) gives about 246 pixels per metre at that spot. That is near the 250 pixels per metre identification planning value; it does not establish identification in the recording.
 
-At 10 m the same camera gives about 127 pixels per metre, enough to recognise a known person. These are geometric best-case figures. Light, motion and compression reduce them, so test on real footage at the door at the hours you open.
+At 10 m the same camera gives about 127 pixels per metre, just above the 125 recognition planning value. These geometric estimates do not establish whether a known person will be recognisable. Light, motion and compression affect usable detail, so verify the required task on representative recorded footage at the door during opening hours.
 
 ## Write a one-page policy
 
