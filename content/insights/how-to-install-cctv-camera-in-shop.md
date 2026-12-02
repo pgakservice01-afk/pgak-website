@@ -59,21 +59,21 @@ Here is a worked example from our lens calculator. Inputs: a 4 MP camera (2560 p
 
 - At the counter, with the customer's face 3 m away on the floor plan, it gives about 400 pixels per metre. That is above the 250 pixels per metre commonly cited for identifying a person.
 - At the door, 5 m away, the same camera gives about 250 pixels per metre, right on that line.
-- A 2 MP camera (1920 pixels across) with the same lens gives about 188 pixels per metre at the door. That is enough to recognise someone you know, but below the identify value. The calculator says a 2 MP camera there needs a lens of about 3.7 mm or longer, with a view of about 74° or narrower.
+- A 2 MP camera (1920 pixels across) with the same lens gives about 188 pixels per metre at the door. That is above the 125 pixels per metre recognition planning value but below the 250 identification value; it does not establish whether a person will be recognisable in the recording. The calculator says a 2 MP camera there needs a lens of about 3.7 mm or longer, with a view of about 74° or narrower.
 
 So the fix is usually a closer position or a narrower lens, not a more expensive camera. Put your own distances into the calculator, and treat the result as a starting point. Light, motion, compression and a dirty dome all take detail away, so check the recorded picture on site.
 
 ## Run the cable and mount the cameras
 
-Wired cameras are more dependable than Wi-Fi ones in a shop full of metal racks and other signals. With IP cameras, one network cable can carry both picture and power from a PoE switch or recorder. Plan the cable route before drilling, keep it inside conduit where customers can reach it, and leave a little slack at each camera.
+Wired cameras are more dependable than Wi-Fi ones in a shop full of metal racks and other signals. With compatible PoE cameras and a PoE switch or recorder, one suitable network cable can carry both video and power. Check the camera requirements, each port and the total power budget before choosing equipment. Plan the cable route before drilling, keep it inside conduit where customers can reach it, and leave a little slack at each camera.
 
-Mount cameras high enough to be out of easy reach, but not so high that they only see the tops of heads. Our guide to [CCTV camera mounting height](/insights/cctv-camera-mounting-height-guide) covers the angle at doors and counters. Before fixing each camera, hold a phone at the planned spot and look at what it frames.
+Mount cameras high enough to be out of easy reach, but not so high that they only see the tops of heads. Our guide to [CCTV camera mounting height](/insights/cctv-camera-mounting-height-guide) covers the angle at doors and counters. A phone at the planned spot can help scout obstructions and rough framing; it does not reproduce the proposed camera, lens or recording settings. Before fixing the camera, test its recorded view with representative lighting and movement.
 
 Never point a camera into a changing room or a toilet. Put up a notice that CCTV is in use. Our note on [CCTV signage in India](/insights/cctv-signage-requirements-india) explains what it should say.
 
 ## Set up the recorder and storage
 
-The cameras record to a DVR or an NVR, depending on the type of camera. If you are not sure which you have, read [DVR vs NVR: which do you have](/insights/dvr-vs-nvr-which-do-you-have). The recorder needs a hard disk big enough for the number of days you want to keep.
+The cameras record to a DVR or an NVR, depending on the type of camera. If you are not sure which you have, read [DVR vs NVR: which do you have](/insights/dvr-vs-nvr-which-do-you-have). Confirm the recorder's supported storage destination and size its usable capacity for the number of days you need. Many use internal hard disks; check the exact model and configuration.
 
 A worked example from our [CCTV storage calculator](/calculators/cctv-storage): 4 cameras at 2 Mbps each, recording 24 hours a day for 30 days.
 
