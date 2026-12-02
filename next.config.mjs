@@ -69,6 +69,13 @@ const nextConfig = {
         permanent: true,
       },
 
+      // Content plan merge (duplicate of the storage-days article): permanent, so the old article's signals move to the page that keeps the query.
+      {
+        source: "/insights/cctv-footage-storage-how-many-days",
+        destination: "/insights/cctv-storage-how-many-days",
+        permanent: true,
+      },
+
       // The old WordPress site's real pages. Google still shows them — in the
       // 120 days to 2026-09-03 `/career-page/` alone drew 257 impressions for
       // brand searches — and until now every one of them 404'd. Each goes to
