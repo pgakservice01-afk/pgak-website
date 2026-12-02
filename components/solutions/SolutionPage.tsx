@@ -9,6 +9,8 @@ import ProofBlock from "@/components/solutions/ProofBlock";
 import CoverageWalkthrough from "@/components/solutions/CoverageWalkthrough";
 import StockFigure from "@/components/solutions/StockFigure";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import TopicLinks from "@/components/TopicLinks";
+import { topicLinksFor } from "@/lib/topic-links";
 import JsonLd from "@/components/JsonLd";
 import FeatureScenario from "@/components/calc/FeatureScenario";
 import { scenariosForPath } from "@/lib/calc/scenarios";
@@ -433,6 +435,16 @@ export default function SolutionPage({ solution }: { solution: Solution }) {
         {/* Convert in place — same pattern as the feature pages. The
             attendance pages ask the attendance question; everyone else gets
             the audit. */}
+        <div className="wrap">
+          <TopicLinks
+            links={topicLinksFor(
+              `${s.slug} ${s.title} ${s.primaryKeyword} ${s.relatedKeywords.join(" ")} ${s.description}`,
+              path,
+            )}
+            className="mx-auto max-w-[760px] border-t border-line py-10"
+          />
+        </div>
+
         <WhoIsPgak />
         <ScopeAndEvidence path={path} />
 

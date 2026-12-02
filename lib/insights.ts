@@ -115,6 +115,43 @@ export function getAllInsights(): InsightMeta[] {
  * remaining picks prefer the same category, then rotate through the rest so
  * inbound links spread evenly instead of piling onto the newest few posts.
  */
+/**
+ * Pinned "Keep reading" links: target article -> articles that should list it.
+ *
+ * 2 Dec 2026: Search Console showed these 17 articles as "Discovered -
+ * currently not indexed" or unknown to Google; Google had never crawled them.
+ * Each is pinned on two or three close-topic articles that Google already
+ * indexes and shows (Search Console, 90 days to 2 Dec), at most two pins per
+ * source. Pins only choose which titles appear in "Keep reading". Drop a
+ * target once Search Console shows it indexed, and drop any slug that is
+ * merged or deleted (a missing slug is skipped, never linked).
+ */
+const RELATED_PINS: Record<string, string[]> = {
+  "anpr-number-plate-recognition-when-it-works": ["camera-resolution-vs-distance", "petrol-pump-security-cameras", "how-to-test-cctv-night-vision"],
+  "cctv-blind-spots-where-thieves-look": ["where-to-place-cctv-cameras-for-ai-detection", "how-many-cameras-does-a-warehouse-need", "your-dvr-records-the-theft-it-doesnt-stop-it"],
+  "cctv-video-loss-causes-how-to-trace": ["cctv-camera-offline-how-to-know", "poe-switch-cctv-camera-power-budget", "cctv-power-backup-checklist"],
+  "cctv-workplace-privacy-india": ["who-can-view-cctv-footage-at-work", "is-ai-cctv-legal-in-india-dpdp-act", "cctv-signage-requirements-india"],
+  "cold-storage-monitoring-cameras": ["best-ai-cctv-camera-for-warehouses-india", "cctv-camera-offline-how-to-know", "cctv-camera-tampering-detection"],
+  "compare-ai-video-analytics-suppliers-india": ["ai-cctv-price-in-india-what-it-should-cost", "how-to-tell-if-cctv-camera-really-has-ai", "ai-nvr-vs-analytics-box-existing-ip-cameras"],
+  "does-ai-work-with-tapo-imou-qubo-cameras": ["add-ai-to-existing-cctv-cameras", "does-ai-cctv-work-without-internet", "dvr-vs-nvr-which-do-you-have"],
+  "download-cctv-footage-to-usb-keep-original": ["cctv-footage-legal-evidence-india", "review-cctv-footage-faster", "what-to-do-day-after-a-theft"],
+  "housing-society-gate-management": ["your-dvr-records-the-theft-it-doesnt-stop-it", "who-can-view-cctv-footage-at-work", "what-to-do-day-after-a-theft"],
+  "how-long-does-a-cctv-camera-last": ["cctv-total-cost-of-ownership-5-years", "reuse-existing-cctv-or-replace", "cctv-maintenance-checklist-for-business"],
+  "nobody-can-watch-120-camera-feeds": ["ai-cctv-vs-normal-cctv", "ai-cctv-vs-security-guard-cost", "1000-alerts-only-one-is-real"],
+  "restaurant-kitchen-attendance-hygiene": ["attendance-seasonal-peak-workforce", "shift-management-attendance-india", "night-shift-attendance-tracking"],
+  "school-cctv-budget-what-to-ask-before-you-buy": ["ai-cctv-price-in-india-what-it-should-cost", "cctv-total-cost-of-ownership-5-years", "how-to-tell-if-cctv-camera-really-has-ai"],
+  "textile-unit-security-attendance": ["attendance-system-for-contract-labour", "hotel-security-and-staff-attendance", "how-many-cctv-cameras-does-a-factory-need"],
+  "top-ai-video-analytics-for-factories": ["how-many-cctv-cameras-does-a-factory-need", "best-ai-cctv-camera-for-warehouses-india", "ai-cctv-vs-security-guard-cost"],
+  "what-to-check-before-buying-attendance-system": ["biometric-attendance-machine-price-in-india", "fingerprint-attendance-system-why-it-fails", "face-recognition-attendance-vs-biometric-machine"],
+  "wireless-cctv-camera-night-vision-recorder-guide": ["how-to-test-cctv-night-vision", "dvr-vs-nvr-which-do-you-have", "view-cctv-camera-on-mobile-when-away"],
+};
+
+/** Source article -> pinned targets, inverted from RELATED_PINS. */
+const PINS_BY_SOURCE: Record<string, string[]> = {};
+for (const [target, sources] of Object.entries(RELATED_PINS)) {
+  for (const s of sources) (PINS_BY_SOURCE[s] ||= []).push(target);
+}
+
 export function getRelatedInsights(slug: string, limit = 4): InsightMeta[] {
   const all = getAllInsights();
   const i = all.findIndex((p) => p.slug === slug);
@@ -127,6 +164,12 @@ export function getRelatedInsights(slug: string, limit = 4): InsightMeta[] {
     picked.push(p);
     seen.add(p.slug);
   };
+
+  // 0. Pinned links (see RELATED_PINS), skipping any that no longer exist.
+  for (const t of PINS_BY_SOURCE[slug] || []) {
+    const p = all.find((x) => x.slug === t);
+    if (p) take(p);
+  }
 
   // 1. The ring link — guarantees every post has at least one inbound sibling.
   take(all[(i + 1) % all.length]);

@@ -14,6 +14,8 @@ import {
   getRelatedInsights,
 } from "@/lib/insights";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import TopicLinks from "@/components/TopicLinks";
+import { topicLinksFor } from "@/lib/topic-links";
 import JsonLd from "@/components/JsonLd";
 import { AUTHOR, pageMeta } from "@/lib/seo";
 import { bylineAuthor, personPath } from "@/lib/people";
@@ -53,6 +55,10 @@ export default async function InsightPost({ params }: Props) {
 
   const path = `/insights/${post.slug}`;
   const related = getRelatedInsights(post.slug);
+  const tools = topicLinksFor(
+    `${post.slug} ${post.title} ${post.category} ${post.excerpt}`,
+    path,
+  );
   const trail = [
     { name: "Home", path: "/" },
     { name: "Insights", path: "/insights" },
@@ -219,6 +225,8 @@ export default async function InsightPost({ params }: Props) {
                   </ul>
                 </section>
               )}
+
+              <TopicLinks links={tools} className="mt-10 border-t border-line pt-8" />
 
               <div className="mt-14 rounded-[22px] border border-line bg-panel p-8 text-center">
                 <h3 className="font-display text-[1.4rem] font-medium">
