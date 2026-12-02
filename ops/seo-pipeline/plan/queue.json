@@ -111,10 +111,16 @@
    "id": "M1",
    "kind": "research",
    "part": "mac",
-   "status": "ready",
+   "status": "done",
    "page": null,
    "query": null,
-   "ask": "Keyword Planner (Discover new keywords, India, English): retry seeds that returned no data on 30 Nov with variants: attendance system for factory / factory attendance system; construction site attendance system / labour attendance app; cctv attendance system; school security system / school cctv; retail shop security system / shop cctv; home security system / home cctv; ppe kit detection / ppe detection camera; virtual fencing cctv; cctv monitoring service; desk tracking / desk occupancy; late mark policy; cctv installation ludhiana. Record volume range and top-of-page bid (high) for each."
+   "ask": "Keyword Planner (Discover new keywords, India, English): retry seeds that returned no data on 30 Nov with variants: attendance system for factory / factory attendance system; construction site attendance system / labour attendance app; cctv attendance system; school security system / school cctv; retail shop security system / shop cctv; home security system / home cctv; ppe kit detection / ppe detection camera; virtual fencing cctv; cctv monitoring service; desk tracking / desk occupancy; late mark policy; cctv installation ludhiana. Record volume range and top-of-page bid (high) for each.",
+   "result": {
+    "date": "2026-12-02",
+    "verdict": "report",
+    "finding": "2 Dec 2026, Keyword Planner, Discover new keywords, India, English, Nov 2025-Oct 2026, one search of 10 seeds. Returned: labour attendance app 100-1K (bid high Rs 60.45); factory attendance system 10-100 (Rs 152.84); construction site attendance system 10-100 (no bid data); cctv attendance system 10-100 (Rs 164.60, three-month change -90%); attendance system for factory 0-10 (no bid data). Related ideas: cctv based attendance system 10-100 (Rs 117.17); best app for labour attendance 10-100 (Rs 97.63); construction labour attendance app 10-100 (Rs 74.01). Keyword Planner removed the other five seeds (school security system, school cctv, shop cctv, home security system, home cctv) with the notice 'Some of the keywords were removed and won't be used for keyword ideas': no data, not zero. Not searched yet: ppe kit detection, ppe detection camera, virtual fencing cctv, cctv monitoring service, desk tracking, desk occupancy, late mark policy, cctv installation ludhiana, retail shop security system.",
+    "results": []
+   }
   },
   {
    "id": "M2",
