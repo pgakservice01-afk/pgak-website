@@ -4,7 +4,7 @@ metaTitle: "Add AI to Existing CCTV: DVR/NVR Compatibility"
 date: "2026-08-31"
 category: "Buying Guide"
 image: "/insights/covers/add-ai-to-existing-cctv-cameras.webp"
-updated: "2026-10-27"
+updated: "2026-12-02"
 excerpt: "Check recorder model, firmware, stream access, image quality and processing before adding AI to existing CCTV. Get a camera-by-camera assessment."
 metaDescription: "Check recorder model, firmware, stream access, image quality and processing before adding AI to existing CCTV. Get a camera-by-camera assessment."
 ---
@@ -49,6 +49,12 @@ PGAK's [compatibility record](/platform/compatibility) does not currently publis
 A person-detection view needs a visible target and usable light. Face matching needs sufficient face detail at the entry point. [ANPR](/insights/anpr-number-plate-recognition-when-it-works) needs a readable moving plate. A camera may pass one task and fail another.
 
 Ask the assessor to classify every proposed channel as **reuse, reposition, replace or unsuitable**, with a reason. Do not accept an invented estate-wide reuse percentage in place of that list.
+
+## Who will act on the alerts?
+
+An alert is only worth having if someone owns it. Before you buy, decide whether the response sits with security, operations, HR, EHS, building staff or a remote owner.
+
+Reports need an owner too. If nobody reviews the plate logs, attendance events or safety exceptions, the software becomes another screen that nobody trusts. Name the person who receives each alert, their working hours and who covers for them before the pilot starts.
 
 ## What should the pilot record?
 
