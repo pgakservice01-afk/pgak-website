@@ -102,7 +102,7 @@ Keyword Planner shows few gaps: most money queries already have a page that rank
 | Cluster | Pages | Commodity test today | Action |
 | --- | --- | --- | --- |
 | City pages `/ai-cctv-<city>` | 18 | Passes the "not a swapped word" test: average text overlap between them is 10%, highest 14%. | "cctv camera <city>" has 100–1K a month in most cities, but that searcher wants a local shop or installer. Before giving any city page that query, confirm PGAK installs or has a dealer there. Only Ludhiana is confirmed (own team). |
-| Country pages `/ai-cctv-software-<country>` | 5 | Distinct text | Hold. Under 15 impressions each in 90 days. |
+| Country pages `/ai-cctv-software-<country>` | 5 | Distinct text | Noindexed 2 Dec 2026 (owner): doorway-page risk, no local install. Under 15 impressions each in 90 days. Out of the sitemap; do not plan changes. |
 | Template solution pages (`/factory-security`, `/multi-site-cctv-monitoring`, `/ai-intruder-detection`, `/face-recognition-attendance-system`, `/ai-cctv-for-warehouses`) | 5 | Fails. 47–51% of their text is shared boilerplate. | Rewrite the shared blocks per page (one page per 14 days), starting with the two that have real queries: intruder detection and face recognition attendance. |
 | Attendance pages `/attendance-system-for-<x>` | 5 | About 31–33% shared | Hold. No researched query; each must not target "face recognition attendance system". |
 | Features `/features/*` | 31 | Mixed | Every feature page must not target the query of its solution page (intrusion alerts → `/ai-intruder-detection`, face recognition → the attendance page, vehicle and ANPR → the ANPR page). |

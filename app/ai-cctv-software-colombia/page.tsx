@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import SolutionPage from "@/components/solutions/SolutionPage";
-import { getSolution } from "@/lib/solutions";
+import { getSolution, NOINDEX_SOLUTION_SLUGS } from "@/lib/solutions";
 import { pageMeta } from "@/lib/seo";
 
 const solution = getSolution("ai-cctv-software-colombia")!;
@@ -10,6 +10,7 @@ export const metadata: Metadata = pageMeta({
   description: solution.description,
   path: `/${solution.slug}`,
   keywords: [solution.primaryKeyword, ...solution.relatedKeywords],
+  noIndex: NOINDEX_SOLUTION_SLUGS.has(solution.slug),
 });
 
 export default function Page() {

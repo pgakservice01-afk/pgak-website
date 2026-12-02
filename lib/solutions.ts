@@ -3937,6 +3937,26 @@ export function getSolution(slug: string): Solution | undefined {
 
 export const SOLUTION_SLUGS = SOLUTIONS.map((s) => s.slug);
 
+/**
+ * Country pages kept live for visitors but out of Google's index.
+ * Owner, 2 Dec 2026 ("Yes, start with those"): PGAK has no install, office or
+ * partner in these countries yet, so near-identical per-country pages read as
+ * doorway pages. They drew 1-12 impressions each in 90 days. The pages render
+ * with robots "noindex, follow", and the sitemap and llms.txt leave them out.
+ * Take a slug off this list only when that country has a real local install
+ * or partner to write about.
+ */
+export const NOINDEX_SOLUTION_SLUGS: ReadonlySet<string> = new Set([
+  "ai-cctv-software-uae",
+  "ai-cctv-software-saudi-arabia",
+  "ai-cctv-software-qatar",
+  "ai-cctv-software-mexico",
+  "ai-cctv-software-colombia",
+]);
+
+/** Solutions that belong in the sitemap and llms.txt. */
+export const INDEXED_SOLUTIONS = SOLUTIONS.filter((s) => !NOINDEX_SOLUTION_SLUGS.has(s.slug));
+
 /** Solutions bucketed by nav group, in display order. */
 export const SOLUTIONS_BY_GROUP: { group: SolutionGroup; items: Solution[] }[] = (
   ["security", "attendance", "platform"] as SolutionGroup[]

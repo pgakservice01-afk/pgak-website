@@ -146,6 +146,26 @@
      "result": null
     }
    ]
+  },
+  {
+   "id": "C-2026-12-02-country-noindex",
+   "source": "session",
+   "date": "2026-12-02",
+   "sha": "PENDING",
+   "pages": "/ai-cctv-software-uae, /ai-cctv-software-saudi-arabia, /ai-cctv-software-qatar, /ai-cctv-software-mexico, /ai-cctv-software-colombia",
+   "change": "Noindex the five foreign-country pages (robots noindex, follow) and drop them from the sitemap and llms.txt. Owner, 2 Dec 2026: 'Yes, start with those' (answering: merge the duplicate articles and noindex the foreign-country pages?). Reason: sitewide impressions fell from 3 Oct 2026 during Google's September 2026 spam update; near-identical country pages with no local install read as doorway pages.",
+   "metric": "Search Console, whole site: impressions and average position, 14 and 30 days after vs the 30 days to 2 Dec. The five pages themselves had 1-12 impressions each in 90 days, so their loss is negligible.",
+   "revert_rule": "Revert for a country only when PGAK has a real install or partner there to write about; not on traffic grounds.",
+   "checks": [
+    {
+     "date": "2026-12-16",
+     "result": null
+    },
+    {
+     "date": "2027-01-01",
+     "result": null
+    }
+   ]
   }
  ]
 }

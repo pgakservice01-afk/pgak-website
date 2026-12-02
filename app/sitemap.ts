@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllInsights } from "@/lib/insights";
 import { liveCalculators } from "@/lib/calc/registry";
-import { SOLUTIONS } from "@/lib/solutions";
+import { INDEXED_SOLUTIONS } from "@/lib/solutions";
 import { CAPABILITIES } from "@/lib/capabilities";
 import { LOCATIONS, locationPath } from "@/lib/locations";
 import { CASE_STUDIES } from "@/lib/caseStudies";
@@ -88,7 +88,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/terms` },
   ];
 
-  const solutions: MetadataRoute.Sitemap = SOLUTIONS.map((s) => ({
+  // Noindexed country pages (NOINDEX_SOLUTION_SLUGS) stay out of the sitemap.
+  const solutions: MetadataRoute.Sitemap = INDEXED_SOLUTIONS.map((s) => ({
     url: `${SITE_URL}/${s.slug}`,
   }));
 

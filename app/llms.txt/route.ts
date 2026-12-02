@@ -1,6 +1,6 @@
 import { getAllInsights, type InsightMeta } from "@/lib/insights";
 import { liveCalculators } from "@/lib/calc/registry";
-import { SOLUTIONS } from "@/lib/solutions";
+import { INDEXED_SOLUTIONS } from "@/lib/solutions";
 import { CAPABILITIES } from "@/lib/capabilities";
 import { LOCATIONS, locationPath } from "@/lib/locations";
 import { CASE_STUDIES } from "@/lib/caseStudies";
@@ -103,7 +103,7 @@ ${link("/contact", "Contact", "Official business contact details.")}`);
 
   sections.push(`## Solutions
 
-${SOLUTIONS.map((s) => link(`/${s.slug}`, s.navLabel, s.description)).join("\n")}
+${INDEXED_SOLUTIONS.map((s) => link(`/${s.slug}`, s.navLabel, s.description)).join("\n")}
 ${link("/solutions", "All solutions", "Full solution directory.")}`);
 
   sections.push(`## ELV design consulting
