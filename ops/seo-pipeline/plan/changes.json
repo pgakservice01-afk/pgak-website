@@ -171,7 +171,7 @@
    "id": "C-2026-12-02-internal-links",
    "source": "session",
    "date": "2026-12-02",
-   "sha": "PENDING",
+   "sha": "d5ffe8e",
    "pages": "All insight articles and SolutionPage pages (link blocks only); targets: 9 calculators, 20 feature guides, /desk-tracking, /anpr-number-plate-recognition, /ppe-kit-detection, /resources/storage-bandwidth and 17 articles",
    "change": "Owner, 2 Dec 2026: 'add internal links to the 72 unindexed pages'. Of the 72 'Discovered - currently not indexed' URLs, 6 were already indexed on recheck and about 20 already had 26-248 internal links (platform, resources, legal and company pages), so links were added to the thinly linked rest: a 'Tools and guides on this topic' <nav> block on articles and solution pages (lib/topic-links.ts, keyword-matched, up to 3 links), and 51 pinned 'Keep reading' slots putting 17 unindexed articles on 2-3 indexed close-topic articles each (RELATED_PINS in lib/insights.ts). 189 new in-body links. No page's content fingerprint changed (links live in <nav> blocks and link titles, which the snapshot ignores), so no 14-day window moves.",
    "metric": "URL Inspection on the 66 targets: how many move from 'Discovered'/'unknown' to crawled and indexed by 16 Dec and 1 Jan.",
