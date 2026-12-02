@@ -226,7 +226,7 @@
   {
    "id": "Q3",
    "kind": "change",
-   "status": "ready",
+   "status": "shipped",
    "page": "/insights/add-ai-to-existing-cctv-cameras",
    "earliest": "2026-12-01",
    "needs_owner": true,
@@ -262,7 +262,9 @@
    ],
    "metric": "Search Console, /insights/add-ai-to-existing-cctv-cameras: clicks, impressions and position for 'add ai to existing cctv' and 'ai camera for existing cctv'.",
    "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
-   "merge_into": "/insights/add-ai-to-existing-cctv-cameras"
+   "merge_into": "/insights/add-ai-to-existing-cctv-cameras",
+   "shipped_on": "2026-12-02",
+   "sha": "166c871"
   },
   {
    "id": "Q4",

@@ -125,6 +125,27 @@
      "result": null
     }
    ]
+  },
+  {
+   "id": "P-2026-12-02-Q3",
+   "source": "plan",
+   "item": "Q3",
+   "date": "2026-12-02",
+   "sha": "166c871",
+   "pages": "/insights/add-ai-to-existing-cctv-cameras",
+   "change": "Merge the owner's 25 Nov article /insights/video-analytics-software-for-existing-cctv into /insights/add-ai-to-existing-cctv-cameras: add its 'who will act on the alerts' section, mark the article updated, then 301.",
+   "metric": "Search Console, /insights/add-ai-to-existing-cctv-cameras: clicks, impressions and position for 'add ai to existing cctv' and 'ai camera for existing cctv'.",
+   "revert_rule": "If the receiving page's clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert this change (the article and its redirect come back). Under 10 clicks before: report only.",
+   "checks": [
+    {
+     "date": "2026-12-16",
+     "result": null
+    },
+    {
+     "date": "2027-01-01",
+     "result": null
+    }
+   ]
   }
  ]
 }

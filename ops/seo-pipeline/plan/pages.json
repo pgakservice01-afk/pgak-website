@@ -1533,7 +1533,7 @@
    "primary_label": "ai nvr for existing ip cameras",
    "primary_data": null,
    "supporting": [],
-   "status": "Done",
+   "status": "Shipped 2026-12-02",
    "note": null,
    "impressions_90d": 186,
    "clicks_90d": 3
@@ -2454,11 +2454,11 @@
   {
    "page": "/insights/video-analytics-software-for-existing-cctv",
    "primary_query": null,
-   "primary_label": "Retarget",
+   "primary_label": "Merged into /insights/add-ai-to-existing-cctv-cameras",
    "primary_data": null,
    "supporting": [],
-   "status": "Proposed",
-   "note": "Published 25 Nov; competes with /video-analytics-software and /insights/add-ai-to-existing-cctv-cameras. Owner's article: decide merge or new query.",
+   "status": "Shipped 2026-12-02",
+   "note": "Q3: 301 to /insights/add-ai-to-existing-cctv-cameras",
    "impressions_90d": 0,
    "clicks_90d": 0
   },
