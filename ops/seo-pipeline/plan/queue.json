@@ -58,25 +58,45 @@
   {
    "id": "R3",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/elv-consulting",
    "query": "elv system",
    "ask": "Live results in India: definitions and courses, or ELV design and contracting firms?",
    "if_not_buyer": {
     "set_primary": "elv consultant",
     "note": "'elv system' is definition searches; it becomes a section of /elv-consulting, not a page."
+   },
+   "result": {
+    "date": "2026-12-02",
+    "verdict": "not_buyer",
+    "finding": "WebSearch 'elv system india' (US-only tool, not India-localised): results are end-of-life vehicle policy papers and EV pages, no ELV design or contracting firms; not a buyer query.",
+    "results": [
+     "https://www.niti.gov.in/index.php/node/2110",
+     "https://theicct.org/wp-content/uploads/2026/07/ID-424-–-End-of-life-vehicles_working-paper_final-v2.pdf",
+     "https://en.vikaspedia.in/energy/energy-efficiency/electric-vehicles-in-india"
+    ]
    }
   },
   {
    "id": "R4",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/elv-consulting/network-cabling-design",
    "query": "structured cabling",
    "ask": "Live results in India: installers and contractors, definitions, or design consultants?",
    "if_not_buyer": {
     "set_primary": null,
     "note": "'structured cabling' searchers want installers; the page keeps no primary query until a design-intent query is found."
+   },
+   "result": {
+    "date": "2026-12-02",
+    "verdict": "not_buyer",
+    "finding": "WebSearch 'structured cabling india' (not India-localised): results are IndiaMART installer listings, market-size reports and vendor pages; searchers want installers or market data, not design consultants.",
+    "results": [
+     "https://m.indiamart.com/impcat/lan-structured-cabling.html",
+     "https://www.psmarketresearch.com/market-analysis/india-structured-cabling-market",
+     "https://www.zyxel.com/in/en-in/blogs/zyxel-structured-cabling-solutions-made-in-india-built-for-the-future"
+    ]
    }
   },
   {

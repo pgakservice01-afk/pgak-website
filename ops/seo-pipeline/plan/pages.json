@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "pages": [
   {
    "page": "/",
@@ -1025,13 +1025,13 @@
   {
    "page": "/elv-consulting",
    "primary_query": "elv consultant",
-   "primary_label": "elv consultant (10–100)",
+   "primary_label": "elv consultant",
    "primary_data": "10–100",
    "supporting": [
     "elv design"
    ],
    "status": "Proposed",
-   "note": "Check first: 'elv system' (1K–10K) looks like definition searches.",
+   "note": "'elv system' is definition searches; it becomes a section of /elv-consulting, not a page. (research R3, 2026-12-02)",
    "impressions_90d": 0,
    "clicks_90d": 0
   },
@@ -1059,7 +1059,7 @@
     "structured cabling"
    ],
    "status": "Proposed",
-   "note": "Check first: 'structured cabling' searchers want installers; we design only.",
+   "note": "'structured cabling' searchers want installers; the page keeps no primary query until a design-intent query is found. (research R4, 2026-12-02)",
    "impressions_90d": 0,
    "clicks_90d": 0
   },
