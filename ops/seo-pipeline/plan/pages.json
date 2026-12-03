@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "pages": [
   {
    "page": "/",
@@ -88,14 +88,14 @@
   },
   {
    "page": "/ai-cctv-ludhiana",
-   "primary_query": "cctv camera ludhiana",
-   "primary_label": "cctv camera ludhiana (100–1K, bid ₹12)",
+   "primary_query": "cctv installation ludhiana",
+   "primary_label": "cctv installation ludhiana",
    "primary_data": "100–1K, bid ₹12",
    "supporting": [
     "cctv installation ludhiana"
    ],
    "status": "Proposed",
-   "note": "Only city where PGAK installs with its own team.",
+   "note": "'cctv camera ludhiana' is shop and product intent. (research R5, 2026-12-03)",
    "impressions_90d": 167,
    "clicks_90d": 2
   },

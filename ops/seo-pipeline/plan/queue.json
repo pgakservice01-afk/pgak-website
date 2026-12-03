@@ -102,22 +102,38 @@
   {
    "id": "R5",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/ai-cctv-ludhiana",
    "query": "cctv camera ludhiana",
    "ask": "Live results: local shops and installers (map pack, directories) or product pages? Does /ai-cctv-ludhiana fit what ranks?",
    "if_not_buyer": {
     "set_primary": "cctv installation ludhiana",
     "note": "'cctv camera ludhiana' is shop and product intent."
+   },
+   "result": {
+    "date": "2026-12-03",
+    "verdict": "not_buyer",
+    "finding": "Live results for cctv camera ludhiana are IndiaMART/TradeIndia/ExportersIndia product and seller listings plus police/Safe City news: shop and product intent, not installation-service buyers.",
+    "results": [
+     "https://m.indiamart.com/hiddeneyetechsolution/products-and-service.html",
+     "https://www.tradeindia.com/products/cctv-camera-5884635.html",
+     "https://www.exportersindia.com/ludhiana/cctv-camera.htm"
+    ]
    }
   },
   {
    "id": "R6",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/insights/ai-cctv-price-in-india-what-it-should-cost",
    "query": null,
-   "ask": "Read the article. For every rupee figure (e.g. Rs40,000, Rs600), is it a sourced market example with a link in the same paragraph, or could it read as a PGAK price? List any that break the no-public-prices rule. Report only; do not edit the article."
+   "ask": "Read the article. For every rupee figure (e.g. Rs40,000, Rs600), is it a sourced market example with a link in the same paragraph, or could it read as a PGAK price? List any that break the no-public-prices rule. Report only; do not edit the article.",
+   "result": {
+    "date": "2026-12-03",
+    "verdict": "report",
+    "finding": "Only rupee figures are in one worked example (lines 31-35): Rs40,000 setup, Rs600 per camera per month, Rs6,000 support, with totals Rs4,800, Rs1,03,600 and Rs63,600. All are introduced as hypothetical arithmetic, not PGAK pricing or a market benchmark; none carries a source link. No figure is presented as a PGAK price; the owner may still want to decide if unsourced example figures are acceptable under the no-public-prices rule. No edit made.",
+    "results": []
+   }
   },
   {
    "id": "R7",
