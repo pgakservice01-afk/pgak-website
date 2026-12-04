@@ -138,10 +138,20 @@
   {
    "id": "R7",
    "kind": "research",
-   "status": "ready",
+   "status": "done",
    "page": "/insights/face-recognition-attendance-vs-biometric-machine",
    "query": "face attendance machine",
-   "ask": "Live results in India: machine shopping pages, or comparisons? Would a rework of the existing comparison article fit, with a 'when to choose the machine' section?"
+   "ask": "Live results in India: machine shopping pages, or comparisons? Would a rework of the existing comparison article fit, with a 'when to choose the machine' section?",
+   "result": {
+    "date": "2026-12-04",
+    "verdict": "mixed",
+    "finding": "WebSearch for 'face attendance machine price India' returned almost only IndiaMART machine listings and seller pages (product shopping), no comparison articles; a rework of the comparison article needs a 'when to choose the machine' section aimed at shoppers.",
+    "results": [
+     "https://m.indiamart.com/impcat/face-recognition-time-attendance-system.html",
+     "https://m.indiamart.com/proddetail/mantra-msd1k-face-recognition-attendance-access-control-machine-25456313555.html",
+     "https://dir.indiamart.com/impcat/time-attendance-systems.html"
+    ]
+   }
   },
   {
    "id": "M1",
