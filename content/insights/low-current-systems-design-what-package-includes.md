@@ -58,7 +58,7 @@ Add a schedule behind each layer. One row per device, with location, type and th
 
 The systems are different, but they share space. Cables from every system travel through the same risers and end in the same comms rooms. If each system is designed alone, two of them will claim the same wall or the same containment.
 
-The design package should therefore carry one comms-room layout and one riser diagram that every system uses. List the rack space, the power points and the cooling each room needs. Raise a clash at design stage, when moving a rack costs nothing.
+The design package should therefore carry one comms-room layout and one riser diagram that every system uses. List the rack space, the power points and the cooling each room needs. Raise a clash at design stage, before installation work starts; confirm any redesign work, cost and approval with the responsible teams.
 
 ## List the interfaces once
 

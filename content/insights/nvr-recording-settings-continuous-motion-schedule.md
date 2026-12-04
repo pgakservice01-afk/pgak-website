@@ -14,7 +14,7 @@ faqs:
   - q: "How do I set an NVR recording schedule?"
     a: "Most NVRs show a weekly grid of hours for each camera. Pick a mode for each block: continuous, motion or off. Check each camera separately, save, then test by walking in front of the camera and looking for the recording in playback."
   - q: "Does motion recording use less storage?"
-    a: "Yes, because the disk is written only when the camera triggers. How much you save depends on how busy the scene is. A quiet store room saves a lot; a busy entrance may save little. Check the real figure after a week of recording."
+    a: "Motion recording can use less storage if it records fewer hours at comparable settings. Scene activity, trigger configuration, bitrate and any pre-record or post-record buffer affect the result. Check the actual recorded hours and storage use before relying on a saving."
   - q: "How do I check that the NVR is really recording?"
     a: "Open playback for each camera and look at yesterday's footage at three different times. Check the date and time on the screen, confirm the disk shows as healthy, and confirm the oldest footage matches the days you planned to keep."
 ---
@@ -27,9 +27,9 @@ Recording mode is the setting that decides this. This post compares the three co
 
 Almost every NVR offers the same three choices, though the menu names differ by brand.
 
-**Continuous.** The recorder writes video all the time the schedule allows. Nothing is left out, but it needs the most disk.
+**Continuous.** The recorder is configured to write video throughout the enabled schedule. This still depends on supported camera/recorder settings, power, the video connection and available storage; the mode label does not prove a gap-free recording. At the same bitrate and retention period, more recorded hours require more storage.
 
-**Motion (or alarm).** The recorder writes only when the camera detects movement or another trigger. Reolink's [record schedule guide](https://support.reolink.com/articles/360007169274-How-to-Set-Up-Record-Schedule-for-Reolink-NVRs/) notes that on cameras with smart detection you can limit this to people or vehicles.
+**Motion (or alarm).** The recorder writes around an enabled supported trigger, using the configured recording window and any supported pre-record or post-record buffer. Reolink's [record schedule guide](https://support.reolink.com/articles/360007169274-How-to-Set-Up-Record-Schedule-for-Reolink-NVRs/) notes that on cameras with smart detection you can limit this to people or vehicles.
 
 **Schedule.** A weekly grid of hours, set per camera and often per day. Each block holds one mode. This is not a third kind of recording, only a way to choose when each mode applies.
 
@@ -77,7 +77,7 @@ Settings on screen are a plan, not proof. Once a month, run this short check.
 4. Check the disk status in the recorder menu, and note any warning.
 5. Walk in front of one motion-only camera and confirm the clip appears.
 
-If a camera shows gaps, change its mode first and the bitrate second. A recorder that records the right hours at a lower bitrate is better than one that skips hours at a high one.
+If playback shows gaps, preserve the current settings, relevant logs and any footage you need. Check the affected camera, time range, enabled schedule, trigger or pre-record settings, connection and storage status before choosing a change. After an authorised change, verify that the required interval and image detail are actually recorded.
 
 ## Where analytics changes the picture
 
@@ -95,7 +95,7 @@ Most NVRs show a weekly grid of hours for each camera. Pick a mode for each bloc
 
 ### Does motion recording use less storage?
 
-Yes, because the disk is written only when the camera triggers. How much you save depends on how busy the scene is. A quiet store room saves a lot; a busy entrance may save little. Check the real figure after a week of recording.
+Motion recording can use less storage if it records fewer hours at comparable settings. Scene activity, trigger configuration, bitrate and any pre-record or post-record buffer affect the result. Check the actual recorded hours and storage use before relying on a saving.
 
 ### How do I check that the NVR is really recording?
 

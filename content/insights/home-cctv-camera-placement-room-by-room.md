@@ -42,7 +42,7 @@ Aim for a view that shows a face at the door and a wide scene at the gate. If on
 
 ## The hall, passage and stairs
 
-Inside, one camera at a choke point is worth more than four in rooms. A passage or staircase that every visitor crosses lets you see who moved between floors.
+Inside, start with a passage or staircase people must cross and define what the view needs to show. A view of movement between floors does not by itself establish a person's identity; compare the layout and recorded detail before deciding how many cameras are needed.
 
 Mount it in a high corner, about 2.5 metres up, facing the door or the stair. Avoid the middle of a wall: a corner sees more and has fewer hidden spots. Do not place it where the TV, a fan or a plant will block the view.
 
@@ -59,9 +59,9 @@ Some rooms stay clear of cameras at home.
 - the pooja room
 - staff quarters or a servant's room
 
-Footage of identifiable people is personal data. The [Digital Personal Data Protection Act, 2023, hosted by MeitY](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) is the primary source to read if you share footage or keep it long. Our post on [CCTV signage in India](/insights/cctv-signage-requirements-india) covers what to put on a notice. For shared compounds, also read our guide on [who can view CCTV footage at work](/insights/who-can-view-cctv-footage-at-work) for the access ideas that apply.
+Footage of identifiable people is personal data. The [Digital Personal Data Protection Act, 2023, hosted by MeitY](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) includes an exclusion for an individual's personal or domestic processing. Ask an adviser to check applicability and commencement for your particular use, including any sharing of footage; this placement guide does not establish legal compliance. Our post on [CCTV signage in India](/insights/cctv-signage-requirements-india) covers what to put on a notice. For shared compounds, also read our guide on [who can view CCTV footage at work](/insights/who-can-view-cctv-footage-at-work) for the access ideas that apply.
 
-If a camera near a private room cannot avoid it, use a privacy mask and check it in the live and recorded views.
+If a proposed camera view includes a private room, change the position or view so that area is excluded. Where a privacy mask is additionally used, confirm the actual camera and recording configuration and check both live and recorded views; a mask alone does not make the proposed placement appropriate.
 
 ## Parking, the compound and the boundary
 
@@ -69,9 +69,9 @@ For a house with a compound, cover the gate, the parking spot and the path from 
 
 ## How far does a camera see? A worked example
 
-Distance decides whether a camera shows a face or only a shape. Our [CCTV lens calculator](/calculators/cctv-lens) gives pixels per metre at a target. The inputs below are made up for the example: a 4 MP camera (2560 pixels across), a 2.8 mm lens on a 1/2.8 inch sensor, which gives a 90 degree view, mounted 2.5 metres high, aimed at a person 1.6 metres tall.
+Distance is one input to the planned level of detail; lens, resolution, angle, lighting, motion and recording settings also affect the result. Our [CCTV lens calculator](/calculators/cctv-lens) gives pixels per metre at a target. The inputs below are made up for the example: a 4 MP camera (2560 pixels across), a 2.8 mm lens on a 1/2.8 inch sensor, which gives a 90 degree view, mounted 2.5 metres high, aimed at a person 1.6 metres tall.
 
-| Floor distance | Pixels per metre | Level reached |
+| Floor distance | Pixels per metre | Planning band |
 | --- | --- | --- |
 | 3 m | 409 | Identify |
 | 5 m | 252 | Identify |
@@ -79,7 +79,7 @@ Distance decides whether a camera shows a face or only a shape. Our [CCTV lens c
 
 The levels use the common planning bands in the calculator: 250 pixels per metre to identify, 125 to recognise, 62.5 to observe, 25 to detect. The calculator's own note says these are the ideal geometry, a best case. Compression, low light and a dirty lens take detail away. Treat the table as an upper limit and check real footage.
 
-In plain words, a camera like this should show a face clearly at a front door about 5 metres away. A gate 15 metres off is only an observe-level view. That is why the gate and the door need separate cameras.
+With these example inputs, the 5 metre position reaches the calculator's identification planning band, while a 15 metre position falls in its observation band. Neither result guarantees facial detail in recorded footage. Compare the door and gate tasks, then verify the actual views before deciding whether separate cameras are needed.
 
 ## Before you drill
 
