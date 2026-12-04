@@ -6,8 +6,6 @@ category: "Security Basics"
 excerpt: "A gym needs cameras at the entrance, front desk and floor, but never in changing rooms or washrooms. Here is a placement plan, a distance check and a short policy."
 metaDescription: "CCTV camera for gym: where to cover the entrance, front desk, free-weight floor and locker lobby, what to keep out of view, and what to write in a policy."
 readTime: 5
-image: "/insights/covers/cctv-camera-for-gym-placement-privacy.webp"
-imageCaption: "Illustrative cover; not a customer site."
 faqs:
   - q: "Where should CCTV cameras go in a gym?"
     a: "Usually at the entrance, the front desk, the main training floor, the corridor outside the locker rooms and the back exit. Keep cameras out of changing rooms, showers, toilets and any trial or massage room."
@@ -37,7 +35,7 @@ Match each camera to one reason. If you cannot name the reason, skip the camera.
 
 | Area | Camera view | Notes |
 | --- | --- | --- |
-| Entrance door | The door and each person coming in | Face the door from inside so the view is not backlit by daylight |
+| Entrance door | The door and each person coming in | Check the view with the door open in daylight; an inside camera facing a bright entrance can still be backlit |
 | Front desk | The counter and the person standing at it | Avoid a clear view of the screen with member details |
 | Training floor | A wide view of the machines and free-weight area | Aim at the floor, not at the mirror wall, to avoid reflections |
 | Locker corridor | The corridor and the locker rows in the open lobby | Never aim at a changing room door or the space behind it |
@@ -54,7 +52,7 @@ Never place a camera in:
 - toilets
 - a trial room, massage room or any room where a member may undress
 
-Indian law has no single CCTV statute, but privacy is a recognised fundamental right, and guidance on shared spaces consistently treats changing rooms and washrooms as off limits. Treat this as a hard rule, not a judgement call.
+For this placement plan, keep these private areas out of camera view. Confirm the current legal duties for your premises with an adviser; a sign or a privacy mask is not a substitute for choosing an appropriate camera position.
 
 Also look for accidental views. A lobby camera can see into a changing room each time the door swings open. In the made-up sample building on our [CCTV design page](/elv-consulting/cctv-design), a simulated camera view reaches into a toilet through an open door, and the model shows a privacy mask on that part of the view. That is a design illustration, not an installed-site test. On a real job, check the mask in both live and recorded views. Our guide to [privacy masking](/features/guides/privacy-masking) explains the feature.
 
@@ -70,7 +68,7 @@ Detail drops with distance. Take a 4 MP camera (2560 pixels wide) with a 90° ho
 
 These are geometry planning values for human review, not a promise that a person can be identified. Light, motion, focus and compression change what the recording shows. Check a few minutes of recorded footage from the front desk and door at your busiest hour.
 
-The table has a plain use. A camera at the far end of a 15 m training hall gives you a view of what is going on, not a face. If you need faces, add a camera near the entrance and the desk instead of buying a higher resolution for the far wall.
+With the example camera and view width, treat the far end of a 15 m training hall as an overview position, not an assumed face-identification view. If facial detail is required, compare a closer entrance or desk view with other lens and camera options, then verify recorded results.
 
 ## Audio and signs
 

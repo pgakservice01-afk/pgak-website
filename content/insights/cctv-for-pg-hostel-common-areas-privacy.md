@@ -36,9 +36,9 @@ Each camera should answer one of these. Cameras inside rooms answer none of them
 
 | Area | Camera view | Notes |
 | --- | --- | --- |
-| Main gate | The gate and each person entering | Face the gate from inside; avoid backlight from the street |
+| Main gate | The gate and each person entering | Check faces against the actual street background in daylight and at night; an inside position alone does not avoid backlight |
 | Reception or warden desk | The desk and the visitor register | Avoid the screen and any papers |
-| Staircase landings | The landing and the stair door | One camera per floor is often enough |
+| Staircase landings | The landing and the stair door | Choose positions from the landing layout, obstructions and required detail, then verify the recorded views |
 | Corridor ends | The corridor length, ending at the door | Do not aim at room doors |
 | Common lobby or lounge | A wide view of the room | Keep the view on the room, not on the corridor to bedrooms |
 | Fire exit and terrace door | The door | Helps to show an exit left open or opened late at night |
@@ -46,7 +46,7 @@ Each camera should answer one of these. Cameras inside rooms answer none of them
 
 ## What to keep out of view
 
-Do not put cameras in rooms, bathrooms, toilets, balconies that face rooms, or any sleeping space. There is no single Indian CCTV law, but privacy is a recognised fundamental right, and guides for hostels and PGs consistently treat bedrooms and bathrooms as off limits. Treat this as a fixed rule.
+For this placement plan, keep cameras out of bedrooms, bathrooms, toilets and sleeping spaces, and avoid views into them from corridors or balconies. Confirm the current legal duties for the premises with an adviser before installation; resident notice alone does not establish that a proposed view is appropriate.
 
 Common areas are not all alike. A corridor outside bedrooms, a kitchen and a common room where residents relax are different spaces. Residents may object to a camera in a kitchen or a lounge, and campus protests over cameras in girls' common rooms show that the objection can be strong. If you plan a camera in such a space, explain the purpose, ask residents and be ready to change the position.
 
@@ -61,7 +61,7 @@ Take a 2 MP camera (1920 pixels wide) with a 90° horizontal view, fitted 2.8 m 
 | 6 m | about 157 | Recognise (125 or more) |
 | 12 m | about 80 | Observe (62.5 or more) |
 
-These are planning values for human review, not a promise that a person can be identified. For a long corridor, a camera at the far end shows who came and went. It will not show faces in the near doorway of a room 12 m away. If you need faces at the gate, put the camera close to the gate. Light, motion and compression change real detail, so look at recorded footage at night.
+These are planning values for human review, not a promise that a person can be identified. With the example camera and view width, a long-corridor view may show movement without enough detail to establish who passed. If facial detail is needed at the gate, choose the position and view width for that task. Verify recorded detail in daylight and at night while keeping views into rooms excluded.
 
 ## Give notice and keep it consistent
 
