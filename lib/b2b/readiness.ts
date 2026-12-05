@@ -13,6 +13,7 @@ export const PROBLEMS = [
   "Vehicle entry / ANPR",
   "Camera-feed health",
   "Loading / object counting",
+  "Safety / PPE feasibility review",
 ] as const;
 export type ReadinessInput = { site: string; cameras: string; problem: string };
 export function readinessChecklist(input: ReadinessInput) {
@@ -43,6 +44,11 @@ export function readinessChecklist(input: ReadinessInput) {
       "Define the unit and movement direction. Include reversals, returns, overlapping objects and obscured views in the evaluation.",
       "Separate a visible count from SKU or serial identification. Confirm any barcode, QR or stock-system requirement independently.",
       "Agree a permissioned representative sample and reference count, then record misses, duplicates and exclusions before deciding whether a pilot is suitable.",
+    ],
+    "Safety / PPE feasibility review": [
+      "Define the exact PPE item and visible event you want reviewed; a glove example does not establish other PPE classes or a result for your site.",
+      "Describe the forklift question separately, including the area, operating conditions and independent reference for review. Do not assume a safety function from a camera view.",
+      "Agree a permissioned representative sample, supported configuration and technical reviewer. Record misses, false alerts and exclusions before deciding whether a site test is suitable. Keep existing safety procedures in place; do not stage unsafe events.",
     ],
   };
   return [
