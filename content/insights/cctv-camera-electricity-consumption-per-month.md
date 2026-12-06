@@ -3,20 +3,20 @@ title: "CCTV camera electricity consumption per month: a simple sum"
 metaTitle: "CCTV Camera Electricity Consumption Per Month"
 date: "2026-12-05"
 category: "Buying Guide"
-excerpt: "How many units does CCTV use a month? A simple watts-to-kWh sum, a table for small to large systems, and how to read the real figure from your own equipment labels."
-metaDescription: "CCTV camera electricity consumption per month: the watts-to-units sum, a table for 45 to 150 watt systems, and where to find real wattage."
+excerpt: "How many units does CCTV use a month? A simple watts-to-kWh sum, a table for small to large systems, and how to distinguish equipment ratings from measured energy use."
+metaDescription: "CCTV camera electricity consumption per month: the watts-to-units sum, a table for 45 to 150 watt systems, and how to check measured energy use."
 readTime: 4
 image: "/insights/covers/cctv-camera-electricity-consumption-per-month.webp"
 imageCaption: "Illustrative image; not a customer site."
 faqs:
   - q: "How many units of electricity does a CCTV system use a month?"
-    a: "Multiply the system's total watts by 24 hours and 30 days, then divide by 1,000. A 60-watt system uses about 43 units a month. Read the real watts from your cameras, recorder and switch labels, because models differ."
+    a: "Multiply average whole-system input watts by the operating hours, then divide by 1,000. A constant 60-watt draw for 24 hours over 30 days uses about 43 units. Datasheet typical and maximum figures describe specified conditions; labels or adapter output ratings do not establish actual whole-system consumption."
   - q: "Do CCTV cameras use a lot of electricity?"
     a: "A small system usually draws far less than a room air conditioner, but it runs all day. Because it never switches off, the monthly units add up, so it is worth adding the recorder and switch to the sum, not only the cameras."
   - q: "How do I find the wattage of a CCTV camera?"
-    a: "Look at the label on the camera, recorder or power adapter, or the datasheet. Power-over-Ethernet cameras are fed by the switch, so count that power once at the switch, not again at the camera."
+    a: "Read the exact model datasheet and distinguish typical consumption, maximum consumption and supply capacity. A measured loaded PoE switch input includes the cameras it powers and supply losses; do not add those cameras again. A switch base-consumption figure or PoE output budget is not the same measurement."
   - q: "Does night mode or infrared use more power?"
-    a: "Infrared lights add to a camera's draw at night, and the datasheet usually gives a maximum figure. Use the maximum if you want a safe estimate, and measure with a plug-in meter if you want the real one."
+    a: "Infrared, heaters and other enabled features can change consumption. Check the conditions behind the exact model's typical and maximum figures; camera-only values can exclude cable and supply losses. Measure energy at the relevant supply over representative day and night operation to estimate actual use."
 ---
 
 Your electricity bill is steady, then you add six cameras and a recorder. Someone asks how much more it will cost. A guess is easy. A sum takes two minutes and gives you a figure you can check.
@@ -50,7 +50,7 @@ Count everything that stays powered.
 
 - **Cameras.** Each has a watt rating on its label or datasheet.
 - **Recorder.** An NVR with several hard disks draws more than one with a single disk.
-- **Switch or PoE injectors.** A PoE switch powers the cameras, so its draw already includes them.
+- **Switch or PoE injectors.** Measured loaded input includes the cameras powered by that device. If using component estimates instead, separate the switch's own consumption, camera loads and applicable losses.
 - **Router and modem.** Needed for remote viewing, and often forgotten.
 - **Monitor.** If a screen stays on all day, count it.
 
@@ -58,17 +58,17 @@ Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-b
 
 ## Three common mistakes
 
-1. **Counting PoE twice.** Adding camera watts and the switch's full watts counts the same electricity two times.
-2. **Using the maximum for everything.** Datasheet maximums include infrared at full power. Real use is often lower. Use the maximum for a safe estimate and say so.
+1. **Mixing measurement boundaries.** Do not add camera watts to a measured loaded PoE switch input that already includes them. A component estimate using only switch overhead must also allow for the connected loads and applicable losses.
+2. **Treating a rating as measured use.** Typical and maximum values depend on the model and stated test conditions. Identify which figure you used, include the rest of the system, and label the result as an estimate.
 3. **Forgetting the disk.** Recorder wattage rises with more drives.
 
 ## Measure it for a week
 
-A plug-in energy meter between the socket and the recorder shows the real figure. Note the reading, wait a week, read again, and divide by seven. It takes no tools and removes the guesswork.
+An appropriately rated energy meter on an authorised plug-in supply measures only the equipment fed through it. A recorder-only measurement can miss a separately powered PoE switch, cameras, router or monitor. Include each relevant supply without counting any load twice. Record the change in kWh over a representative week and divide by seven for average daily energy. Arrange any connection change with the responsible person so required recording is preserved; use a qualified installer for fixed wiring or unsuitable meter connections.
 
 ## A worked example for a small shop
 
-Say a shop has four cameras at 6 watts each, a recorder at 20 watts, a switch at 10 watts and a router at 8 watts. These figures are assumptions for the example, not product ratings. The total is 24 + 20 + 10 + 8 = 62 watts. Over 720 hours that is 62 x 720 / 1,000, about 44.6 units a month. Multiply by your rate to see the cost. If you add two more cameras, add their watts to the total and run the sum again. The same method works for a ten-camera office or a large warehouse. Only the watts change.
+Say a shop has four cameras at 6 watts each, a recorder at 20 watts, a switch at 10 watts and a router at 8 watts. These figures are assumptions, not product ratings: the 10-watt switch figure represents its own consumption excluding the cameras. The example omits any additional cable or supply losses; measure total input for an actual installation. The total is 24 + 20 + 10 + 8 = 62 watts. Over 720 hours that is 62 x 720 / 1,000, about 44.6 units a month. Multiply by your rate to see the cost. If you add two more cameras, add their watts to the total and run the sum again. The same method works for a ten-camera office or a large warehouse. Only the watts change.
 
 ## When power cuts matter more than cost
 
@@ -78,7 +78,7 @@ For most small sites the units are a small part of the cost of owning CCTV. A po
 
 ### How many units of electricity does a CCTV system use a month?
 
-Multiply the system's total watts by 24 hours and 30 days, then divide by 1,000. A 60-watt system uses about 43 units a month. Read the real watts from your cameras, recorder and switch labels, because models differ.
+Multiply average whole-system input watts by the operating hours, then divide by 1,000. A constant 60-watt draw for 24 hours over 30 days uses about 43 units. Datasheet typical and maximum figures describe specified conditions; labels or adapter output ratings do not establish actual whole-system consumption.
 
 ### Do CCTV cameras use a lot of electricity?
 
@@ -86,10 +86,10 @@ A small system usually draws far less than a room air conditioner, but it runs a
 
 ### How do I find the wattage of a CCTV camera?
 
-Look at the label on the camera, recorder or power adapter, or the datasheet. Power-over-Ethernet cameras are fed by the switch, so count that power once at the switch, not again at the camera.
+Read the exact model datasheet and distinguish typical consumption, maximum consumption and supply capacity. A measured loaded PoE switch input includes the cameras it powers and supply losses; do not add those cameras again. A switch base-consumption figure or PoE output budget is not the same measurement.
 
 ### Does night mode or infrared use more power?
 
-Infrared lights add to a camera's draw at night, and the datasheet usually gives a maximum figure. Use the maximum if you want a safe estimate, and measure with a plug-in meter if you want the real one.
+Infrared, heaters and other enabled features can change consumption. Check the conditions behind the exact model's typical and maximum figures; camera-only values can exclude cable and supply losses. Measure energy at the relevant supply over representative day and night operation to estimate actual use.
 
 [Ask for a free feasibility check](#dealer).

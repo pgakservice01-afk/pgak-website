@@ -10,13 +10,13 @@ image: "/insights/covers/cctv-footage-retention-period-india.webp"
 imageCaption: "Illustrative image; not a customer site."
 faqs:
   - q: "How long should CCTV footage be kept in India?"
-    a: "For police stations, courts have referred to 18 months. For shops, offices and homes, no single national number applies in the sources we read, so set a period for your purpose, write it down and check your state's rules for your kind of premises."
+    a: "The Supreme Court order dated 2 December 2020 addresses 18-month storage for police stations, with a qualified equipment-availability provision. It does not set a general period for every private premises. Identify applicable rules and preservation requirements for your site before setting a documented period."
   - q: "Is there a legal minimum CCTV retention for a shop?"
-    a: "Some states require CCTV in certain establishments and set a minimum storage period. We did not find one national figure for shops, so ask your local police or licensing office for the rule that applies to your premises."
+    a: "This article does not establish a universal shop retention minimum. Confirm applicable local or sector-specific requirements, licence conditions and preservation directions for your particular premises with the responsible authority or legal adviser."
   - q: "Does a longer retention period need a bigger hard disk?"
     a: "Yes. Disk size grows in step with the number of days kept. Doubling the days doubles the footage, so a 60-day plan needs twice the disk of a 30-day plan at the same bitrate and recording hours."
   - q: "Should old CCTV footage be deleted?"
-    a: "Footage showing identifiable people is personal data, so keeping it for ever is hard to justify. Choose a period that matches the reason you record, let the recorder overwrite older days, and keep a copy only of footage tied to an incident."
+    a: "Use a documented retention and review policy appropriate to the purpose and applicable requirements. Before authorising deletion or overwriting, check whether footage must be preserved for a complaint, investigation, court direction or other lawful requirement. Keep access restricted and record who is responsible."
 ---
 
 A dispute comes up on day 40. A customer says a payment was made, or a stock count is short. You open the recorder and the oldest footage is from day 28. The retention period was never chosen, so the disk size chose it.
@@ -25,15 +25,15 @@ This post helps you pick a number on purpose. It covers what the sources say for
 
 ## What is clear: police stations
 
-For police stations there is a benchmark. Reports on the Supreme Court's 2021 directive describe preserving station CCTV footage for 18 months. The Madras High Court has pressed Tamil Nadu police on this, as covered in [this report on the 18-month mandate](https://www.dtnext.in/news/tamilnadu/dgp-reply-sought-on-18-month-cctv-retention-mandate). The Allahabad High Court has also dealt with police-station footage preservation, as [LiveLaw reports](https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-police-station-cctv-footage-preservation-555841).
+The Supreme Court's [2 December 2020 order in Paramvir Singh Saini v. Baljit Singh](https://api.sci.gov.in/supremecourt/2020/13346/13346_2020_33_1501_24909_Judgement_02-Dec-2020.pdf) addresses police stations and specified investigating agencies. Paragraph 17 requires storage for 18 months. Its equipment-availability provision called for the maximum available period, at least one year, while requiring upgrades to 18-month capability when available. That is a dated, qualified direction, not a general one-year alternative or a retention rule for every shop or home.
 
-Summaries disagree on details such as the minimum when equipment cannot support 18 months. If you work with police-station systems, read the court order itself.
+For a police-station installation, check the operative orders and current compliance requirements with the responsible authority before specifying equipment.
 
 ## What is not clear: shops, offices and homes
 
-For ordinary private premises we did not find one national retention rule in the sources we read. That does not mean anything goes. Some states require cameras in certain establishments, and those rules can set a storage period. We did not find the day counts, so the safe step is to ask the local police station or the licensing office that covers your premises.
+The police-station order above does not set a general retention period for shops, offices or homes. Before choosing a period, identify the requirements for the actual premises and purpose, including any applicable local or sector-specific rule, licence condition, investigation or court preservation direction. Confirm these with the responsible authority or legal adviser; this article is not an exhaustive review of private-premises requirements.
 
-Footage that shows identifiable people is personal data. Keeping it for ever is hard to defend. A better habit is to choose a period for the purpose and write the reason in one line.
+Footage can identify people. Document why it is kept, who may access it and when retention is reviewed. Check applicable privacy and preservation requirements for the actual use before authorising deletion or overwriting; a general preference for shorter storage does not override a duty to preserve evidence.
 
 ## How to choose a number
 
@@ -41,9 +41,9 @@ Ask three questions.
 
 1. **How long before you notice a problem?** A shop that counts stock weekly finds a loss faster than a godown counted twice a year.
 2. **How long do disputes take to arrive?** Payment and staff disputes often surface weeks later.
-3. **What did the local rule say?** If a rule applies, it sets the floor. Your own need can only raise it.
+3. **Which requirements apply?** Record any applicable minimum, limit or preservation direction, and agree the period with the responsible person before configuring storage.
 
-Many small sites land between 15 and 60 days. Treat that as a starting range, not a rule.
+Use a period justified by those requirements and the documented purpose. The examples below compare storage sizes; they do not recommend a retention period.
 
 ## What each retention period costs in disk
 
@@ -57,30 +57,30 @@ Disk need is simple arithmetic: bitrate times hours recorded times days kept. We
 | 60 | 10.37 TB | 12.96 TB |
 | 90 | 15.55 TB | 19.44 TB |
 
-Each camera writes 21.6 GB a day at 2 Mbps, so eight cameras write 172.8 GB a day. Your own bitrate is on the recorder's stream settings. Use that figure, not ours. A recorder with a smaller disk than the table shows will quietly overwrite the oldest days, and your plan becomes 45 days on paper and 28 in practice.
+Each camera writes 21.6 GB a day at 2 Mbps, so eight cameras write 172.8 GB a day. Your own bitrate is on the recorder's stream settings. Use that figure, not ours. If usable storage is insufficient, a system configured to overwrite may retain fewer days; other configurations can stop recording or report a storage error. Check the actual behaviour and capacity instead of assuming the written target is being met.
 
 ## Check what your recorder really holds
 
 Do this once, then every quarter.
 
-- Open playback and find the oldest day with footage.
-- Count back from today. That is your real retention.
-- Compare it with the number you chose. If it is shorter, reduce the bitrate or the number of recording hours, or fit a bigger disk. Our guide to [NVR hard disk size and checks](/insights/nvr-hard-disk-size-and-checks) shows how.
+- For each required channel, note the oldest available recording and check playback at representative points throughout the required period.
+- Record missing intervals, recording schedules and failures. An old clip alone does not demonstrate uninterrupted retention or adequate detail.
+- If coverage is short, investigate capacity, storage health and configuration with the authorised installer. Preserve required evidence before changes. Do not shorten required recording hours or reduce necessary image detail just to extend the date span; agree any change and verify playback afterwards. See [NVR hard disk size and checks](/insights/nvr-hard-disk-size-and-checks).
 - Read [how many days your CCTV can store](/insights/cctv-storage-how-many-days) for the same sum from the other direction.
 
 ## Keeping footage after an incident
 
-Normal retention is automatic overwriting. An incident is different. Export the relevant clip, with the date and time visible, to a separate drive before the recorder overwrites it. Note who exported it and when. Our post on [whether a hotel can give CCTV footage](/insights/can-hotel-give-cctv-footage-india) covers who may ask for a copy.
+Where routine overwriting is enabled, preserve relevant footage before it is lost. For an incident, complaint, investigation or other preservation requirement, have an authorised person retain the relevant interval and context, keep the original export and available timestamps/metadata, and record who exported it and when. Verify the copy plays and restrict access. Follow any preservation direction before changing or deleting the source. Our post on [whether a hotel can give CCTV footage](/insights/can-hotel-give-cctv-footage-india) discusses requests for a copy.
 
 ## Frequently asked questions
 
 ### How long should CCTV footage be kept in India?
 
-For police stations, courts have referred to 18 months. For shops, offices and homes, no single national number applies in the sources we read, so set a period for your purpose, write it down and check your state's rules for your kind of premises.
+The Supreme Court order dated 2 December 2020 addresses 18-month storage for police stations, with a qualified equipment-availability provision. It does not set a general period for every private premises. Identify applicable rules and preservation requirements for your site before setting a documented period.
 
 ### Is there a legal minimum CCTV retention for a shop?
 
-Some states require CCTV in certain establishments and set a minimum storage period. We did not find one national figure for shops, so ask your local police or licensing office for the rule that applies to your premises.
+This article does not establish a universal shop retention minimum. Confirm applicable local or sector-specific requirements, licence conditions and preservation directions for your particular premises with the responsible authority or legal adviser.
 
 ### Does a longer retention period need a bigger hard disk?
 
@@ -88,6 +88,6 @@ Yes. Disk size grows in step with the number of days kept. Doubling the days dou
 
 ### Should old CCTV footage be deleted?
 
-Footage showing identifiable people is personal data, so keeping it for ever is hard to justify. Choose a period that matches the reason you record, let the recorder overwrite older days, and keep a copy only of footage tied to an incident.
+Use a documented retention and review policy appropriate to the purpose and applicable requirements. Before authorising deletion or overwriting, check whether footage must be preserved for a complaint, investigation, court direction or other lawful requirement. Keep access restricted and record who is responsible.
 
 [Ask for a free feasibility check](#dealer).

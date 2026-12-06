@@ -14,9 +14,9 @@ faqs:
   - q: "How much mobile data does remote CCTV viewing use?"
     a: "It depends on bitrate and hours watched. Four cameras at 1 Mbps each use about 54 GB a month if streamed one hour a day, and about 1,296 GB if streamed all day. Record on site and view live only when needed."
   - q: "Should a farm house CCTV record on site or in the cloud?"
-    a: "Recording on site keeps working when the mobile network drops, and it uses no data. Cloud upload needs a steady link and a large data plan. Many farm houses record on site and use the network only for live view and alerts."
+    a: "Supported local recording can continue without a mobile internet connection if the cameras, recorder, local connection, storage and recording configuration remain operational. It need not upload footage over mobile data, but remote viewing and internet-based alerts need connectivity. Compare supported local and cloud options for the actual equipment and required coverage."
   - q: "What if there is no mains power at the farm house?"
-    a: "Plan a battery or solar supply sized for cameras, recorder and router together. Our solar CCTV guide covers how to size it. Power failure is the most common reason a remote system stops recording."
+    a: "Plan a battery or solar supply sized for the cameras, recorder, network equipment and required runtime together. Our solar CCTV guide covers planning inputs. Loss of power is one possible cause of missing recordings; storage, connections and recording settings also need checks."
 ---
 
 The farm house is empty most of the week. Pump sets, wiring and stored produce sit there, and a gate lock is the only barrier. You want to see the place from your phone. Then the questions start: where does the power come from, and will the mobile data last a month?
@@ -30,9 +30,9 @@ A farm house is not a shop. There is no counter and no queue. Write the few thin
 - The gate or track where vehicles arrive.
 - The house door and any shutter or store room.
 - The pump house, tractor shed or produce store.
-- A clear view of the approach, so you know who arrived before they reach the door.
+- An approach view with the detail needed for the agreed task, checked in actual recorded footage at the relevant distance and lighting.
 
-Four cameras cover this for many small plots. A larger yard needs more. Our [camera layout plan guide](/insights/cctv-camera-layout-plan-drawing) shows how to mark them on a drawing.
+The four-camera example below is a data calculation, not a coverage recommendation. Choose positions and numbers from the required views, distances, lighting and obstructions. Our [camera layout plan guide](/insights/cctv-camera-layout-plan-drawing) shows how to mark them on a drawing.
 
 ## Power comes first
 
@@ -40,7 +40,7 @@ Cameras need steady power, and so do the recorder and the router. If mains power
 
 ## Record on site, view when needed
 
-The recorder should sit inside the house, in a locked place, with its own disk. It keeps recording when the mobile network is down. You then open live view only when you want to look. Our guide on [viewing CCTV on mobile when away](/insights/view-cctv-camera-on-mobile-when-away) covers setting it up safely. If the phone app shows a camera offline, [this checklist for cameras showing offline](/insights/cctv-camera-showing-offline-phone-app) helps.
+Place the recorder and supported storage in a suitable secured location. Local recording can continue during a mobile-network outage only if the equipment supports it and the power, local camera connection, storage and recording settings remain operational. Confirm this with authorised playback checks before relying on it; remote viewing still needs a working connection. Our guide on [viewing CCTV on mobile when away](/insights/view-cctv-camera-on-mobile-when-away) covers setting it up safely. If the phone app shows a camera offline, [this checklist for cameras showing offline](/insights/cctv-camera-showing-offline-phone-app) helps.
 
 ## How much mobile data it uses
 
@@ -78,10 +78,10 @@ It depends on bitrate and hours watched. Four cameras at 1 Mbps each use about 5
 
 ### Should a farm house CCTV record on site or in the cloud?
 
-Recording on site keeps working when the mobile network drops, and it uses no data. Cloud upload needs a steady link and a large data plan. Many farm houses record on site and use the network only for live view and alerts.
+Supported local recording can continue without a mobile internet connection if the cameras, recorder, local connection, storage and recording configuration remain operational. It need not upload footage over mobile data, but remote viewing and internet-based alerts need connectivity. Compare supported local and cloud options for the actual equipment and required coverage.
 
 ### What if there is no mains power at the farm house?
 
-Plan a battery or solar supply sized for cameras, recorder and router together. Our solar CCTV guide covers how to size it. Power failure is the most common reason a remote system stops recording.
+Plan a battery or solar supply sized for the cameras, recorder, network equipment and required runtime together. Our solar CCTV guide covers planning inputs. Loss of power is one possible cause of missing recordings; storage, connections and recording settings also need checks.
 
 [Ask for a free feasibility check](#dealer).
