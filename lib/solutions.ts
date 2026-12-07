@@ -649,12 +649,12 @@ export const SOLUTIONS: Solution[] = [
             text: "Only the areas you draw — the line, the gate, the scaffold — are checked.",
           },
           {
-            h3: "A snapshot with each alert",
-            text: "So a supervisor can judge an alert before walking over.",
+            h3: "Agree the alert evidence",
+            text: "Confirm the supported channel, event image or clip, and reviewer; test receipt and acknowledgement separately.",
           },
           {
-            h3: "Your recorder stays as it is",
-            text: "Recording carries on exactly as it does today.",
+            h3: "Check recording continuity",
+            text: "Confirm the proposed connection and recording settings, then check retained playback before accepting the configuration.",
           },
         ],
         photo: {
@@ -689,7 +689,7 @@ export const SOLUTIONS: Solution[] = [
     faqs: [
       {
         q: "What is PPE kit detection?",
-        a: "Video analytics that checks whether people in a camera view are wearing the protective equipment an area requires — such as a helmet, vest or gloves — and alerts a supervisor with a snapshot when an item is missing.",
+        a: "Video analytics can flag supported visible PPE conditions for human review. Confirm the exact item, camera view and application, then test any proposed alert and its receipt. PGAK’s published glove example does not establish helmet or vest performance.",
       },
       {
         q: "Can it work with our existing CCTV cameras?",
