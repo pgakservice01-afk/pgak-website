@@ -24,9 +24,9 @@ The honest answer is "it depends on the distance". This post gives you a number 
 
 ## What the labels mean
 
-A 2MP camera records about 1,920 by 1,080 pixels. A 5MP camera comes in two common shapes: 2,592 by 1,944, or 2,880 by 1,620. The pixel count across the image, not the megapixel label, is what you use for the maths.
+A common 2MP recording mode is 1,920 by 1,080 pixels. One 5MP mode is 2,592 by 1,944. The 2,880 by 1,620 mode used in the example below contains about 4.67 million pixels; it is an assumed recorded mode, not a universal 5MP resolution. Use the actual recorded width, not just the camera label, for the maths.
 
-Going from 2MP to 5MP gives about 2.5 times the total pixels, but only 1.35 to 1.5 times the pixels across the width. Detail at a distance grows with the width, so the gain is smaller than the label suggests.
+A 5MP mode can have about 2.5 times the total pixels of a 2MP mode. The example widths here give 1.35 to 1.5 times as many pixels across the same scene, depending on the selected mode. That increases calculated pixel density, but actual usable detail still depends on the lens, lighting, motion and recording settings.
 
 ## A worked example you can repeat
 
@@ -35,7 +35,7 @@ We used our [CCTV lens calculator](/calculators/cctv-lens) with these assumed in
 | Camera | Pixels across | Pixels per metre at 10 m | Planning band reached |
 | --- | --- | --- | --- |
 | 2MP (1,920 × 1,080) | 1,920 | about 95 | Observe |
-| 5MP (2,880 × 1,620) | 2,880 | about 143 | Recognise |
+| Assumed 2,880 × 1,620 recorded mode | 2,880 | about 143 | Recognise |
 
 The calculator uses commonly cited planning bands: about 25 pixels per metre to detect, 62.5 to observe, 125 to recognise and 250 to identify. These are planning values for human viewing, not a promise. [Resolution vs distance](/insights/camera-resolution-vs-distance) covers their limits.
 
@@ -43,9 +43,9 @@ Now move the same target to 20 metres. The scene doubles to about 40 metres wide
 
 ## What this tells you
 
-- At 10 metres, the 5MP camera moves from the observe band to the recognise band. That is a real difference for a gate or a cash counter.
+- At 10 metres in this example, the 2,880-pixel-wide mode reaches the recognise planning band while the 1,920-pixel-wide mode reaches observe. Whether either recording meets the gate or counter task still needs a site test.
 - At 20 metres, neither camera reaches the recognise band with this lens. A narrower lens, a closer mount or a second camera would help more than the extra pixels.
-- Under 5 metres, both give plenty of pixels. Light and lens quality decide the picture.
+- At shorter distances, the same assumed view provides more pixels on the target. Confirm the required detail in an actual recording; distance alone does not establish that either mode is sufficient.
 
 Change the inputs in the calculator to your own site. If the answer sits near a band edge, test it with a recording from the real spot.
 
@@ -67,7 +67,7 @@ Higher bitrate also loads the network and the recorder. Check the recorder's max
 ## When 2MP is enough
 
 - Counters, short corridors and small rooms where targets are within a few metres.
-- Overview cameras whose job is to show who came and went, not faces.
+- Overview cameras whose job is to show activity or passage, without establishing identity.
 - Sites where disk, bandwidth or mobile data is the tight limit.
 
 ## When 5MP earns its cost
@@ -84,7 +84,7 @@ Analytics software needs a view where the object is large enough and clear enoug
 
 ## A simple rule
 
-Write the job each camera must do and the distance to the target. Run the calculator. Pick the lowest resolution that reaches the band you need with room to spare, and spend the saved money on a better lens position or a second view.
+Write the job each camera must do and the distance to the target. Run the calculator. Use the planning band to shortlist supported recording modes, then confirm the required task in representative recorded footage. Compare lens position, lighting, an additional view and storage before choosing; reaching a band alone does not establish the result.
 
 ## Frequently asked questions
 
