@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "b6e3c42a2791c9e1",
-   "last_changed": "2026-12-04"
+   "hash": "7c8590a3d0e2e5aa",
+   "last_changed": "2026-12-08"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -197,8 +197,8 @@
    "last_changed": "2026-11-30"
   },
   "/ppe-kit-detection": {
-   "hash": "06d7be2fbe364e81",
-   "last_changed": "2026-11-30"
+   "hash": "59fe0259b2e50a9b",
+   "last_changed": "2026-12-08"
   },
   "/retail-shop-security": {
    "hash": "2dc03db523a6e0cd",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "2335c1a6a1295c51",
-   "last_changed": "2026-12-04"
+   "hash": "2100262bee91bb3c",
+   "last_changed": "2026-12-08"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "a90a78954f8169de",
-   "last_changed": "2026-12-04"
+   "hash": "ab3b07e8594802bd",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-amritsar": {
-   "hash": "45e4814fb1873b06",
-   "last_changed": "2026-12-04"
+   "hash": "62279c8d8bf1f148",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "2e9a02d2c6d37059",
-   "last_changed": "2026-12-04"
+   "hash": "eebda29d0b750a49",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-patiala": {
-   "hash": "082c8ca10bca34b6",
-   "last_changed": "2026-12-04"
+   "hash": "58310b15490a22c6",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-bathinda": {
-   "hash": "f7dd6e01fd2d4ff7",
-   "last_changed": "2026-12-04"
+   "hash": "8bbfe4403f640820",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "20854d989cc9bf77",
-   "last_changed": "2026-12-04"
+   "hash": "18b606734a250af3",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-khanna": {
-   "hash": "f4bd35cd303f5b18",
-   "last_changed": "2026-12-04"
+   "hash": "6af930f746a3abd0",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-moga": {
-   "hash": "de2cc0648ebc7587",
-   "last_changed": "2026-12-04"
+   "hash": "e20092c619fd5cab",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "acd298de59d68305",
-   "last_changed": "2026-12-04"
+   "hash": "5079a196058a6e8d",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-batala": {
-   "hash": "8f8088fa969ba31c",
-   "last_changed": "2026-12-04"
+   "hash": "d041d099af8f2ff9",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "0896187aa5e070cd",
-   "last_changed": "2026-12-04"
+   "hash": "c62e35136e8940ba",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-noida": {
-   "hash": "ec9512438de47e7b",
-   "last_changed": "2026-12-04"
+   "hash": "8548a4012fa9bf21",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-gurugram": {
-   "hash": "2877adb4f621cb72",
-   "last_changed": "2026-12-04"
+   "hash": "93331a018c1e3f5b",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-mumbai": {
-   "hash": "6728fa441902b691",
-   "last_changed": "2026-12-04"
+   "hash": "05440472967f3b86",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "0290e87be65f5902",
-   "last_changed": "2026-12-04"
+   "hash": "f4947ac4c1bea19a",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-jaipur": {
-   "hash": "3635c0e0547f4e76",
-   "last_changed": "2026-12-04"
+   "hash": "19e39c548a6c618a",
+   "last_changed": "2026-12-08"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "8fd5bdeb7788e2fc",
-   "last_changed": "2026-12-04"
+   "hash": "b514417e9c9d3eef",
+   "last_changed": "2026-12-08"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -985,16 +985,16 @@
    "last_changed": "2026-12-04"
   },
   "/insights/cctv-for-pg-hostel-common-areas-privacy": {
-   "hash": "a8d935bdaf695297",
-   "last_changed": "2026-12-04"
+   "hash": "0714d664deacda13",
+   "last_changed": "2026-12-08"
   },
   "/insights/parking-basement-cctv-camera-placement": {
    "hash": "0bae8a9cc07dc6a4",
    "last_changed": "2026-12-04"
   },
   "/insights/cctv-camera-for-gym-placement-privacy": {
-   "hash": "4a475c4e29bd2d5b",
-   "last_changed": "2026-12-04"
+   "hash": "f60b8a90d8b8dbb0",
+   "last_changed": "2026-12-08"
   },
   "/insights/cctv-camera-layout-software-free-planners": {
    "hash": "7e101a6feca049aa",
@@ -1003,8 +1003,44 @@
   "/insights/cctv-camera-for-clinic-placement-privacy": {
    "hash": "b5bb95b13b845988",
    "last_changed": "2026-12-04"
+  },
+  "/insights/overtime-calculation-new-labour-code": {
+   "hash": "e884bba881ad5d52",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/cctv-rack-size-nvr-switch-ups": {
+   "hash": "ad34164a767a2eaa",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/cctv-for-apartment-buildings-camera-plan": {
+   "hash": "a14e54ae2f1e681a",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/cctv-footage-retention-period-india": {
+   "hash": "e3f8f56a72afe337",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/cctv-camera-electricity-consumption-per-month": {
+   "hash": "50af00be494495c7",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/nvr-recording-settings-continuous-motion-schedule": {
+   "hash": "f57b0f8d7e3ec483",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/cctv-camera-for-farm-house-mobile-data": {
+   "hash": "5a269fa267a94f86",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/low-current-systems-design-what-package-includes": {
+   "hash": "8243614fbdd69659",
+   "last_changed": "2026-12-08"
+  },
+  "/insights/home-cctv-camera-placement-room-by-room": {
+   "hash": "2b8d14bde06ed671",
+   "last_changed": "2026-12-08"
   }
  },
- "snapshot_date": "2026-12-04",
+ "snapshot_date": "2026-12-08",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
