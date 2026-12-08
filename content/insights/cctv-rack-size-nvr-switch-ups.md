@@ -14,7 +14,7 @@ faqs:
   - q: "What does 4U, 6U or 9U mean?"
     a: "U is a rack unit, the height of one slot in a 19-inch rack. One U is 44.45 mm, or 1.75 inches, so a 9U cabinet has nine slots. The number tells you usable height only. Depth, load rating and ventilation are separate figures you check on the cabinet's datasheet."
   - q: "Will my NVR fit in a wall-mount CCTV rack?"
-    a: "Check three things on the datasheets: the recorder's height in U, its depth with the cables plugged into the back, and whether it has rack ears. Wall cabinets are often shallow, so a deep recorder may stop the door closing. Without ears it needs a fixed shelf, which takes a unit of its own."
+    a: "Check the recorder's mounting method, assembled height and depth with cables connected. Wall cabinets are often shallow. If a supported shelf is needed, check its load rating and the total shelf-plus-recorder height and clearances; do not automatically add a fixed extra 1U."
   - q: "Should the UPS go inside the CCTV rack?"
     a: "Only if it is a rack-mount model and the cabinet's load rating can carry it with its batteries. Batteries are heavy and a wall cabinet has a weight limit. Many small sites keep a tower UPS on the floor beside the rack and run its output up into the cabinet."
 ---
@@ -38,7 +38,7 @@ Start from the equipment list, not from a cabinet size. For a typical CCTV syste
 - **PoE switch.** Powers and connects the cameras. Many fit in 1U; check yours.
 - **NVR.** Height depends on the model and its number of hard disk bays. Some are 1U, some are taller, and some have no rack ears and need a shelf.
 - **Router or ISP modem.** Usually a desktop box, so it needs a shelf.
-- **UPS.** A rack-mount UPS takes one or two units, plus any battery pack. Many small sites keep a tower UPS outside the cabinet.
+- **UPS.** Take the height, depth, support and weight requirements from the exact rack-mount UPS and any battery packs; models are not limited to 1U or 2U. A supported tower UPS may be placed outside the cabinet in a suitable location.
 - **Fan or vent space.** Some cabinets have a roof fan; others need a fan panel or blank space.
 
 Take each height from the datasheet of the exact model, not from memory.
@@ -49,7 +49,7 @@ Our [sample deliverables page](/elv-consulting/sample-deliverables) shows a made
 
 Storage comes first, because it decides the recorder. With our [CCTV storage calculator](/calculators/cctv-storage), 12 cameras at an assumed 4 Mbps each, recording 24 hours a day for 30 days, need 15.55 TB of footage, or 17.28 TB of disk if a tenth of the space is kept free. Use the bitrate your own recorder reports; it changes the answer.
 
-That much disk needs several drives, so the recorder will be a multi-bay model. Check its height before you pick the cabinet.
+That capacity does not by itself determine the number of drives. Check the exact recorder's supported disk models and per-drive capacity, usable storage and any redundancy requirement. The table below assumes a multi-bay recorder for the sample; check the selected model's height before choosing the cabinet.
 
 | Item | Units | Note |
 | --- | --- | --- |
@@ -62,17 +62,17 @@ That much disk needs several drives, so the recorder will be a multi-bay model. 
 | Spare | 2U | Airflow and the next cameras |
 | **Total** | **9U** | Tower UPS kept on the floor |
 
-With a rack-mount UPS inside, the total becomes 10U or 11U, so the next common size, 12U, is the sensible choice. The table is there to show the method: list, add, then add spare.
+If the selected UPS assembly adds an assumed 1U or 2U, this example totals 10U or 11U and a 12U cabinet is a candidate. Confirm the actual UPS, batteries, clearances, depth and load before choosing it. The table shows the method, not a universal cabinet size.
 
 ## Check depth before you buy
 
 Height is the number people quote. Depth is the one that causes trouble. Wall cabinets are often sold in depths such as 450 mm and 600 mm, and a recorder with power and network cables plugged into its back needs more room than its own body.
 
-Take the deepest device, add space for the rear cables to bend, and compare that with the cabinet's usable depth, not its outside size. If the recorder has no rack ears, the shelf it sits on also takes a unit, so add it to the list.
+Take the deepest device, add space for the rear cables to bend, and compare that with the cabinet's usable depth, not its outside size. If the recorder needs a shelf, include the supported shelf, recorder and required clearances as one measured assembly in the layout.
 
 ## Heat, power and weight
 
-A PoE switch feeding many cameras runs warm, and the recorder's disks add more heat. A closed cabinet in a warm room traps it. Plan ventilation from the start: a roof fan, vent slots or a fan panel, and keep the spare units so air can move.
+A PoE switch and recorder add heat. Plan the cabinet and equipment airflow path, room conditions and manufacturer clearances together. Fans, vents or blanking panels depend on that layout; spare U alone does not establish cooling. Check operating temperatures under the intended load.
 
 Count power sockets as well. The switch, recorder, router and fan each need one, so plan a power strip inside the cabinet. Our guide to the [PoE switch power budget](/insights/poe-switch-cctv-camera-power-budget) shows how to check what the switch can feed, and the [CCTV power backup checklist](/insights/cctv-power-backup-checklist) covers what the UPS must keep running.
 
@@ -106,7 +106,7 @@ U is a rack unit, the height of one slot in a 19-inch rack. One U is 44.45 mm, o
 
 ### Will my NVR fit in a wall-mount CCTV rack?
 
-Check three things on the datasheets: the recorder's height in U, its depth with the cables plugged into the back, and whether it has rack ears. Wall cabinets are often shallow, so a deep recorder may stop the door closing. Without ears it needs a fixed shelf, which takes a unit of its own.
+Check the recorder's mounting method, assembled height and depth with cables connected. Wall cabinets are often shallow. If a supported shelf is needed, check its load rating and the total shelf-plus-recorder height and clearances; do not automatically add a fixed extra 1U.
 
 ### Should the UPS go inside the CCTV rack?
 

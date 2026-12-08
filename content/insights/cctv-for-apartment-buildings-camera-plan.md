@@ -12,11 +12,11 @@ faqs:
   - q: "How many CCTV cameras does an apartment building need?"
     a: "Count by area, not by a round number. List the gate, ground lobby, each lift lobby, lift cars, stair exits, basement parking, perimeter and terrace door, and give each camera one job. In our worked example a single 10-floor tower came to 30 cameras; your layout decides your number."
   - q: "Can a housing society put CCTV in common areas?"
-    a: "Common-area cameras are usually a committee decision recorded in the minutes, not one resident's choice. Point them at shared spaces only, mask any view into a flat's door or window, and put up a notice that the area is recorded. Check your society's bye-laws for the approval steps."
+    a: "Check the society's bye-laws, required approvals and applicable privacy requirements, and record the agreed common-area purpose and views. Avoid filming into homes. Verify any supported masking across live, recorded and exported footage, and provide the required notices; a committee decision or mask alone does not settle every requirement."
   - q: "Who can view CCTV footage in an apartment society?"
     a: "Decide it in writing. A workable policy names the few people who can view or export footage, logs every export with the date and reason, and asks residents to request footage through a simple form. Police requests go through the named person and are recorded the same way."
   - q: "How long should a society keep CCTV footage?"
-    a: "Choose a period long enough that an incident reported late can still be checked, then size the hard disks for it with a storage calculator. Check the date of the oldest recording each month, because a recorder can overwrite sooner than planned when a camera's bitrate rises."
+    a: "Agree a retention period after checking applicable requirements and incident-preservation needs, then estimate storage. Check each camera's oldest playable footage, sample playback across the required period and investigate gaps; one old timestamp does not prove continuous coverage. Recheck after bitrate or schedule changes."
 ---
 
 The committee approves a CCTV budget. A vendor proposes 16 cameras and a recorder. Six months later a parcel goes missing from the seventh floor, and nobody can say who went up: the cameras watch the gate and the parking, but not the lift lobbies.
@@ -62,7 +62,7 @@ Decide what stays on during a power cut: at least the recorder, the switches and
 
 ## Privacy: what the cameras should not see
 
-Shared areas are the job. Flats are not. When a lift-lobby camera also sees a flat's door or a neighbour's window, mask that part of the image in the recorder. Keep cameras out of gym changing areas, toilets and any space where people expect privacy. Put a clear notice at the gate and in the lobby that the area is recorded.
+Shared areas are the job. Flats are not. Position the camera to avoid views into homes and other private spaces. Where a supported privacy mask is needed, check it on the actual live streams, recordings, snapshots and exports, including alternate streams and authorised unmasked access; a recorder display mask alone does not establish this. Keep cameras out of gym changing areas, toilets and other private spaces. Confirm applicable approvals, privacy requirements and notices before use.
 
 Write the camera list, with each view, into the committee minutes. It answers the resident who asks why a camera points at their corridor.
 
@@ -78,7 +78,7 @@ Most society disputes are about access, not cameras. Agree these points in writi
 
 ## Keep it working
 
-A camera that stopped recording in March is found in June, when someone needs it. Once a month, someone should check that every camera shows live video, that each one is recording, the date of the oldest footage, and that the recorder's clock is right. Put the same checks into the maintenance contract; our guide to what a [CCTV AMC should include](/insights/cctv-amc-what-should-it-include) lists the rest.
+A camera that stopped recording in March may only be noticed in June. At the agreed review interval and after faults or configuration changes, check every required camera's live view, recording destination and schedule, clock, oldest playable footage and sampled playback across the required period. Investigate gaps and verify an authorised sample export. Put these checks into the maintenance contract; our guide to what a [CCTV AMC should include](/insights/cctv-amc-what-should-it-include) lists the rest.
 
 ## Frequently asked questions
 
@@ -88,7 +88,7 @@ Count by area, not by a round number. List the gate, ground lobby, each lift lob
 
 ### Can a housing society put CCTV in common areas?
 
-Common-area cameras are usually a committee decision recorded in the minutes, not one resident's choice. Point them at shared spaces only, mask any view into a flat's door or window, and put up a notice that the area is recorded. Check your society's bye-laws for the approval steps.
+Check the society's bye-laws, required approvals and applicable privacy requirements, and record the agreed common-area purpose and views. Avoid filming into homes. Verify any supported masking across live, recorded and exported footage, and provide the required notices; a committee decision or mask alone does not settle every requirement.
 
 ### Who can view CCTV footage in an apartment society?
 
@@ -96,6 +96,6 @@ Decide it in writing. A workable policy names the few people who can view or exp
 
 ### How long should a society keep CCTV footage?
 
-Choose a period long enough that an incident reported late can still be checked, then size the hard disks for it with a storage calculator. Check the date of the oldest recording each month, because a recorder can overwrite sooner than planned when a camera's bitrate rises.
+Agree a retention period after checking applicable requirements and incident-preservation needs, then estimate storage. Check each camera's oldest playable footage, sample playback across the required period and investigate gaps; one old timestamp does not prove continuous coverage. Recheck after bitrate or schedule changes.
 
 [Ask for a free feasibility check](#dealer).
