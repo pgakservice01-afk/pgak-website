@@ -66,7 +66,7 @@ If the cameras, recorder and router have backup power but the PoE switch does no
 
 AI video analytics uses the video a camera can reliably deliver. Before adding an alert rule, confirm the feed is stable, the image is usable at the relevant point, and the switch can support the existing estate consistently.
 
-That is why a compatibility review should include the camera view, recording path and network—not only the camera model. PGAK can assess a compatible existing setup through its [AI surveillance system](/ai-surveillance-system) rather than assuming a full camera replacement is needed.
+That is why a compatibility review should include the camera view, recording path and network—not only the camera model. PGAK can assess a compatible existing setup through its [AI surveillance system](/video-analytics-software) rather than assuming a full camera replacement is needed.
 
 ## Keep a cabinet record
 

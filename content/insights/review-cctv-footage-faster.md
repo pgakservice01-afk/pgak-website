@@ -74,7 +74,7 @@ AI Alerto by PGAK has not established replacement recording, playback or retenti
 
 ## 6. Preserve the original and confirm any handoff
 
-For an authorized export, retain an unedited original copy with its camera and time context. Keep a separate working copy for annotations. Confirm that the exported material plays in the intended viewing tool before treating the handoff as complete. Our [CCTV export guide](/insights/download-cctv-footage-to-usb-keep-original) covers practical checks. Review the actual retention configuration rather than assuming a fixed number of days; see [CCTV storage and retention](/insights/cctv-footage-storage-how-many-days).
+For an authorized export, retain an unedited original copy with its camera and time context. Keep a separate working copy for annotations. Confirm that the exported material plays in the intended viewing tool before treating the handoff as complete. Our [CCTV export guide](/insights/download-cctv-footage-to-usb-keep-original) covers practical checks. Review the actual retention configuration rather than assuming a fixed number of days; see [CCTV storage and retention](/insights/cctv-storage-how-many-days).
 
 Before sharing footage for technical assessment, confirm permission, the receiving reviewer, permitted transfer route and handling arrangements. Agree receipt and playback acknowledgement. This guide does not establish a PGAK upload service or an automatic acceptance workflow.
 
@@ -82,7 +82,7 @@ Before sharing footage for technical assessment, confirm permission, the receivi
 
 State the question you need the footage to answer, the camera or recorder model and firmware if known, the relevant interval and whether it plays locally. Identify the proposed search method and any known gaps. A usable live stream alone is insufficient to establish archive import or search compatibility.
 
-[Video analytics for existing CCTV](/insights/video-analytics-software-for-existing-cctv) explains initial suitability checks; [DVR versus NVR](/insights/dvr-vs-nvr-which-do-you-have) helps identify the recorder. [Request a CCTV assessment](/free-audit) to discuss the requirement and appropriate next checks. Installers and dealers can use the separate [partner enquiry](/partners) route.
+[Video analytics for existing CCTV](/insights/add-ai-to-existing-cctv-cameras) explains initial suitability checks; [DVR versus NVR](/insights/dvr-vs-nvr-which-do-you-have) helps identify the recorder. [Request a CCTV assessment](/free-audit) to discuss the requirement and appropriate next checks. Installers and dealers can use the separate [partner enquiry](/partners) route.
 
 ## Frequently asked questions
 

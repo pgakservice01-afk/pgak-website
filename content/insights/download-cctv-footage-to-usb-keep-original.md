@@ -30,7 +30,7 @@ The recorder overwrites its oldest footage when the disk is full. If the clip ma
 2. Export the clip at once. Do not wait for a convenient day, because the original may be overwritten.
 3. Ask your installer whether the recorder can lock or protect a time range, if your model supports it.
 
-[How many days of CCTV footage you can keep](/insights/cctv-footage-storage-how-many-days) explains why old footage disappears, and [the CCTV storage calculator](/calculators/cctv-storage) helps you estimate it.
+[How many days of CCTV footage you can keep](/insights/cctv-storage-how-many-days) explains why old footage disappears, and [the CCTV storage calculator](/calculators/cctv-storage) helps you estimate it.
 
 ## Step 1: Pick a suitable USB drive
 

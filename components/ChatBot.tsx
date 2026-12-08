@@ -83,7 +83,7 @@ const TOPICS: Topic[] = [
     qHi: "📞 कॉल-बैक का अनुरोध करें",
     a: "Share your phone number, city and camera count through the enquiry form. Our team will contact you to clarify the use case and agree the next step, assessment scope and timing.",
     aHi: "पूछताछ फ़ॉर्म में अपना फ़ोन नंबर, शहर और कैमरों की संख्या बताएँ। हमारी टीम आपकी ज़रूरत समझकर अगला कदम और आकलन का दायरा व समय तय करने के लिए संपर्क करेगी।",
-    link: { href: "/#dealer", label: "Request a call back →", labelHi: "कॉल-बैक का अनुरोध करें →" },
+    link: { href: "/#assessment", label: "Request a call back →", labelHi: "कॉल-बैक का अनुरोध करें →" },
   },
   {
     id: "privacy",

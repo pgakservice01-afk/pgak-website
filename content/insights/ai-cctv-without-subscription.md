@@ -72,7 +72,7 @@ A seller who answers clearly and in writing is easier to trust than one who repe
 
 ## Check it with a test, not a brochure
 
-A short pilot on your own cameras tells you more than a feature list. Use real views, at the times that matter, and count the useful alerts and the wrong ones. The [evaluation method](/resources/evaluation-method) page shows one way to do this. Check also that your cameras can work with the system; [adding AI to existing CCTV](/insights/video-analytics-software-for-existing-cctv) is a useful start.
+A short pilot on your own cameras tells you more than a feature list. Use real views, at the times that matter, and count the useful alerts and the wrong ones. The [evaluation method](/resources/evaluation-method) page shows one way to do this. Check also that your cameras can work with the system; [adding AI to existing CCTV](/insights/add-ai-to-existing-cctv-cameras) is a useful start.
 
 ## Where PGAK fits
 

@@ -31,7 +31,7 @@ Open each important feed. Look for haze, dirt, cobwebs, a shifted angle, water i
 
 Warehouses change. Pallets, racks, banners and parked vehicles can block a view that was clear when the system was installed. At entrances, ask whether the view shows a person usefully, rather than only the top of their head.
 
-For an AI readiness review, placement and light matter as much as camera resolution. [PGAK's AI surveillance system](/ai-surveillance-system) is designed to assess a compatible existing feed before any alert rule is proposed.
+For an AI readiness review, placement and light matter as much as camera resolution. [PGAK's AI surveillance system](/video-analytics-software) is designed to assess a compatible existing feed before any alert rule is proposed.
 
 ### 3. Inspect the view after dark
 

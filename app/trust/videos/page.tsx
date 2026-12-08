@@ -84,7 +84,7 @@ export default function VideosPage() {
             </div>
 
             <div className="mt-14 text-center">
-              <Link href="/#dealer" className="btn btn-primary">
+              <Link href="/#assessment" className="btn btn-primary">
                 Get a free camera audit →
               </Link>
             </div>

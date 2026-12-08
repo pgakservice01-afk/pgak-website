@@ -22,10 +22,10 @@ import { usePathname } from "next/navigation";
 export default function StickyDemoCTA() {
   const pathname = usePathname();
   const [show, setShow] = useState(false);
-  const [href, setHref] = useState("/#dealer");
+  const [href, setHref] = useState("/#assessment");
 
   useEffect(() => {
-    setHref(document.getElementById("dealer") ? "#dealer" : "/#dealer");
+    setHref(document.getElementById("dealer") ? "#dealer" : "/#assessment");
 
     const onScroll = () => {
       const past = window.scrollY > window.innerHeight * 0.9;
