@@ -15,7 +15,7 @@ faqs:
   - q: "Do night vision cameras record colour?"
     a: "Standard infrared night mode records in black and white. Colour at night needs a low-light sensor and some available light, or a built-in white light. Colour at night is not the same as seeing in total darkness."
   - q: "Can a 2MP camera identify a person at night?"
-    a: "Only at a short distance, in good light and with a steady view. Night footage often shows less detail than day footage from the same camera, so test the exact spot after dark and review the recording, not the live picture."
+    a: "The 2MP label alone cannot establish identification or a distance limit. Lens and scene width, recorded detail, lighting, motion and the required task all matter. Test the actual spot after dark and review the recording; a short distance alone does not guarantee identification."
 ---
 
 A shopkeeper finds the shutter lock cut open. He plays back the night recording and sees a bright blur near the door and a dark outline at the edge. The camera did record, but the footage does not show a face, a bag or a number plate.
@@ -24,7 +24,7 @@ So can a CCTV camera see in the dark? Yes, in a way. The better question is how 
 
 ## The three ways cameras work at night
 
-**Infrared (IR) night mode.** Built-in infrared LEDs light the scene with light people cannot see. The camera removes its colour filter and records in black and white. This is the common method in dome and bullet cameras, and it is the one most buyers get.
+**Infrared (IR) night mode.** Built-in infrared LEDs light the scene with light people cannot see. On a camera with a mechanical day/night filter, the IR-cut filter moves out of the optical path and the camera records in black and white. This is the common method in dome and bullet cameras, and it is the one most buyers get.
 
 **Low-light colour.** A sensor built to gather more light, often with a wider lens opening, records colour when some light is present, such as a street lamp or a shop sign. With no light at all, many of these cameras fall back to infrared.
 
@@ -53,9 +53,9 @@ Moths, spiders and rain also catch the infrared light and throw bright streaks a
 
 ## Detail drops after dark
 
-Even when the picture looks bright, detail on the target falls. The camera raises its gain to cope, so the picture gets noisy, and the encoder then smooths it. Pixels per metre, the figure from our [CCTV lens calculator](/calculators/cctv-lens), is a daytime geometry figure. It does not account for noise at night.
+Even when the picture looks bright, detail on the target falls. The camera raises its gain to cope, so the picture gets noisy, and the encoder then smooths it. Pixels per metre, the figure from our [CCTV lens calculator](/calculators/cctv-lens), describes recorded pixel width relative to scene width. With the same view and recorded resolution, that geometry does not change just because it is dark; it does not measure noise, blur or usable detail.
 
-So treat the calculator result as the best case. A target that sits just inside the recognise band by day may drop below it at night. Leave margin, and read [resolution vs distance](/insights/camera-resolution-vs-distance) for how the bands work and where they stop being reliable.
+Use the calculator as a planning input. A view can retain the same calculated pixel density yet fail the recognition task at night because of noise, motion blur, glare or lighting. Leave margin and test the actual recording; [resolution vs distance](/insights/camera-resolution-vs-distance) explains the bands and their limits.
 
 ## How to test your own cameras
 
@@ -99,6 +99,6 @@ Standard infrared night mode records in black and white. Colour at night needs a
 
 ### Can a 2MP camera identify a person at night?
 
-Only at a short distance, in good light and with a steady view. Night footage often shows less detail than day footage from the same camera, so test the exact spot after dark and review the recording, not the live picture.
+The 2MP label alone cannot establish identification or a distance limit. Lens and scene width, recorded detail, lighting, motion and the required task all matter. Test the actual spot after dark and review the recording; a short distance alone does not guarantee identification.
 
 [Ask for a free feasibility check](#dealer).
