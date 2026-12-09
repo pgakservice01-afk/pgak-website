@@ -541,5 +541,196 @@
    "indoor"
   ],
   "scene": "A supermarket billing counter after closing with a conveyor belt, a barcode scanner and a closed till, aisles behind, a camera on the ceiling above the counter."
+ },
+ {
+  "id": "structured-cabling-patch-panel",
+  "tags": [
+   "cabling",
+   "patch-panel",
+   "rack",
+   "network",
+   "structured-cabling",
+   "server-room"
+  ],
+  "scene": "A neatly labelled network rack with a patch panel and bundled blue cables in a small Indian office server room, soft overhead light, no screens."
+ },
+ {
+  "id": "cable-pulling-conduit-site",
+  "tags": [
+   "cabling",
+   "conduit",
+   "construction",
+   "installation",
+   "technician",
+   "electrical"
+  ],
+  "scene": "Bundles of network cable being pulled through grey PVC conduit along a half-finished concrete wall at an Indian commercial building site, hands only, no faces."
+ },
+ {
+  "id": "floor-plan-camera-markup",
+  "tags": [
+   "design",
+   "layout",
+   "floor-plan",
+   "drawing",
+   "camera-placement",
+   "planning",
+   "elv"
+  ],
+  "scene": "A printed architectural floor plan on a desk with coloured pencil circles and arcs marking camera positions, a scale ruler and pencil beside it, no readable text."
+ },
+ {
+  "id": "shop-without-wifi-dvr",
+  "tags": [
+   "shop",
+   "dvr",
+   "offline",
+   "small-business",
+   "recorder",
+   "counter",
+   "storage"
+  ],
+  "scene": "A small Indian kirana shop counter seen from the side with a compact DVR box on a shelf beneath it, cables tidied, daytime, no people's faces."
+ },
+ {
+  "id": "network-switch-uplink-fibre",
+  "tags": [
+   "network",
+   "switch",
+   "fibre",
+   "uplink",
+   "bandwidth",
+   "rack",
+   "poe"
+  ],
+  "scene": "Close view of a rack-mounted network switch with fibre uplink cables and several ethernet cables plugged in, status LEDs glowing, dim equipment room."
+ },
+ {
+  "id": "villa-gate-gulf-evening",
+  "tags": [
+   "villa",
+   "gate",
+   "gulf",
+   "residential",
+   "perimeter",
+   "evening",
+   "elv"
+  ],
+  "scene": "A tall beige villa boundary wall and metal gate in a Gulf-style residential compound at dusk, a bullet camera mounted on the gate pillar, warm streetlight."
+ },
+ {
+  "id": "mall-corridor-ceiling-domes",
+  "tags": [
+   "mall",
+   "corridor",
+   "ceiling",
+   "dome-camera",
+   "retail",
+   "commercial",
+   "indoor"
+  ],
+  "scene": "A wide shopping mall corridor in India with dome cameras on a white ceiling, shop fronts blurred and closed, early morning, no readable signs."
+ },
+ {
+  "id": "hospital-nurse-station-night",
+  "tags": [
+   "hospital",
+   "nurse-station",
+   "night",
+   "healthcare",
+   "corridor",
+   "indoor"
+  ],
+  "scene": "An empty hospital nurse station at night with a ceiling dome camera, soft blue light, files stacked on the counter, no people."
+ },
+ {
+  "id": "factory-mezzanine-view",
+  "tags": [
+   "factory",
+   "mezzanine",
+   "overhead",
+   "camera",
+   "production",
+   "floor",
+   "coverage"
+  ],
+  "scene": "View from a steel mezzanine over an Indian factory floor with machines in rows, a bullet camera fixed to the railing in the foreground."
+ },
+ {
+  "id": "warehouse-yard-trucks-dawn",
+  "tags": [
+   "warehouse",
+   "yard",
+   "trucks",
+   "dawn",
+   "perimeter",
+   "logistics",
+   "outdoor"
+  ],
+  "scene": "A warehouse yard at dawn with two parked goods trucks and a pole-mounted camera overlooking the dock area, light mist, no readable text."
+ },
+ {
+  "id": "camera-mounting-bracket-wall",
+  "tags": [
+   "installation",
+   "bracket",
+   "mounting",
+   "wall",
+   "camera",
+   "hardware",
+   "outdoor"
+  ],
+  "scene": "Close-up of a camera wall-mount bracket being screwed onto a painted exterior wall, gloved hands and a cordless drill, no faces."
+ },
+ {
+  "id": "school-corridor-lockers",
+  "tags": [
+   "school",
+   "corridor",
+   "lockers",
+   "education",
+   "indoor",
+   "camera"
+  ],
+  "scene": "A quiet Indian school corridor with metal lockers and classroom doors, a dome camera on the ceiling, afternoon light, no students."
+ },
+ {
+  "id": "rooftop-camera-terrace",
+  "tags": [
+   "rooftop",
+   "terrace",
+   "camera",
+   "outdoor",
+   "residential",
+   "water-tank"
+  ],
+  "scene": "A residential rooftop terrace in India with a water tank and a bullet camera on a short pole looking over the parapet, clear morning sky."
+ },
+ {
+  "id": "elevator-machine-room",
+  "tags": [
+   "building",
+   "services",
+   "elv",
+   "equipment",
+   "room",
+   "cabling",
+   "utility"
+  ],
+  "scene": "A building services room with grey electrical panels, cable trays along the ceiling and a small wall-mounted network cabinet, fluorescent light, no labels readable."
+ },
+ {
+  "id": "gated-community-guard-booth",
+  "tags": [
+   "gated",
+   "community",
+   "guard",
+   "booth",
+   "visitor",
+   "entry",
+   "boom-barrier",
+   "residential"
+  ],
+  "scene": "A guard booth beside a boom barrier at the entrance of an Indian gated community, evening, a camera on the booth roof, no people visible."
  }
 ]
