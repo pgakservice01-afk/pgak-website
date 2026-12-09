@@ -10,8 +10,10 @@
    "revert_rule": "Per page: if clicks fall more than 30% with no Google update, revert that page's title only (needs a working session: the commit touched many pages).",
    "checks": [
     {
-     "date": "2026-12-09",
-     "result": null
+     "date": "2026-12-16",
+     "result": null,
+     "waited": 1,
+     "last_note": "December 2026 spam update began 8 Dec and is still rolling out (up to a week), so the check moves on 7 days. Numbers so far, site-wide: 26 Nov-7 Dec 17 clicks / 1,931 impressions vs 13-24 Nov 8 / 681. No page had 10+ clicks before (home 3 -> 3), so no page qualifies for a revert. Baseline window overlaps the November 2026 core update (10-24 Nov)."
     },
     {
      "date": "2026-12-25",
