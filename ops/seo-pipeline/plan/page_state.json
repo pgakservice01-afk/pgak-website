@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "41817ae2d66a4e98",
-   "last_changed": "2026-12-09"
+   "hash": "37bfade249b5c078",
+   "last_changed": "2026-12-10"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "3efab6763caa46af",
-   "last_changed": "2026-12-09"
+   "hash": "065a36f79a18a4fb",
+   "last_changed": "2026-12-10"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "052d53296558ecbf",
-   "last_changed": "2026-12-09"
+   "hash": "58e234fb09ded5d4",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-amritsar": {
-   "hash": "bc657699d553125e",
-   "last_changed": "2026-12-09"
+   "hash": "f85f746344ec145a",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "19400b42559c90a1",
-   "last_changed": "2026-12-09"
+   "hash": "345ac9262ba87824",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-patiala": {
-   "hash": "33ac2571b8acd0d7",
-   "last_changed": "2026-12-09"
+   "hash": "791588df26de472a",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-bathinda": {
-   "hash": "142c0a425716c190",
-   "last_changed": "2026-12-09"
+   "hash": "9db56d586861b359",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "142c57ae9bad9dc9",
-   "last_changed": "2026-12-09"
+   "hash": "6c00fb3fc1ba82fe",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-khanna": {
-   "hash": "69603db40c752894",
-   "last_changed": "2026-12-09"
+   "hash": "d03d74a7f3e1d84b",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-moga": {
-   "hash": "7081c7f626762103",
-   "last_changed": "2026-12-09"
+   "hash": "c373a3bf851708b1",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "fe4a347e10c30a37",
-   "last_changed": "2026-12-09"
+   "hash": "ea1be49dfe5bab79",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-batala": {
-   "hash": "87fdc4d46b965fa7",
-   "last_changed": "2026-12-09"
+   "hash": "10c53b68a37f79b1",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "cae3ed5dbdee0b1c",
-   "last_changed": "2026-12-09"
+   "hash": "331226991a8f13f0",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-noida": {
-   "hash": "73a564f803401de2",
-   "last_changed": "2026-12-09"
+   "hash": "59b99365092685c0",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-gurugram": {
-   "hash": "bf2746ad9def6931",
-   "last_changed": "2026-12-09"
+   "hash": "9fe743103d97dd7a",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-mumbai": {
-   "hash": "28cc026712cd03c2",
-   "last_changed": "2026-12-09"
+   "hash": "0ce4318e56739b21",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "a542ecd28ee35835",
-   "last_changed": "2026-12-09"
+   "hash": "8c1ec5623e5e6d78",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-jaipur": {
-   "hash": "320f935aae8c4850",
-   "last_changed": "2026-12-09"
+   "hash": "e4d7d0c77f8f0f96",
+   "last_changed": "2026-12-10"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "c19a72404a3ab51c",
-   "last_changed": "2026-12-09"
+   "hash": "7c5ddaaedc9e499a",
+   "last_changed": "2026-12-10"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1051,8 +1051,20 @@
   "/insights/dome-vs-bullet-cctv-camera": {
    "hash": "5b0b64d07bebf31b",
    "last_changed": "2026-12-09"
+  },
+  "/insights/structured-cabling-for-cctv-design": {
+   "hash": "48a53195065bff3d",
+   "last_changed": "2026-12-10"
+  },
+  "/insights/how-to-take-cctv-footage-backup": {
+   "hash": "741c8237c797848e",
+   "last_changed": "2026-12-10"
+  },
+  "/insights/cctv-camera-without-dvr": {
+   "hash": "33a59abe0262d3f6",
+   "last_changed": "2026-12-10"
   }
  },
- "snapshot_date": "2026-12-09",
+ "snapshot_date": "2026-12-10",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
