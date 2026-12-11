@@ -4,6 +4,7 @@ export const SITE_TYPES = [
   "Warehouse",
   "Office",
   "Retail",
+  "Restaurant / café",
   "Multiple sites",
 ] as const;
 export const PROBLEMS = [
@@ -14,6 +15,7 @@ export const PROBLEMS = [
   "Camera-feed health",
   "Loading / object counting",
   "Safety / PPE feasibility review",
+  "Table-view feasibility review",
 ] as const;
 export type ReadinessInput = { site: string; cameras: string; problem: string };
 export function readinessChecklist(input: ReadinessInput) {
@@ -23,6 +25,11 @@ export function readinessChecklist(input: ReadinessInput) {
     "Name the agreed event reviewer, responder and backup; define retention, then test notification receipt and acknowledgement.",
   ];
   const checks: Record<string, string[]> = {
+    "Table-view feasibility review": [
+      "Choose one table and define the observation you need. A seated or vacant view does not establish service completion, payment or a table being ready; agree a separate staff confirmation for readiness.",
+      "Review a permissioned sample with seated guests, passers-by, staff visits, temporary absences and blocked views. Agree an unknown state when the table cannot be assessed, and record false changes, misses and delays against a human reference.",
+      "Confirm the exact camera and recorder models plus authorised stream access; Wi-Fi connectivity or a phone viewing app alone does not establish compatibility. Table states and any POS or reservation connection must be demonstrated and agreed separately.",
+    ],
     "Perimeter events": [
       "Mark the zone and operating hours; include legitimate workers and deliveries in tests.",
       "Check night lighting, glare, rain, vegetation and occluded approaches.",

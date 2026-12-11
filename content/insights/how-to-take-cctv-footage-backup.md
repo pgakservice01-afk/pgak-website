@@ -13,7 +13,7 @@ faqs:
   - q: "How big a pen drive do I need for CCTV footage?"
     a: "Work it out from the recorded bitrate: cameras x bitrate x seconds / 8. At 2 Mbps, one camera makes about 0.9 GB an hour, so four cameras for 30 minutes need about 1.8 GB. Read your own bitrate from the recorder's stream settings."
   - q: "How long does CCTV footage stay before it is overwritten?"
-    a: "It depends on the disk size, the number of cameras and the recorded bitrate. When the disk is full, the recorder overwrites the oldest footage. Work out your own retention with a storage calculator, and export important clips at once instead of waiting."
+    a: "It depends on storage capacity, recording schedules and recorded bitrate. With loop overwrite enabled, older footage is replaced when its allocated storage fills; other settings may stop recording. Check the actual configuration and export important clips promptly."
   - q: "Should I hand over the original recorder or a copy?"
     a: "Export a copy first and keep the recorder running or switched off safely, as advised for your case. If the matter may reach a court or the police, note the date, time and who exported it, and read the evidence guidance before editing anything."
 ---
@@ -24,7 +24,7 @@ This post walks through taking a backup from a DVR or NVR to a pen drive, how to
 
 ## Act first: decide what to copy
 
-Do not wait for the police or the insurer to ask. Footage is overwritten when the disk fills, and the oldest recordings go first. Export the relevant clips as soon as you know they matter.
+Do not wait for the police or the insurer to ask. With loop overwrite enabled, older footage can be replaced when allocated storage fills. Export the relevant clips as soon as you know they matter.
 
 Before you plug anything in, write down three things:
 
@@ -59,10 +59,10 @@ The arithmetic is simple. Bitrate in megabits per second, times the number of ca
 | 1 | 1 hour | 0.9 GB |
 | 4 | 30 minutes | 1.8 GB |
 | 4 | 2 hours | 7.2 GB |
-| 8 | 4 hours | 14.4 GB |
+| 8 | 4 hours | 28.8 GB |
 | 16 | 24 hours | 345.6 GB |
 
-The last row is the calculator's default case of 16 cameras at 2 Mbps for 24 hours. A pen drive will not hold it, so export only the window that matters, or use an external hard disk.
+The last row is the calculator's default case of 16 cameras at 2 Mbps for 24 hours. It requires about 345.6 GB before overhead. Check the actual free capacity and the recorder's supported USB device and file-system limits; use a suitably sized supported drive or export the relevant window.
 
 Leave headroom on the drive. If the table says 7.2 GB, use a drive that is at least twice that size, and make sure its file system accepts big files.
 
@@ -87,7 +87,7 @@ Keep a short note: who exported it, the date and time, which recorder and camera
 
 Most backup panics happen because retention was never calculated. If the disk holds three days and the matter is discovered on day five, the footage is gone.
 
-Work out the days your disk actually holds, from the camera count and the recorded bitrate. If that number is shorter than your risk needs, add disk, lower the bitrate on cameras that do not need it, or record on motion where the site allows. The recorder, not any analytics software, decides how long footage is kept.
+Work out the days your disk actually holds, from the camera count and the recorded bitrate. If that number is shorter than your risk needs, add disk, lower the bitrate on cameras that do not need it, or record on motion where the site allows. Retention depends on each configured recording destination, its capacity and its policy. A recorder, camera card, VMS or cloud service can have a different archive; an analytics label alone does not establish retention.
 
 ## Frequently asked questions
 
@@ -101,7 +101,7 @@ Work it out from the recorded bitrate: cameras x bitrate x seconds / 8. At 2 Mbp
 
 ### How long does CCTV footage stay before it is overwritten?
 
-It depends on the disk size, the number of cameras and the recorded bitrate. When the disk is full, the recorder overwrites the oldest footage. Work out your own retention with a storage calculator, and export important clips at once instead of waiting.
+It depends on storage capacity, recording schedules and recorded bitrate. With loop overwrite enabled, older footage is replaced when its allocated storage fills; other settings may stop recording. Check the actual configuration and export important clips promptly.
 
 ### Should I hand over the original recorder or a copy?
 

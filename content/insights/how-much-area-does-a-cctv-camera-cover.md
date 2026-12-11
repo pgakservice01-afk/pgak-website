@@ -13,7 +13,7 @@ faqs:
   - q: "Does a higher resolution camera cover more area?"
     a: "Not by itself. The lens angle sets the width. Higher resolution puts more pixels across that same width, so people stay clearer at a greater distance. The two work together."
   - q: "How do I check what my camera really covers?"
-    a: "Use the horizontal angle on the datasheet, then confirm on site. Stand a person at the far point you care about, view the live picture and check the face or clothing detail you need. Calculators give the best case, not the real scene."
+    a: "Use the datasheet angle and selected recording mode, then verify representative recorded footage at the relevant distance and lighting. Include the movement expected in the real task. Calculations are planning aids, not proof of usable detail."
 ---
 
 ## Coverage is a width at a distance
@@ -39,7 +39,7 @@ The pixel count then spreads across that width. A 4 MP camera (2560 pixels acros
 
 ## A worked table
 
-These numbers come from the geometry used in our [lens calculator](/calculators/cctv-lens). The inputs: a 1/2.8 inch sensor (about 5.6 mm wide), a camera mounted 3 m high, and a target at 1.6 m, which is roughly a person's face. The lens is treated as ideal, so real results are slightly worse.
+These numbers come from the geometry used in our [lens calculator](/calculators/cctv-lens). The inputs: a 1/2.8 inch sensor (about 5.6 mm wide), a camera mounted 3 m high, and a target at 1.6 m, which is roughly a person's face. These are illustrative geometric assumptions, not a guaranteed best case. The actual sensor crop, lens distortion, camera aim and selected recording mode can change both coverage and usable detail.
 
 | Lens | Resolution | Distance | Scene width | Pixels per metre |
 | --- | --- | --- | --- | --- |
@@ -62,11 +62,11 @@ The calculator uses commonly cited planning values for what a picture is good fo
 | See that someone is there | about 25 pixels per metre |
 | See clothing and actions | about 62 pixels per metre |
 | Recognise a known person | about 125 pixels per metre |
-| Identify a person or read a plate | about 250 pixels per metre |
+| Human identification planning | about 250 pixels per metre |
 
-These are planning values, not a promise. Light, motion and compression take detail away. Test on site before you rely on a camera for identification.
+These DORI values are planning guidelines for human viewing, not an automatic recognition or plate-reading specification. [Axis explains the pixel-density model](https://whitepapers.axis.com/en-us/pixel-density-based-on-iec-62676-4-2014). [Plate capture has separate requirements](https://whitepapers.axis.com/en-us/license-plate-capture), including plate size, motion, angle, lighting and exposure. Verify the recorded result for the actual task.
 
-Now compare with the table. A 2.8 mm, 4 MP camera at 10 m gives 127 pixels per metre. That suits "recognise a known person" in good light, but not identification. At 20 m with the 6 mm lens, 137 is similar. To identify people at the gate, you would need to bring the target closer or use a narrower lens.
+Now compare with the table. A 2.8 mm, 4 MP camera at 10 m gives 127 pixels per metre. That is close to the 125 pixels-per-metre human-recognition planning value; it does not prove a particular person can be recognised, even in good light. At 20 m with the 6 mm lens, 137 is similar. To identify people at the gate, you would need to bring the target closer or use a narrower lens.
 
 ## Why one wide camera rarely does everything
 
@@ -79,7 +79,7 @@ For where each camera might go, see the [mounting height guide](/insights/cctv-c
 
 ## Things the calculation does not show
 
-The table is a best case. Check these on site:
+The table is an illustrative model. Check these on site:
 
 - **Lens distortion.** Wide lenses bend the image at the edges, so a datasheet angle beats one computed from focal length.
 - **Obstructions.** Pillars, racks, shutters and trees remove parts of the scene.
@@ -108,6 +108,6 @@ Not by itself. The lens angle sets the width. Higher resolution puts more pixels
 
 ### How do I check what my camera really covers?
 
-Use the horizontal angle on the datasheet, then confirm on site. Stand a person at the far point you care about, view the live picture and check the face or clothing detail you need. Calculators give the best case, not the real scene.
+Use the datasheet angle and selected recording mode, then verify representative recorded footage at the relevant distance and lighting. Include the movement expected in the real task. Calculations are planning aids, not proof of usable detail.
 
 [Ask for a free feasibility check](#dealer).
