@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "37bfade249b5c078",
-   "last_changed": "2026-12-10"
+   "hash": "be10b7986c4c228f",
+   "last_changed": "2026-12-11"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "065a36f79a18a4fb",
-   "last_changed": "2026-12-10"
+   "hash": "0aaeefbec3e343aa",
+   "last_changed": "2026-12-11"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,44 +425,44 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "58e234fb09ded5d4",
-   "last_changed": "2026-12-10"
+   "hash": "ab91fbd06a4a4617",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-amritsar": {
-   "hash": "f85f746344ec145a",
-   "last_changed": "2026-12-10"
+   "hash": "313c7159a048c3b6",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "345ac9262ba87824",
-   "last_changed": "2026-12-10"
+   "hash": "b93812bd1aa06e1d",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-patiala": {
-   "hash": "791588df26de472a",
-   "last_changed": "2026-12-10"
+   "hash": "a2f84a32d9ed37ac",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-bathinda": {
-   "hash": "9db56d586861b359",
-   "last_changed": "2026-12-10"
+   "hash": "e5bfbefedebc67a7",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "6c00fb3fc1ba82fe",
-   "last_changed": "2026-12-10"
+   "hash": "b3cf02f6a9381276",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-khanna": {
-   "hash": "d03d74a7f3e1d84b",
-   "last_changed": "2026-12-10"
+   "hash": "b79eff4425289330",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-moga": {
-   "hash": "c373a3bf851708b1",
-   "last_changed": "2026-12-10"
+   "hash": "ab413f344ee7d75e",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-hoshiarpur": {
    "hash": "ea1be49dfe5bab79",
    "last_changed": "2026-12-10"
   },
   "/ai-cctv-batala": {
-   "hash": "10c53b68a37f79b1",
-   "last_changed": "2026-12-10"
+   "hash": "00f8d422b1fd2dde",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-delhi-ncr": {
    "hash": "331226991a8f13f0",
@@ -485,12 +485,12 @@
    "last_changed": "2026-12-10"
   },
   "/ai-cctv-jaipur": {
-   "hash": "e4d7d0c77f8f0f96",
-   "last_changed": "2026-12-10"
+   "hash": "3e7651d418c5692d",
+   "last_changed": "2026-12-11"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "7c5ddaaedc9e499a",
-   "last_changed": "2026-12-10"
+   "hash": "811c7f4cdfbb3f03",
+   "last_changed": "2026-12-11"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1063,8 +1063,20 @@
   "/insights/cctv-camera-without-dvr": {
    "hash": "33a59abe0262d3f6",
    "last_changed": "2026-12-10"
+  },
+  "/insights/how-much-area-does-a-cctv-camera-cover": {
+   "hash": "a8571fbd69beed42",
+   "last_changed": "2026-12-11"
+  },
+  "/insights/cctv-camera-for-shop-without-wifi": {
+   "hash": "adbec9e38a058c28",
+   "last_changed": "2026-12-11"
+  },
+  "/insights/cctv-camera-backlight-wdr-entrance": {
+   "hash": "de345934de1976f4",
+   "last_changed": "2026-12-11"
   }
  },
- "snapshot_date": "2026-12-10",
+ "snapshot_date": "2026-12-11",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
