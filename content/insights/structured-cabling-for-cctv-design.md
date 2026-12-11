@@ -13,7 +13,7 @@ faqs:
   - q: "How long can a copper cable run to a CCTV camera be?"
     a: "Twisted-pair Ethernet is normally designed to a 100 m channel, which leaves about 90 m for the fixed cable once patch cords at both ends are counted. Beyond that, plan an intermediate switch or a fibre link. Check the limit your project's standard names."
   - q: "When should a CCTV design use fibre?"
-    a: "Use fibre for the links between comms rooms, floors and buildings, and for any camera position beyond the copper limit. Fibre also avoids carrying electrical faults between buildings. Camera outlets inside a floor usually stay on copper."
+    a: "Use fibre for the links between comms rooms, floors and buildings, and for any camera position beyond the copper limit. All-dielectric fibre cable avoids a conductive cable path; metallic armour or strength members require an appropriate bonding and grounding design. Camera outlets inside a floor usually stay on copper."
   - q: "What should a CCTV cabling design show on the drawings?"
     a: "Each outlet with an ID that matches the camera schedule, the route and containment it follows, the comms room it ends in, the cable type, and the run length. The rack layout and the test record format should be agreed before installation starts."
 ---
@@ -72,7 +72,7 @@ Do not treat this as a site check. Work out the power per switch on paper, as ou
 
 ## Fibre for the backbone
 
-Between comms rooms, between floors and between buildings, fibre is the normal choice. It carries the combined traffic of many cameras, covers long distances, and does not carry electrical faults from one building to another.
+Between comms rooms, between floors and between buildings, fibre is the normal choice. It carries the combined traffic of many cameras and can cover long distances. Specify the cable construction: all-dielectric cable avoids a conductive cable path, while metallic armour or strength members need an appropriate bonding and grounding design. [Corning explains this distinction](https://www.corning.com/catalog/coc/documents/application-engineering-notes/AEN140.pdf); the project designer must apply the local requirements.
 
 Design the backbone as part of the cabling plan: which rooms are linked, how many fibre cores are installed, and how many are kept spare. Adding cores later means pulling again, so an estimate of today's traffic is not enough. Our [bandwidth and cloud transfer calculator](/calculators/bandwidth-and-cloud-cost) shows how stream count and bitrate add up to a link size, and our [storage and retention calculator](/calculators/cctv-storage) does the same for recorder disks.
 
@@ -98,7 +98,7 @@ Twisted-pair Ethernet is normally designed to a 100 m channel, which leaves abou
 
 ### When should a CCTV design use fibre?
 
-Use fibre for the links between comms rooms, floors and buildings, and for any camera position beyond the copper limit. Fibre also avoids carrying electrical faults between buildings. Camera outlets inside a floor usually stay on copper.
+Use fibre for the links between comms rooms, floors and buildings, and for any camera position beyond the copper limit. All-dielectric fibre cable avoids a conductive cable path; metallic armour or strength members require an appropriate bonding and grounding design. Camera outlets inside a floor usually stay on copper.
 
 ### What should a CCTV cabling design show on the drawings?
 

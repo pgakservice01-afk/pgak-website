@@ -41,7 +41,7 @@ If you are not sure what you have, our guide to [telling a DVR from an NVR](/ins
 | Computer or mini PC software | A disk in that computer | The computer must stay on and be kept safe |
 | Live view only | Nowhere | Nothing to review after an event |
 
-Each option is real. None gives you what a recorder gives: one dedicated, always-on disk for all cameras.
+A dedicated recorder packages central recording in one appliance. A suitably configured computer can also record several cameras centrally; capacity, compatible streams, power and continuous operation still need checking.
 
 ## SD card: how many days does it hold?
 
@@ -79,7 +79,7 @@ If you go this way, set the PC to start recording by itself after a restart, put
 Without a recorder, you may lose:
 
 - one disk holding every camera, with a known number of days;
-- recording that continues when the camera or network fails;
+- a central archive separate from the camera. It can retain video already received, but cannot record new images from a failed camera or a broken camera-to-recorder link. Supported camera-side failover storage needs its own configuration and test;
 - simple export of a clip to a pen drive from one recorder menu;
 - an easy path to add more cameras later.
 

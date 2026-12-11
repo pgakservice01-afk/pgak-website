@@ -9,7 +9,7 @@ readTime: 5
 image: "/insights/covers/cctv-camera-backlight-wdr-entrance.webp"
 faqs:
   - q: "Why do people look dark in my CCTV at the door?"
-    a: "The camera is exposing for the bright outdoor light, so people in the shade of the doorway turn dark. It is a contrast problem, not a faulty camera. WDR, a different camera position or a change in lighting can help."
+    a: "A common cause is exposure favouring the bright background, leaving people in the doorway dark. Check the lens, settings and recorded scene before ruling out a fault. WDR, camera position or lighting changes may help."
   - q: "What is WDR in a CCTV camera?"
     a: "WDR, or wide dynamic range, helps a camera show both very bright and dark parts of one scene. Cameras do this in different ways, so check the maker's description and test the picture at your own entrance."
   - q: "Will switching on BLC fix a backlit entrance?"
@@ -18,7 +18,7 @@ faqs:
 
 ## The problem: a bright door and a dark person
 
-You look at the footage of your shop or gate. Outside is bright. People walking in appear as dark shapes. You cannot see a face. The camera is not broken. It is trying to expose one picture for a scene with a very bright part and a dark part.
+You look at the footage of your shop or gate. Outside is bright. People walking in appear as dark shapes. You cannot see a face. A common explanation is exposure struggling with bright and dark parts of the same scene; the picture alone does not rule out a fault.
 
 This is common at glass doors, gates facing the sun and shop fronts. It matters most where you need a face or a clear view of who entered.
 
@@ -66,7 +66,7 @@ Take a short clip at each time of day. Keep the clips only as your site allows. 
 
 ## Different from night problems
 
-Backlight is a daytime contrast problem. Dark footage at night is a different matter, covered in [can a CCTV camera see in the dark](/insights/can-cctv-camera-see-in-the-dark) and [testing night vision](/insights/how-to-test-cctv-night-vision). Do not mix the two when you test.
+Bright and dark areas can coexist by day or night. Night tests should also check low light, reflected IR and bright lamps; these may require different adjustments. See [can a CCTV camera see in the dark](/insights/can-cctv-camera-see-in-the-dark) and [testing night vision](/insights/how-to-test-cctv-night-vision), and record the lighting conditions for each test.
 
 ## Get the entrance right before you add cameras
 
@@ -76,7 +76,7 @@ An entrance is where you most need a clear picture. A few minutes of testing at 
 
 ### Why do people look dark in my CCTV at the door?
 
-The camera is exposing for the bright outdoor light, so people in the shade of the doorway turn dark. It is a contrast problem, not a faulty camera. WDR, a different camera position or a change in lighting can help.
+A common cause is exposure favouring the bright background, leaving people in the doorway dark. Check the lens, settings and recorded scene before ruling out a fault. WDR, camera position or lighting changes may help.
 
 ### What is WDR in a CCTV camera?
 
