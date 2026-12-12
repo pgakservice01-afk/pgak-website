@@ -732,5 +732,169 @@
    "residential"
   ],
   "scene": "A guard booth beside a boom barrier at the entrance of an Indian gated community, evening, a camera on the booth roof, no people visible."
+ },
+ {
+  "id": "cctv-cable-reel-site",
+  "tags": [
+   "cable",
+   "reel",
+   "coaxial",
+   "site",
+   "installation",
+   "conduit",
+   "construction"
+  ],
+  "scene": "A partly finished Indian commercial building interior with a reel of grey CCTV cable on the floor beside open PVC conduit along a bare brick wall, daylight from an unglazed window."
+ },
+ {
+  "id": "dvr-shelf-small-office",
+  "tags": [
+   "dvr",
+   "recorder",
+   "shelf",
+   "office",
+   "small",
+   "cabling",
+   "power"
+  ],
+  "scene": "A small Indian office storeroom shelf holding a black video recorder box, a router and a power strip with neatly tied cables, soft tube light, no screens on."
+ },
+ {
+  "id": "godown-interior-high-roof",
+  "tags": [
+   "godown",
+   "warehouse",
+   "roof",
+   "camera",
+   "sacks",
+   "storage",
+   "industrial"
+  ],
+  "scene": "A tall tin-roofed godown interior in Punjab with stacked jute sacks along both walls and a dome camera fixed high on a steel truss, dusty afternoon light."
+ },
+ {
+  "id": "shop-entrance-glare-morning",
+  "tags": [
+   "shop",
+   "entrance",
+   "glare",
+   "backlight",
+   "glass-door",
+   "camera",
+   "retail"
+  ],
+  "scene": "A small Indian shop seen from inside looking out through a glass door into bright morning sunlight, a dome camera on the ceiling near the door, strong backlight."
+ },
+ {
+  "id": "factory-boundary-wall-floodlight",
+  "tags": [
+   "factory",
+   "boundary",
+   "wall",
+   "floodlight",
+   "perimeter",
+   "night",
+   "camera"
+  ],
+  "scene": "A long factory boundary wall at night with floodlights and a bullet camera on a pole every few metres, empty road outside, no people."
+ },
+ {
+  "id": "pole-camera-junction-box-street",
+  "tags": [
+   "pole",
+   "junction-box",
+   "outdoor",
+   "street",
+   "camera",
+   "cabling",
+   "weatherproof"
+  ],
+  "scene": "A grey weatherproof junction box strapped to a steel pole under a bullet camera at a quiet Indian industrial street corner, overcast day."
+ },
+ {
+  "id": "loading-dock-forklift-evening",
+  "tags": [
+   "warehouse",
+   "loading-dock",
+   "forklift",
+   "evening",
+   "camera",
+   "logistics"
+  ],
+  "scene": "A warehouse loading dock in the evening with an idle forklift, pallets and a camera above the shutter, warm sodium lights, nobody present."
+ },
+ {
+  "id": "small-office-ceiling-dome",
+  "tags": [
+   "office",
+   "ceiling",
+   "dome",
+   "camera",
+   "interior",
+   "desks"
+  ],
+  "scene": "An empty small Indian office with four desks and chairs, a white dome camera on the false ceiling, late afternoon light through blinds."
+ },
+ {
+  "id": "cold-room-door-frost",
+  "tags": [
+   "cold-storage",
+   "door",
+   "frost",
+   "camera",
+   "industrial",
+   "temperature"
+  ],
+  "scene": "The insulated steel door of a cold storage room with light frost around its edge and a compact camera mounted above it, cool blue lighting."
+ },
+ {
+  "id": "hardware-store-aisle",
+  "tags": [
+   "hardware",
+   "store",
+   "aisle",
+   "retail",
+   "shelves",
+   "camera"
+  ],
+  "scene": "A narrow Indian hardware store aisle with shelves of pipes, taps and tools, a dome camera at the end of the aisle, fluorescent light, no people."
+ },
+ {
+  "id": "gulf-tower-lobby-security",
+  "tags": [
+   "gulf",
+   "tower",
+   "lobby",
+   "security",
+   "building",
+   "elv",
+   "camera"
+  ],
+  "scene": "A marble lobby of a residential tower in a Gulf city with a reception desk, turnstiles and ceiling dome cameras, evening, no people, no signage."
+ },
+ {
+  "id": "site-survey-tape-ladder",
+  "tags": [
+   "survey",
+   "site",
+   "ladder",
+   "measuring-tape",
+   "installation",
+   "wall",
+   "planning"
+  ],
+  "scene": "An aluminium ladder and a measuring tape against a plain wall in an Indian shop under fit-out, a camera bracket marked in pencil on the wall, daylight."
+ },
+ {
+  "id": "rack-patch-cords-close",
+  "tags": [
+   "rack",
+   "patch-cords",
+   "network",
+   "cabling",
+   "switch",
+   "elv"
+  ],
+  "scene": "Close view of a network rack with blue patch cords running from a patch panel into a switch, cable labels blank, cool LED light."
  }
 ]
