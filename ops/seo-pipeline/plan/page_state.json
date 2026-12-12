@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "be10b7986c4c228f",
-   "last_changed": "2026-12-11"
+   "hash": "9c262f10d3650ba2",
+   "last_changed": "2026-12-12"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "0aaeefbec3e343aa",
-   "last_changed": "2026-12-11"
+   "hash": "fe3ab1eb84477051",
+   "last_changed": "2026-12-12"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "ab91fbd06a4a4617",
-   "last_changed": "2026-12-11"
+   "hash": "26b1da1668cb2a78",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-amritsar": {
-   "hash": "313c7159a048c3b6",
-   "last_changed": "2026-12-11"
+   "hash": "31a7cc1f39a251a3",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "b93812bd1aa06e1d",
-   "last_changed": "2026-12-11"
+   "hash": "f1f9182a23cd1bf5",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-patiala": {
-   "hash": "a2f84a32d9ed37ac",
-   "last_changed": "2026-12-11"
+   "hash": "643dc94708d0570c",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-bathinda": {
-   "hash": "e5bfbefedebc67a7",
-   "last_changed": "2026-12-11"
+   "hash": "18fa79ad0174be05",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "b3cf02f6a9381276",
-   "last_changed": "2026-12-11"
+   "hash": "967ce8fe7d7d746b",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-khanna": {
-   "hash": "b79eff4425289330",
-   "last_changed": "2026-12-11"
+   "hash": "ffb69cbfe67fe7b0",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-moga": {
-   "hash": "ab413f344ee7d75e",
-   "last_changed": "2026-12-11"
+   "hash": "22941ae69fcdcdd2",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "ea1be49dfe5bab79",
-   "last_changed": "2026-12-10"
+   "hash": "956f31c61c29d178",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-batala": {
-   "hash": "00f8d422b1fd2dde",
-   "last_changed": "2026-12-11"
+   "hash": "4cc1492f6f1ef9da",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "331226991a8f13f0",
-   "last_changed": "2026-12-10"
+   "hash": "ffaf458de869d90d",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-noida": {
-   "hash": "59b99365092685c0",
-   "last_changed": "2026-12-10"
+   "hash": "248002630aa58c92",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-gurugram": {
-   "hash": "9fe743103d97dd7a",
-   "last_changed": "2026-12-10"
+   "hash": "b841623201c0eb13",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-mumbai": {
-   "hash": "0ce4318e56739b21",
-   "last_changed": "2026-12-10"
+   "hash": "4052bc871a6b9c78",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "8c1ec5623e5e6d78",
-   "last_changed": "2026-12-10"
+   "hash": "a9fc91767e2f83c3",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-jaipur": {
-   "hash": "3e7651d418c5692d",
-   "last_changed": "2026-12-11"
+   "hash": "05f96635230ced30",
+   "last_changed": "2026-12-12"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "811c7f4cdfbb3f03",
-   "last_changed": "2026-12-11"
+   "hash": "e7ddfb13d6d484ac",
+   "last_changed": "2026-12-12"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -893,8 +893,8 @@
    "last_changed": "2026-12-04"
   },
   "/insights/is-ai-cctv-legal-in-india-dpdp-act": {
-   "hash": "0542e1a8c9e4a994",
-   "last_changed": "2026-10-10"
+   "hash": "80a61c23ec15e3ac",
+   "last_changed": "2026-12-12"
   },
   "/insights/does-ai-cctv-work-without-internet": {
    "hash": "da7de602e31d8035",
@@ -1053,30 +1053,42 @@
    "last_changed": "2026-12-09"
   },
   "/insights/structured-cabling-for-cctv-design": {
-   "hash": "48a53195065bff3d",
-   "last_changed": "2026-12-10"
+   "hash": "76009b0867ef17d1",
+   "last_changed": "2026-12-12"
   },
   "/insights/how-to-take-cctv-footage-backup": {
-   "hash": "741c8237c797848e",
-   "last_changed": "2026-12-10"
+   "hash": "651b902cf910d3e3",
+   "last_changed": "2026-12-12"
   },
   "/insights/cctv-camera-without-dvr": {
-   "hash": "33a59abe0262d3f6",
-   "last_changed": "2026-12-10"
+   "hash": "04aa720ef9292439",
+   "last_changed": "2026-12-12"
   },
   "/insights/how-much-area-does-a-cctv-camera-cover": {
-   "hash": "a8571fbd69beed42",
-   "last_changed": "2026-12-11"
+   "hash": "0165499c54087d94",
+   "last_changed": "2026-12-12"
   },
   "/insights/cctv-camera-for-shop-without-wifi": {
-   "hash": "adbec9e38a058c28",
-   "last_changed": "2026-12-11"
+   "hash": "f826b096341fcd80",
+   "last_changed": "2026-12-12"
   },
   "/insights/cctv-camera-backlight-wdr-entrance": {
-   "hash": "de345934de1976f4",
-   "last_changed": "2026-12-11"
+   "hash": "c81d892ab95057c7",
+   "last_changed": "2026-12-12"
+  },
+  "/insights/cctv-camera-wiring-diagram": {
+   "hash": "83cc9bee11956e25",
+   "last_changed": "2026-12-12"
+  },
+  "/insights/cctv-camera-for-godown-layout": {
+   "hash": "545efaa09244ae22",
+   "last_changed": "2026-12-12"
+  },
+  "/insights/cctv-camera-cable-length-limits": {
+   "hash": "98ba87ed5f14f670",
+   "last_changed": "2026-12-12"
   }
  },
- "snapshot_date": "2026-12-11",
+ "snapshot_date": "2026-12-12",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
