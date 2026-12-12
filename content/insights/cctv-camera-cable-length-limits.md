@@ -16,12 +16,12 @@ faqs:
   - q: "How do I measure a CCTV cable run?"
     a: "Measure along the route the cable will take: up the wall, along the tray, around corners and down to the camera, then add slack at both ends. A camera that looks 60 m away on the plan can need much more cable on the route."
   - q: "What can I do if a camera is too far for the cable?"
-    a: "Move a switch or power point closer, use a fibre link with converters, use a maker-approved extender, or relocate the camera. Do not stretch the cable past the limit, because the picture may drop out or the camera may not power on."
+    a: "Consider a nearer powered switch, a designed fibre link, a supported extender or a different camera position. Verify the new path's data rate, distance, power and test results. Fibre needs suitable optics and remote power; extender compatibility alone does not establish performance."
 ---
 
 You have marked a camera at the far corner of a shop, a yard or a house. The installer says the cable is "too long". Or the cable is already cut, and the picture drops out every few hours.
 
-Cable length is the most common reason a camera works on the bench and fails on the wall. This post gives the limits by cable type, how to measure a run, and what to do when a camera is out of reach.
+Cable length, termination quality, power delivery and network configuration are among the checks when a camera works on the bench but fails after installation. This post gives the limits by cable type, how to measure a run, and what to do when a camera is out of reach.
 
 ## There is no single limit
 
@@ -32,15 +32,15 @@ The answer depends on what the cable carries. A network cable, a coax cable and 
 | Twisted-pair Ethernet (network or PoE camera) | 100 m channel including both patch cords | Link drops or the camera loses power |
 | Coax for analogue or HD-over-coax | Depends on cable and video format | Picture gets noisy, dim or lost |
 | Low-voltage power cable (12 V camera) | Depends on cable size and the camera's current | Voltage drops and the camera restarts at night |
-| Fibre | Far longer than copper, set by the converters and fibre type | Not a practical limit for most sites |
+| Fibre | Set by the selected optics, fibre type, link loss and application | Excess loss or an incompatible optical pair can prevent a reliable link |
 
 The table is our own summary. The numbers that matter are on the camera and cable datasheets, so check them before you buy cable.
 
 ## The 100 m Ethernet rule
 
-Network cameras, including PoE cameras, normally use twisted-pair cable. The design basis is a 100 m channel. That length includes the patch cords at each end, so the fixed cable is usually kept near 90 m. [Trade guidance on the 100 m limit](https://www.cablinginstall.com/cable/article/14281909/going-the-distance-what-you-need-to-know-about-breaking-the-100meter-distance-limitation) explains why designers stay inside it.
+Network cameras, including PoE cameras, normally use twisted-pair cable. The design basis is a 100 m channel. That length includes the patch cords at each end, so the fixed cable is usually kept near 90 m. [Fluke explains fixed-link and complete-channel limits](https://jp.flukenetworks.com/blog/cabling-chronicles/dumb-thing-1-specifying-channel-testing-when-installing-permanent-links). Cable type, cord construction, temperature and the intended application still need checking.
 
-Our post on [structured cabling for CCTV](/insights/structured-cabling-for-cctv-design) shows how the limit is handled on building drawings. For one shop or house, the same rule applies: keep the camera within 100 m of the switch or recorder.
+Our post on [structured cabling for CCTV](/insights/structured-cabling-for-cctv-design) shows how the limit is handled on building drawings. Measure the complete copper link to the next active Ethernet device, not the camera's straight-line distance to a recorder elsewhere on the network. A remote recorder may sit beyond switches or fibre links.
 
 ## Coax: use the datasheet
 
@@ -48,7 +48,7 @@ Analogue and HD-over-coax cameras send video over coax. Published distances vary
 
 ## Low-voltage power drops voltage
 
-A 12 V camera on a long thin cable can get less than 12 V at the camera. At night, when the infrared lights switch on, the camera draws more current and the voltage drops further. The camera then restarts. This is a common cause of "works by day, fails at night".
+Long low-voltage runs lose voltage under load. A camera with infrared illumination may draw more power when it activates; insufficient voltage at the camera can cause instability or restarts. Check the model's input range, peak load, conductor resistance and the voltage actually delivered before attributing a night fault to cable length.
 
 To avoid it, use a thicker cable for the power run, a power supply near the camera, or a PoE camera where the switch does the powering. Follow the maker's guidance on cable size for the run you plan.
 
@@ -70,8 +70,8 @@ The example is an assumption, not a measurement from a client site. It shows why
 ## What to do when a camera is too far
 
 - Move the switch or the power point closer to the camera. For several far cameras, a small switch in a nearer room often works.
-- Link the far area by fibre with converters, which has no practical limit for most sites.
-- Use an extender that the camera maker approves. Check that it supports PoE if the camera needs it.
+- Design a fibre link with compatible transceivers, fibre type, connectors and optical loss budget. Provide power and suitable backup for the remote converter/switch and camera; a standard optical data link does not power them. [Cisco optical specifications illustrate these equipment-specific limits](https://www.cisco.com/en/US/docs/routers/10000/10008/install_and_upgrade/line_card_installation/guide/10l1gehh.pdf).
+- Evaluate a maker-supported extender for the exact link. Check usable data rate, permitted distances and cascades, and the power available at the camera under its worst-case load.
 - Move the camera to a position that still shows the area you need.
 
 Do not stretch the cable past the limit and hope. The failure may appear only at night, in heat, or after a month.
@@ -98,6 +98,6 @@ Measure along the route the cable will take: up the wall, along the tray, around
 
 ### What can I do if a camera is too far for the cable?
 
-Move a switch or power point closer, use a fibre link with converters, use a maker-approved extender, or relocate the camera. Do not stretch the cable past the limit, because the picture may drop out or the camera may not power on.
+Consider a nearer powered switch, a designed fibre link, a supported extender or a different camera position. Verify the new path's data rate, distance, power and test results. Fibre needs suitable optics and remote power; extender compatibility alone does not establish performance.
 
 [Ask for a free feasibility check](#dealer).

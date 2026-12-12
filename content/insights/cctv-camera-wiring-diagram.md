@@ -14,7 +14,7 @@ faqs:
   - q: "How is a PoE camera wired?"
     a: "One network cable runs from the camera to a PoE switch. The same cable carries power and video data. The switch then connects by an uplink to the recorder or network. The diagram shows the cable, the switch port and the uplink, but no separate power point at the camera."
   - q: "How is a coax CCTV camera wired?"
-    a: "An analogue or HD-over-coax camera needs a coax cable for video and a separate power cable, often a siamese cable that holds both. The video end goes to a recorder input and the power end goes to a power supply sized for all the cameras on it."
+    a: "A conventional coax camera uses coax for video plus a separate power feed, sometimes bundled as siamese cable. A supported Power over Coax (PoC) camera and recorder may share one coax cable for both; verify the exact equipment and power limits before connecting them."
   - q: "What should be labelled on a CCTV wiring diagram?"
     a: "Label each camera ID, cable type, route, run length, the outlet or port it ends on, and the power source. Use the same IDs as the camera schedule. Add the switch uplink speed and the rack where the switch sits."
 ---
@@ -31,31 +31,31 @@ Every camera needs three things: power, a path for video, and a place on the net
 | --- | --- | --- | --- |
 | IP camera on PoE | Same network cable, from the switch | Same network cable | One twisted-pair cable to a PoE switch port |
 | IP camera, no PoE | Separate adapter or power point | Network cable | One network cable plus a power feed |
-| Coax camera (analogue or HD-over-coax) | Separate power cable or one siamese cable | Coax to a recorder input | One siamese cable, or coax plus power |
+| Conventional coax camera | Separate power feed, optionally bundled as siamese cable | Coax to a recorder input | Coax plus power; compatible PoC systems are a model-specific exception |
 
-The table is our own summary of how these camera types are normally wired. Always check the maker's manual for the model you are using. Some makers wire the same function differently.
+The table summarizes common arrangements, not every model. Check the exact equipment manuals. For example, [Hikvision's recorder manual describes model-specific PoC requirements](https://assets.hikvision.com/prd/public/all/doc/m000060307/UD32924B-A_Baseline_Digital-Video-Recorder_User-Manual_V4.73.000_20250324.pdf#page=53); this does not establish compatibility for an arbitrary camera or recorder.
 
-The PoE case needs the fewest cables, which is why new building designs mostly use it. Our post on [structured cabling for CCTV design](/insights/structured-cabling-for-cctv-design) explains how those cables are planned as part of the building.
+PoE combines camera power and data on one supported copper link. Confirm the proposed switch or midspan, camera power class and full cable path. Our post on [structured cabling for CCTV design](/insights/structured-cabling-for-cctv-design) explains how those cables are planned as part of the building.
 
 ## How the diagram reads, left to right
 
 A clear diagram reads in one direction. Cameras on the left, then the cable run, then the outlet or patch panel, then the switch, then the uplink to the recorder or network.
 
 ```
-Camera C-07 --(Cat6, 48 m, TR-2)--> Outlet F2-23
-Outlet F2-23 --(patch lead)-------> Patch panel PP-2, port 23
-PP-2 port 23 --(patch lead)-------> PoE switch SW-2, port 23
-SW-2 uplink  --(fibre, 2 cores)---> Core switch, then NVR
-UPS --------------------------------> SW-2, NVR, core switch
+Camera C-07 --(equipment cord)--------> Outlet F2-23
+Outlet F2-23 --(Cat6 fixed link, 48 m)--> Patch panel PP-2, port 23
+PP-2 port 23 --(patch cord)------------> PoE switch SW-2, port 23
+SW-2 uplink --(matched optics/fibre)---> Core switch, then NVR
+Backup supply sized for the load ------> SW-2, NVR, required network devices
 ```
 
-Each line has a label. The camera ID matches the camera schedule. The run length is measured along the route, not in a straight line. The outlet and port numbers match the patch panel.
+Each line has a label. In this illustrative outlet-and-panel arrangement, 48 m describes the fixed link; equipment and patch cords add to the complete channel. Measure along the actual route. The camera, outlet and port IDs must match the schedule. Other termination arrangements need their own drawing and test model.
 
 With these labels, anyone can trace a fault. A camera that goes dark on floor two leads straight to outlet F2-23, patch panel port 23 and switch port 23.
 
 ## Draw power as its own line
 
-On a PoE system, power rides on the data cable, so it is easy to forget it. Draw it anyway. The power source is the switch, and the switch needs its own supply and a UPS.
+On a PoE system, draw the power source as well as the data path. This example uses a PoE switch; other designs may use a midspan or supported recorder port. If continuity during an outage is required, size backup power for every required device and the intended duration.
 
 Here is a worked example. It uses assumed numbers, so replace them with the values from your equipment labels.
 
@@ -63,7 +63,7 @@ Here is a worked example. It uses assumed numbers, so replace them with the valu
 - Assume each camera draws up to 8 W at its input. Use the wattage on your camera's label.
 - 24 cameras at 8 W is 192 W for the cameras alone. The switch needs a PoE budget above that figure, and the budget must also cover cable losses.
 
-Our [PoE switch power budget guide](/insights/poe-switch-cctv-camera-power-budget) shows how to work this out and why the budget, not the port count, is the limit. On the diagram, write the budget next to the switch, for example "SW-2: PoE budget 240 W, load 192 W".
+Our [PoE switch power budget guide](/insights/poe-switch-cctv-camera-power-budget) explains the next checks. Verify each port's supported PoE class, the switch's allocation method, cable losses and total available budget. A nominal 240 W budget is not approved by the 192 W camera-only sum; record the validated allocation beside SW-2. [Axis describes camera demand and cable-loss allowances](https://whitepapers.axis.com/en-us/typical-and-maximum-power-consumption-in-axis-cameras).
 
 For coax cameras, draw each power supply, the cameras it feeds, and the cable that links them. Voltage drop on long low-voltage runs is a design check. Follow the camera maker's guidance for cable size and run length.
 
@@ -81,11 +81,11 @@ Use the same arithmetic as our [bandwidth and cloud transfer calculator](/calcul
 | Headroom factor | 1.3 (spare capacity, assumed) |
 | Link to provide | 96 x 1.3 = 124.8 Mbps |
 
-A gigabit uplink carries that with room to spare. A 100 Mbps link would not. Write the uplink speed on the diagram, because a switch that has gigabit ports on paper but is linked at 100 Mbps by a cheap patch lead is a common fault. Our [storage and retention calculator](/calculators/cctv-storage) uses the same camera count and bitrate to size the recorder disks.
+A correctly operating gigabit uplink can accommodate this illustrative traffic calculation; a 100 Mbps link cannot meet the 124.8 Mbps design figure. Verify negotiated speed, other traffic, switch and recorder capacity, and peak stream demand. Cable quality, terminations and port configuration need checking if the link negotiates below the intended speed. Our [storage and retention calculator](/calculators/cctv-storage) uses the same camera count and bitrate to size the recorder disks.
 
 ## Keep the length limit on the drawing
 
-Twisted-pair Ethernet is normally designed to a 100 m channel. [Trade guidance on the 100 m limit](https://www.cablinginstall.com/cable/article/14281909/going-the-distance-what-you-need-to-know-about-breaking-the-100meter-distance-limitation) explains why designers keep inside it. Put the route length on every run. A camera near the limit should be moved to a closer room, fed from a switch nearer to it, or linked by fibre.
+For the usual structured copper link, allow for the complete channel, including cords, as well as the fixed cabling. [Fluke explains the channel and permanent-link distinction](https://jp.flukenetworks.com/blog/cabling-chronicles/dumb-thing-1-specifying-channel-testing-when-installing-permanent-links). Check the applicable cable/application limits and test record. Where copper cannot meet them, assess a nearer powered switch or a designed fibre link; fibre also needs compatible optics and power at the remote equipment.
 
 ## Where the diagram comes from
 
@@ -107,7 +107,7 @@ One network cable runs from the camera to a PoE switch. The same cable carries p
 
 ### How is a coax CCTV camera wired?
 
-An analogue or HD-over-coax camera needs a coax cable for video and a separate power cable, often a siamese cable that holds both. The video end goes to a recorder input and the power end goes to a power supply sized for all the cameras on it.
+A conventional coax camera uses coax for video plus a separate power feed, sometimes bundled as siamese cable. A supported Power over Coax (PoC) camera and recorder may share one coax cable for both; verify the exact equipment and power limits before connecting them.
 
 ### What should be labelled on a CCTV wiring diagram?
 

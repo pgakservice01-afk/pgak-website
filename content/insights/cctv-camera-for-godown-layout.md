@@ -16,7 +16,7 @@ faqs:
   - q: "How much storage does godown CCTV need?"
     a: "Multiply cameras, bitrate and recording time. Eight cameras at 2 Mbps recorded for 24 hours a day over 30 days come to about 5.2 TB before any spare capacity. Real bitrates differ, so use the setting on your cameras."
   - q: "Can a godown CCTV work during a power cut?"
-    a: "Only if the cameras, switch and recorder stay powered. A small UPS on the recorder and switch keeps recording through short cuts. Without it, recording stops and a gap appears in the footage, so plan power as part of the CCTV design."
+    a: "Recording through a power cut depends on every required component staying available: cameras and their power sources, recorder/storage, and the network path used for recording. Size and verify backup runtime for the actual load and battery condition. A UPS on only the recorder does not establish continuity."
 ---
 
 A godown is mostly shutters, stacked stock and long shadows. Theft there is rarely dramatic. Bags go short, a shutter is opened early, a vehicle leaves with one more carton than the slip says. When that happens, you want footage that shows who, when and what, not a grey picture of a corridor.
@@ -45,7 +45,7 @@ The table is our own planning aid, not a standard. A zone is covered only when t
 
 **Height and racking.** Tall racks hide the aisle behind them. Mount cameras high enough to look down the aisle, and check it on recorded footage. The [warehouse camera count guide](/insights/how-many-cameras-does-a-warehouse-need) shows how to count cameras from the layout.
 
-**Power cuts.** Cuts are common in many godown areas. A cut stops recording unless the recorder and switch are on a UPS. Our [CCTV power backup checklist](/insights/cctv-power-backup-checklist) lists what to protect.
+**Power cuts.** Map the actual recording path and all power sources. Cameras, switches, recorder/storage and any required links need appropriate backup if outage recording is required. Runtime depends on load and battery condition; agree a safe continuity test with the technical owner. Our [CCTV power backup checklist](/insights/cctv-power-backup-checklist) lists what to assess. [APC explains why runtime estimates depend on load and battery conditions](https://www.se.com/th/en/faqs/FA343240/).
 
 **Network.** Long runs across a large shed can pass the 100 m copper limit. See our post on [how much area a CCTV camera covers](/insights/how-much-area-does-a-cctv-camera-cover) for the lens side, and plan switches near the camera groups.
 
@@ -62,7 +62,7 @@ Disk size is simple arithmetic. The numbers below are an example, not a recommen
 | Data per camera per day | 21.6 GB |
 | Total recorded | about 5.18 TB |
 
-Add spare capacity for the disk's formatting, for growth and for any RAID overhead. A recorder sized to the bare figure runs out early. If footage matters for disputes, keep it long enough to cover the time between an event and its discovery. Our post on [CCTV footage retention in India](/insights/cctv-footage-retention-period-india) goes into the legal side.
+The 5.18 TB figure uses decimal units and a constant 2 Mbps video assumption. Compare it with usable recording capacity after the recorder's reserved space and any selected RAID layout; include audio, other streams and a suitable operating margin. Variable bitrate and scene changes can alter retention, so verify actual recording and playback before accepting a 30-day requirement. If footage matters for disputes, keep it long enough to cover the time between an event and its discovery. Our post on [CCTV footage retention in India](/insights/cctv-footage-retention-period-india) goes into the legal side.
 
 ## Match footage to the stock records
 
@@ -70,7 +70,7 @@ Footage helps most when it can be matched to a record. If the camera clock is wr
 
 ## Where analytics can help, and where it stops
 
-Many godowns already have cameras but nobody watches them. Analytics software can be added to compatible existing IP cameras to raise an event when a configured line is crossed, for example. In our own capability register, [object counting across a line at a loading bay](/platform/capabilities) is a limited pilot, shown on one recorded demonstration with its conditions and limits stated. It is not a claim of error-free counting, and a person should review events. See the [recorded demonstrations](/resources/evidence) for what each one shows and does not show.
+Many godowns already have cameras but nobody watches them. Analytics software can be added to compatible existing IP cameras to raise an event when a configured line is crossed, for example. In our own capability register, [object counting across a line at a loading bay](/platform/capabilities) is a limited pilot, shown on one recorded demonstration with its conditions and limits stated. It does not establish error-free counting, unique-item identity, SKU matching or stock-ledger reconciliation. Agree an independent event reference and human review for the proposed scene. See the [recorded demonstrations](/resources/evidence) for what each one shows and does not show.
 
 The first step is not a purchase. It is to check whether your existing cameras and views can support it at all.
 
@@ -90,6 +90,6 @@ Multiply cameras, bitrate and recording time. Eight cameras at 2 Mbps recorded f
 
 ### Can a godown CCTV work during a power cut?
 
-Only if the cameras, switch and recorder stay powered. A small UPS on the recorder and switch keeps recording through short cuts. Without it, recording stops and a gap appears in the footage, so plan power as part of the CCTV design.
+Recording through a power cut depends on every required component staying available: cameras and their power sources, recorder/storage, and the network path used for recording. Size and verify backup runtime for the actual load and battery condition. A UPS on only the recorder does not establish continuity.
 
 [Ask for a free feasibility check](#dealer).
