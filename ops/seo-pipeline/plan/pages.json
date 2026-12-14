@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-12-03",
+ "updated": "2026-12-14",
  "pages": [
   {
    "page": "/",
@@ -263,7 +263,7 @@
    "supporting": [
     "perimeter intrusion detection"
    ],
-   "status": "Proposed",
+   "status": "Shipped 2026-12-14",
    "note": "Must not target 'intruder detection system' (assigned to /ai-intruder-detection).",
    "impressions_90d": 90,
    "clicks_90d": 1

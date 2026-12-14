@@ -188,6 +188,27 @@
      "result": null
     }
    ]
+  },
+  {
+   "id": "P-2026-12-14-Q6",
+   "source": "plan",
+   "item": "Q6",
+   "date": "2026-12-14",
+   "sha": "5d605a9",
+   "pages": "/smart-perimeter-protection",
+   "change": "Title onto its primary query 'perimeter intrusion detection system'.",
+   "metric": "Search Console, page /smart-perimeter-protection: clicks, impressions and position for 'perimeter intrusion detection system'.",
+   "revert_rule": "If clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert the title only.",
+   "checks": [
+    {
+     "date": "2026-12-28",
+     "result": null
+    },
+    {
+     "date": "2027-01-13",
+     "result": null
+    }
+   ]
   }
  ]
 }

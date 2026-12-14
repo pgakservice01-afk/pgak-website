@@ -351,7 +351,7 @@
   {
    "id": "Q6",
    "kind": "change",
-   "status": "ready",
+   "status": "shipped",
    "page": "/smart-perimeter-protection",
    "earliest": "2026-12-01",
    "needs_owner": false,
@@ -365,7 +365,9 @@
     }
    ],
    "metric": "Search Console, page /smart-perimeter-protection: clicks, impressions and position for 'perimeter intrusion detection system'.",
-   "revert_rule": "If clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert the title only."
+   "revert_rule": "If clicks fall more than 30% against the 14 days before deploy, with no Google update in between, revert the title only.",
+   "shipped_on": "2026-12-14",
+   "sha": "5d605a9"
   },
   {
    "id": "Q7",
