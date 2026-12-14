@@ -1235,7 +1235,7 @@ export const SOLUTIONS: Solution[] = [
       "trespass detection",
     ],
     title:
-      "Smart Perimeter Protection — Virtual Fencing | PGAK",
+      "Perimeter Intrusion Detection System on CCTV | PGAK",
     description:
       "Evaluate virtual boundaries on compatible CCTV. Confirm usable day/night views, alert delivery, site preparation and any proposed siren integration.",
     eyebrow: "Perimeter protection",
