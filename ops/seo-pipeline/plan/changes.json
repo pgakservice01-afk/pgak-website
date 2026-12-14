@@ -32,7 +32,11 @@
    "checks": [
     {
      "date": "2026-12-13",
-     "result": null
+     "result": {
+      "recorded": "2026-12-14",
+      "verdict": "report",
+      "note": "Home page /: before 16-28 Nov 4 clicks / 61 impr (pgak 1 click), after 30 Nov-12 Dec 4 clicks / 54 impr (pgak 3 clicks) -> non-pgak clicks ~3 -> ~1; under 10 clicks before, too little to judge. No unfinished Google update in window (Dec 2026 spam update ran 8-9 Dec and finished; Dec core update pre-announced, not started as of last reports)."
+     }
     }
    ]
   },
@@ -47,7 +51,11 @@
    "checks": [
     {
      "date": "2026-12-13",
-     "result": null
+     "result": {
+      "recorded": "2026-12-14",
+      "verdict": "report",
+      "note": "All 3 indexed (crawled 3-4 Dec). Before 16-28 Nov: no data. After 30 Nov-12 Dec: /elv-consulting 0 clicks 7 impr pos 44.9; /cctv-design 0/2 pos 56; /network-cabling-design 0/1 pos 78. No unfinished Google update in window (Dec 2026 spam update ran 8-9 Dec and finished; Dec core update pre-announced, not started as of last reports)."
+     }
     },
     {
      "date": "2026-12-29",
@@ -79,7 +87,11 @@
    "checks": [
     {
      "date": "2026-12-14",
-     "result": null
+     "result": {
+      "recorded": "2026-12-14",
+      "verdict": "report",
+      "note": "/elv-consulting/sample-deliverables: Crawled - currently not indexed (last crawl 30 Nov); 0 impressions 1-12 Dec. Re-request indexing today. No unfinished Google update in window (Dec 2026 spam update ran 8-9 Dec and finished; Dec core update pre-announced, not started as of last reports)."
+     }
     },
     {
      "date": "2026-12-30",
@@ -99,7 +111,11 @@
    "checks": [
     {
      "date": "2026-12-14",
-     "result": null
+     "result": {
+      "recorded": "2026-12-14",
+      "verdict": "report",
+      "note": "/calculators/cctv-lens indexed (crawled 2 Dec). 1-12 Dec: 0 clicks, 15 impr, pos 52.9; only query shown 'camera calculator' 2 impr pos 80; no impressions for 'cctv lens calculator' or 'camera fov calculator'. No unfinished Google update in window (Dec 2026 spam update ran 8-9 Dec and finished; Dec core update pre-announced, not started as of last reports)."
+     }
     },
     {
      "date": "2026-12-30",
