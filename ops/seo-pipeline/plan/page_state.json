@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "c284550384022be5",
-   "last_changed": "2026-12-14"
+   "hash": "4565a540fc3f2b24",
+   "last_changed": "2026-12-15"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -217,8 +217,8 @@
    "last_changed": "2026-11-30"
   },
   "/smart-perimeter-protection": {
-   "hash": "645f8c521f2b3dbf",
-   "last_changed": "2026-12-14"
+   "hash": "1fe8bd26328be484",
+   "last_changed": "2026-12-15"
   },
   "/biometric-attendance": {
    "hash": "e2035debc13dbcce",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "ac82fc4a4982a369",
-   "last_changed": "2026-12-14"
+   "hash": "dc1be7ac9e96bafd",
+   "last_changed": "2026-12-15"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "e639aff096a3aff3",
-   "last_changed": "2026-12-14"
+   "hash": "a6ea49340102fbe2",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-amritsar": {
-   "hash": "a8f014960b72f726",
-   "last_changed": "2026-12-14"
+   "hash": "8cbcf4178c848125",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "7b839d54ef2f90cd",
-   "last_changed": "2026-12-14"
+   "hash": "d3ac30db25b6e646",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-patiala": {
-   "hash": "06551c1dbeefb42a",
-   "last_changed": "2026-12-14"
+   "hash": "c796dd242c9d1865",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-bathinda": {
-   "hash": "36408beb3f5e5464",
-   "last_changed": "2026-12-14"
+   "hash": "dc7e0b98a99ff8b1",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "5337bb0ad8ef1938",
-   "last_changed": "2026-12-14"
+   "hash": "b930906e02772965",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-khanna": {
-   "hash": "03f4702b1b5bb092",
-   "last_changed": "2026-12-14"
+   "hash": "e834fd423fdbb58a",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-moga": {
-   "hash": "5682af8ba0959d78",
-   "last_changed": "2026-12-14"
+   "hash": "eafe0388abc62aeb",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "84fb40e314bf9df8",
-   "last_changed": "2026-12-14"
+   "hash": "188f72ddcaad3b66",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-batala": {
-   "hash": "60193883715d6322",
-   "last_changed": "2026-12-14"
+   "hash": "c93e49c4a0e8845a",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "d7383aabd025bc45",
-   "last_changed": "2026-12-14"
+   "hash": "1c19fa181421107a",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-noida": {
-   "hash": "0b923b8b08d7558f",
-   "last_changed": "2026-12-14"
+   "hash": "7db2f1d01d7dd66d",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-gurugram": {
-   "hash": "cb856c09f3b3c89f",
-   "last_changed": "2026-12-14"
+   "hash": "95b07daa1b646385",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-mumbai": {
-   "hash": "f461777e1f121561",
-   "last_changed": "2026-12-14"
+   "hash": "38f6c595abcba8e1",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "592f135cc894a03f",
-   "last_changed": "2026-12-14"
+   "hash": "f1368783f6b3e9ac",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-jaipur": {
-   "hash": "522d1def13e3e745",
-   "last_changed": "2026-12-14"
+   "hash": "11458294c80b89df",
+   "last_changed": "2026-12-15"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "b631e38514a313d9",
-   "last_changed": "2026-12-14"
+   "hash": "dc54b899ae73629f",
+   "last_changed": "2026-12-15"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1099,8 +1099,20 @@
   "/insights/cctv-lens-2-8mm-vs-3-6mm-vs-6mm": {
    "hash": "6c6e2e0b9f4859b5",
    "last_changed": "2026-12-14"
+  },
+  "/insights/cctv-for-hardware-store": {
+   "hash": "0f3d1b8498fd5281",
+   "last_changed": "2026-12-15"
+  },
+  "/insights/cctv-for-car-workshop": {
+   "hash": "521417caa08fb739",
+   "last_changed": "2026-12-15"
+  },
+  "/insights/cctv-riser-diagram": {
+   "hash": "69f128694fda7f68",
+   "last_changed": "2026-12-15"
   }
  },
- "snapshot_date": "2026-12-14",
+ "snapshot_date": "2026-12-15",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
