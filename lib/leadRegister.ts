@@ -102,7 +102,7 @@ function productOf(page: string): string {
 
 function sourceOf(a: Attribution): string {
   if (a.utm_source) return [a.utm_source, a.utm_medium].filter(Boolean).join(" / ");
-  if (a.gclid) return "Google Ads";
+  if (a.gclid || a.gbraid || a.wbraid) return "Google Ads";
   if (a.fbclid) return "Meta ads";
   // Named before the generic referral line so sales can see at a glance that
   // an assistant recommended us — the one channel no campaign tag ever marks.
@@ -164,6 +164,8 @@ export function buildRegisterPayload(
     utm_content: attribution.utm_content ?? "",
     click_ids: [
       attribution.gclid ? `gclid:${attribution.gclid}` : "",
+      attribution.gbraid ? `gbraid:${attribution.gbraid}` : "",
+      attribution.wbraid ? `wbraid:${attribution.wbraid}` : "",
       attribution.fbclid ? `fbclid:${attribution.fbclid}` : "",
     ]
       .filter(Boolean)

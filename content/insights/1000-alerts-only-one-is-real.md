@@ -74,4 +74,4 @@ No. Delivery, human acknowledgement, response and closure are separate steps. Re
 
 No. Check required events, stream health and missed events as well as message volume. Silence can reflect missing coverage or an unavailable recipient.
 
-For a useful first conversation, prepare the site type, camera count, one event you need to notice and the current notification problem. **[Request an AI Alerto assessment](/free-audit)** to discuss a scoped test and the people who will review its results. Dealer and integration enquiries have a separate [partner route](/partners).
+For a useful first conversation, prepare the site type, camera count, one event you need to notice and the current notification problem. **[Request an AI Alerto assessment](/free-audit)** to discuss a scoped test and the people who will review its results. Dealer and integration enquiries have a separate [partner route](/partner-program).

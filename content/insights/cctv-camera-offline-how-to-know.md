@@ -104,4 +104,4 @@ Only through an authorised test plan with the responsible site team, suitable co
 
 [Request a scoped AI Alerto by PGAK assessment](/free-audit) with the site type, camera count and whether the issue concerns live view, recordings or alerts. Ask which checks can be supported and what evidence is needed. Keep passwords and identifiable footage out of the enquiry form; agree a permitted review process separately.
 
-Installers and dealers can use the separate [partner enquiry route](/partners).
+Installers and dealers can use the separate [partner enquiry route](/partner-program).

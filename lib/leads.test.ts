@@ -15,6 +15,7 @@ import {
   normaliseEmail,
   normalisePhone,
   isInternationalNumber,
+  normaliseInternationalPhone,
   toErpPayload,
   validateLead,
   LIMITS,
@@ -457,3 +458,48 @@ test("international numbers are recognised, and still not accepted", () => {
   }
 });
 
+
+test("enterprise forms (market: global) accept a number with a country code, stored as E.164", () => {
+  for (const [typed, stored] of [
+    ["+1 415 555 0123", "+14155550123"],
+    ["+971 50 123 4567", "+971501234567"],
+    ["0044 7911 123456", "+447911123456"],
+    ["+49 151 23456789", "+4915123456789"],
+  ] as const) {
+    const r = validateLead({ phone: typed, market: "global" });
+    assert.equal(r.ok, true, `accepted: ${typed}`);
+    if (r.ok) assert.equal(r.lead.phone, stored);
+  }
+});
+
+test("enterprise forms still normalise Indian numbers exactly as before", () => {
+  const r = validateLead({ phone: "98765 43210", market: "global" });
+  assert.equal(r.ok, true);
+  if (r.ok) assert.equal(r.lead.phone, "+919876543210");
+});
+
+test("without market: global, an international number is still refused", () => {
+  const r = validateLead({ phone: "+1 415 555 0123" });
+  assert.equal(r.ok, false);
+  const other = validateLead({ phone: "+1 415 555 0123", market: "india" });
+  assert.equal(other.ok, false, "only the exact value 'global' widens the rule");
+});
+
+test("international junk is refused even on enterprise forms", () => {
+  for (const n of ["+1 23", "+1 1111 111111", "+44 0000 00000000", "hello"]) {
+    assert.equal(validateLead({ phone: n, market: "global" }).ok, false, `refused: ${n}`);
+  }
+  assert.equal(normaliseInternationalPhone("+1 1111 111111"), null);
+});
+
+test("gbraid and wbraid survive as Google Ads click IDs into the ERP message", () => {
+  const r = validateLead({ phone: "9876543210" });
+  assert.equal(r.ok, true);
+  if (!r.ok) return;
+  assert.ok(ATTRIBUTION_KEYS.includes("gbraid") && ATTRIBUTION_KEYS.includes("wbraid"));
+  const a = cleanAttribution({ gbraid: "GB-123", wbraid: "WB-456" });
+  const p = toErpPayload(r.lead, "www.pgak.co.in", "2026-12-17T00:00:00.000Z", "ent1", a);
+  const text = JSON.stringify(p);
+  assert.match(text, /gbraid: GB-123/);
+  assert.match(text, /wbraid: WB-456/);
+});

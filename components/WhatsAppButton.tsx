@@ -18,7 +18,7 @@ const WA_MESSAGE =
  */
 export function waOpener(path: string): string {
   const isConsultancy = path === "/elv-consulting" || path.startsWith("/elv-consulting/");
-  const message = path === "/partners"
+  const message = path === "/partners" || path === "/partner-program"
     ? "Hi PGAK team, I would like to discuss an integration or installation partnership."
     : isConsultancy
       ? "Hi PGAK team, I would like to discuss ELV design consulting for my project."

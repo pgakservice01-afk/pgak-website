@@ -115,12 +115,12 @@ export default function AreasPage() {
                 <Link href="/contact" className="btn btn-primary">
                   Ask about your area →
                 </Link>
-                {/* Dealer applications go to /partners, whose form opens their
-                    own WhatsApp thread — never into the customer enquiry form
-                    below. A dealer is not a customer lead and must not be
-                    counted as one. */}
+                {/* Dealer applications go to the partner programme, whose own
+                    form is tagged as a partner application (no generate_lead)
+                    — never into the customer enquiry form below. A dealer is
+                    not a customer lead and must not be counted as one. */}
                 <Link
-                  href="/partners"
+                  href="/partner-program"
                   data-cta="dealer-application-partners"
                   className="btn btn-ghost"
                 >

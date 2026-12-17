@@ -103,4 +103,4 @@ No. Time can help locate a sequence. Quantity, product identity, order matching 
 
 [Request a site-specific CCTV assessment](/free-audit)
 
-Installers evaluating a customer project can use the separate [partner enquiry path](/partners) and describe the proposed scope and unresolved checks.
+Installers evaluating a customer project can use the separate [partner enquiry path](/partner-program) and describe the proposed scope and unresolved checks.

@@ -74,4 +74,4 @@ No. Detection, delivery and human response depend on the configuration, conditio
 
 Test the agreed event, usable camera view, detection, notification receipt, human acknowledgement and recovery. Record missed events and unresolved limitations.
 
-**[Request an AI Alerto assessment](/free-audit)** with the site type, camera count, operating hours and one event you want reviewed. Ask for compatibility checks, a written pilot scope and clear responsibilities. If you are evaluating the service as an installer or integrator, use the [partner enquiry route](/partners).
+**[Request an AI Alerto assessment](/free-audit)** with the site type, camera count, operating hours and one event you want reviewed. Ask for compatibility checks, a written pilot scope and clear responsibilities. If you are evaluating the service as an installer or integrator, use the [partner enquiry route](/partner-program).

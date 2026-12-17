@@ -3,6 +3,19 @@ import SocialIcon from "@/components/SocialIcon";
 import ListedOn from "@/components/sections/ListedOn";
 import { BUSINESS, SOCIAL_FOLLOW } from "@/lib/seo";
 const groups = [
+  // Ai Alerto enterprise offer (owner, 17 Dec 2026). buyer.css gives the
+  // footer grid a sixth column for it.
+  {
+    title: "Enterprise",
+    links: [
+      ["/ai-video-analytics", "AI video analytics"],
+      ["/ai-video-analytics/dispatch", "AI Dispatch"],
+      ["/ai-video-analytics/safety", "AI Safety"],
+      ["/ai-video-analytics/security", "AI Security"],
+      ["/enterprise-assessment", "Free security cost assessment"],
+      ["/partner-program", "Partner programme"],
+    ],
+  },
   {
     title: "Explore",
     links: [
@@ -43,7 +56,7 @@ const groups = [
     links: [
       ["/about", "About PGAK"],
       ["/contact", "Contact & support"],
-      ["/partners", "Dealer / integrator enquiries"],
+      ["/partner-program", "Dealer / integrator partnership"],
       ["/residential-security", "Residential security"],
       ["/nri-property-security", "NRI property security"],
       ["/live", "Customer sign in"],

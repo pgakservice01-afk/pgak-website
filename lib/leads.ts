@@ -159,6 +159,10 @@ export const ATTRIBUTION_KEYS = [
   "utm_term",
   "utm_content",
   "gclid",
+  // Google Ads' privacy-preserving click ids (iOS app and web-to-app paths).
+  // A Google Ads click can arrive with one of these and no gclid.
+  "gbraid",
+  "wbraid",
   "fbclid",
   // Which feature page or calculator the enquiry came from (registry ids such
   // as "anpr" or "C09"). Ids, never values the visitor typed.
@@ -187,6 +191,13 @@ export type LeadInput = {
   contactTime?: unknown;
   /** See HONEYPOT_FIELD. Hidden + tabindex=-1, so a human never reaches it. */
   website?: unknown;
+  /**
+   * "global" on the enterprise and partner forms (Ai Alerto, Dec 2026), which
+   * serve buyers in the USA, UAE, UK and Germany as well as India. Only those
+   * forms accept a number with a non-Indian country code; every other form
+   * keeps the Indian-only rule. See `normaliseInternationalPhone`.
+   */
+  market?: unknown;
 };
 
 export type ValidLead = {
@@ -317,6 +328,22 @@ export function isInternationalNumber(raw: unknown): boolean {
 }
 
 /**
+ * A non-Indian number in E.164 form ("+14155550123"), or null.
+ *
+ * Used only when the form says `market: "global"`. The ERP's phone column is
+ * unvalidated text (see the note at the top of this file) and nothing
+ * downstream parses it, so an international number is stored as typed, in
+ * one canonical shape. Indian numbers never come through here: they keep
+ * `normalisePhone` and its +91 form.
+ */
+export function normaliseInternationalPhone(raw: unknown): string | null {
+  if (!isInternationalNumber(raw)) return null;
+  const digits = toAsciiDigits(String(raw)).replace(/\D/g, "").replace(/^00/, "");
+  if (/^(\d)\1+$/.test(digits.slice(-8))) return null; // a row of one digit
+  return `+${digits}`;
+}
+
+/**
  * Normalises an optional email address, or reports it as unusable.
  *
  * Returns `""` for absent/blank — **that is a success, not a failure.** Email
@@ -349,9 +376,14 @@ export function validateLead(input: LeadInput): ValidationResult {
   const requirement = clean(input.requirement, LIMITS.requirement);
   const contactTime = clean(input.contactTime, LIMITS.contactTime);
 
-  const phone = normalisePhone(input.phone);
+  const global = input.market === "global";
+  const phone =
+    normalisePhone(input.phone) ??
+    (global ? normaliseInternationalPhone(input.phone) : null);
   if (!phone) {
-    fieldErrors.phone = "Please enter a valid 10-digit Indian phone number.";
+    fieldErrors.phone = global
+      ? "Please enter a valid phone number. Outside India, start with your country code, for example +1."
+      : "Please enter a valid 10-digit Indian phone number.";
   }
 
   // Optional since 2026-09-03: the compact hero form does not ask, and the
@@ -494,6 +526,8 @@ export function toErpPayload(
     attribution.utm_term ? `Term: ${attribution.utm_term}` : "",
     attribution.utm_content ? `Ad: ${attribution.utm_content}` : "",
     attribution.gclid ? `gclid: ${attribution.gclid}` : "",
+    attribution.gbraid ? `gbraid: ${attribution.gbraid}` : "",
+    attribution.wbraid ? `wbraid: ${attribution.wbraid}` : "",
     attribution.fbclid ? `fbclid: ${attribution.fbclid}` : "",
     attribution.referrer ? `Referrer: ${attribution.referrer}` : "",
     `Submitted: ${nowIso}`,

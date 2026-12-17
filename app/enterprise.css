@@ -1,0 +1,260 @@
+/* Ai Alerto enterprise pages (/ai-video-analytics, its five solutions,
+   /enterprise-assessment, /partner-program) and the homepage solution tiles.
+   Builds on home.css tokens (--steel, --rule, --paper-2 …) and elv.css
+   (tables, FAQ, links). Nothing here overrides an existing rule. */
+
+/* ---------------------------------------------------------- solution tiles */
+
+/* Explicit columns, so five tiles never leave one alone on a row:
+   5 across, then 3 + 2, then 2, then 1. Four tiles (a solution page's
+   "other four") go 4 across, then 2 + 2. */
+.home-2026 .ent-sol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-2026 .ent-sol--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1100px) {
+  .home-2026 .ent-sol {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .home-2026 .ent-sol > li {
+    grid-column: span 2;
+  }
+  .home-2026 .ent-sol--5 > li:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+  .home-2026 .ent-sol--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home-2026 .ent-sol--4 > li {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .home-2026 .ent-sol,
+  .home-2026 .ent-sol--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home-2026 .ent-sol > li,
+  .home-2026 .ent-sol--5 > li:nth-child(4) {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-2026 .ent-sol,
+  .home-2026 .ent-sol--4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-2026 .ent-sol__tile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  padding: 24px 22px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.home-2026 .ent-sol__tile:hover,
+.home-2026 .ent-sol__tile:focus-visible {
+  border-color: var(--steel);
+  transform: translateY(-2px);
+}
+
+.home-2026 .ent-sol__name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--steel);
+}
+
+.home-2026 .ent-sol__pain {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.home-2026 .ent-sol__body {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.home-2026 .ent-sol__more {
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--steel);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.home-2026 .ent-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--steel-tint);
+  color: var(--steel);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------- steps */
+
+.home-2026 .ent-steps {
+  display: grid;
+  gap: 22px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-2026 .ent-steps > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.home-2026 .ent-steps h3 {
+  margin: 0 0 4px;
+  font-size: 1.08rem;
+}
+
+/* ------------------------------------------------------------------- tiers */
+
+.home-2026 .ent-tiers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-2026 .ent-tiers__level {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink-faint);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.home-2026 .ent-tiers ul {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+@media (max-width: 980px) {
+  .home-2026 .ent-tiers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .home-2026 .ent-tiers {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------------------------- proof */
+
+.home-2026 .ent-proof {
+  display: grid;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.home-2026 .ent-proof--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.home-2026 .ent-proof--1 {
+  max-width: 720px;
+}
+
+.home-2026 .ent-proof__img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 18px;
+}
+
+@media (max-width: 860px) {
+  .home-2026 .ent-proof--2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -------------------------------------------------------------------- form */
+
+.home-2026 .ent-form h3 {
+  margin: 0 0 18px;
+  font-size: 1.2rem;
+}
+
+.home-2026 .ent-form .h-actions {
+  margin-top: 20px;
+}
+
+/* -------------------------------------------------- homepage trust strip */
+
+.home-2026 .h-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 980px) {
+  .home-2026 .h-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .home-2026 .h-grid--4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------- homepage campaign eyebrow */
+
+.home-2026 .h-vhero__kicker {
+  margin: 0 0 14px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* "Your CCTV is watching. Who is understanding?" has a 14-letter word that
+   home.css's 52px floor pushes past a 375px phone. Same size elsewhere. */
+@media (max-width: 560px) {
+  .home-2026 #hero-heading {
+    font-size: clamp(36px, 11vw, 52px);
+    overflow-wrap: break-word;
+  }
+}

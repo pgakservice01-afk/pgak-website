@@ -88,7 +88,7 @@ These are suppliers' descriptions, not independent verification or a ranking. A 
 
 Keep a short decision note: the scope considered, evidence reviewed, mandatory items met, remaining gaps, accepted limitations and the person responsible for each next action. If a must-have remains untested, state that clearly. A favourable price or an unrelated feature should not erase it.
 
-For AI Alerto by PGAK, discuss your actual site requirement and the proposed configuration through the [assessment request](/free-audit). Refer to the [capability register](/platform/capabilities) and [evaluation method](/resources/evaluation-method) when defining what needs demonstration. Agree the evidence and scope before treating a feature description as an accepted result. Installers and dealers can use the separate [partner enquiry](/partners).
+For AI Alerto by PGAK, discuss your actual site requirement and the proposed configuration through the [assessment request](/free-audit). Refer to the [capability register](/platform/capabilities) and [evaluation method](/resources/evaluation-method) when defining what needs demonstration. Agree the evidence and scope before treating a feature description as an accepted result. Installers and dealers can use the separate [partner enquiry](/partner-program).
 
 ## How should I compare AI CCTV suppliers?
 

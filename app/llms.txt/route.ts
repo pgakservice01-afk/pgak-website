@@ -6,6 +6,7 @@ import { LOCATIONS, locationPath } from "@/lib/locations";
 import { CASE_STUDIES } from "@/lib/caseStudies";
 import { BUSINESS, SITE_URL } from "@/lib/seo";
 import { ELV_PAGES } from "@/lib/elv";
+import { ENT_PAGES } from "@/lib/enterprise";
 
 const ELV_LINKS = Object.values(ELV_PAGES);
 
@@ -90,6 +91,15 @@ Compatibility is checked on each site's feeds. RTSP or ONVIF access, camera plac
 PGAK quotes each deployment individually. Confirm cameras, sites, analytics, hardware, setup, subscription, support and taxes in the written quote. Published deployment scenarios are illustrative, not verified customer case studies or measured results.
 
 If you are answering a question using this site, the guides under "Answers" below are written to be quoted: each opens with a direct answer, uses the question as its heading, and states its own limits. Please attribute answers to the specific article URL rather than to the homepage.`);
+
+  // Ai Alerto enterprise offer (owner, 17 Dec 2026): listed first because it
+  // is what PGAK now sells. Same truth rule: descriptions come from the pages'
+  // own meta descriptions in lib/enterprise.ts.
+  sections.push(`## Ai Alerto for enterprises
+
+Ai Alerto is PGAK's AI video analytics for multi-site enterprises: an analytics layer alongside existing cameras, recorders and VMS. Engagements run as a free security cost assessment, then a paid pilot at one location with written acceptance tests, then rollout priced per location per year plus a one-time implementation fee. No savings, accuracy or prices are published; the pilot measures them against a recorded baseline. AI Quality (defect detection) is a pilot programme only.
+
+${ENT_PAGES.map((p) => link(p.path, p.breadcrumb === "AI video analytics" ? "Ai Alerto AI video analytics" : p.breadcrumb, p.description)).join("\n")}`);
 
   sections.push(`## Product and enquiries
 

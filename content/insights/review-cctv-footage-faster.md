@@ -82,7 +82,7 @@ Before sharing footage for technical assessment, confirm permission, the receivi
 
 State the question you need the footage to answer, the camera or recorder model and firmware if known, the relevant interval and whether it plays locally. Identify the proposed search method and any known gaps. A usable live stream alone is insufficient to establish archive import or search compatibility.
 
-[Video analytics for existing CCTV](/insights/add-ai-to-existing-cctv-cameras) explains initial suitability checks; [DVR versus NVR](/insights/dvr-vs-nvr-which-do-you-have) helps identify the recorder. [Request a CCTV assessment](/free-audit) to discuss the requirement and appropriate next checks. Installers and dealers can use the separate [partner enquiry](/partners) route.
+[Video analytics for existing CCTV](/insights/add-ai-to-existing-cctv-cameras) explains initial suitability checks; [DVR versus NVR](/insights/dvr-vs-nvr-which-do-you-have) helps identify the recorder. [Request a CCTV assessment](/free-audit) to discuss the requirement and appropriate next checks. Installers and dealers can use the separate [partner enquiry](/partner-program) route.
 
 ## Frequently asked questions
 

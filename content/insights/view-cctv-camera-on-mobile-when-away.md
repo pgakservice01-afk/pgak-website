@@ -87,7 +87,7 @@ For several sites, list the required cameras and users before comparing a [multi
 
 For an initial assessment, describe your site type, recorder make and model, camera count, whether local playback works, and whether the problem occurs on Wi-Fi, mobile data or both. Do not put passwords, device QR codes or private footage into a general enquiry. Agree any later technical access or file transfer separately.
 
-[Request a CCTV assessment](/free-audit) to discuss the required view, existing equipment and next checks. AI Alerto by PGAK compatibility and any implementation or support scope must be confirmed for the proposed configuration. Installers and dealers can use the separate [partner enquiry route](/partners).
+[Request a CCTV assessment](/free-audit) to discuss the required view, existing equipment and next checks. AI Alerto by PGAK compatibility and any implementation or support scope must be confirmed for the proposed configuration. Installers and dealers can use the separate [partner enquiry route](/partner-program).
 
 ## Frequently asked questions
 
