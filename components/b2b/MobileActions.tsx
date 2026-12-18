@@ -81,12 +81,23 @@ export default function MobileActions() {
         <WhatsAppIcon className="h-5 w-5 flex-none" />
         <span>WhatsApp</span>
       </a>
+      {/* Enterprise-only since 17 Dec 2026: the main phone action is the free
+          enterprise security cost assessment (owner, 18 Dec 2026: "Yes,
+          switch it"), no longer the small-site camera check at /free-audit.
+          On the assessment page itself it jumps straight to the form. */}
       <a
-        href={isConsultancy ? "#book-call" : "/free-audit"}
+        href={
+          isConsultancy
+            ? "#book-call"
+            : path === "/enterprise-assessment"
+              ? "#enquire"
+              : "/enterprise-assessment"
+        }
         className="btn btn-primary"
-        data-cta={isConsultancy ? "mobile-design-call" : "mobile-camera-check"}
+        data-cta={isConsultancy ? "mobile-design-call" : "mobile-enterprise-assessment"}
+        data-intent={isConsultancy ? undefined : "assessment"}
       >
-        {isConsultancy ? "Discuss design" : "Check my cameras"}
+        {isConsultancy ? "Discuss design" : "Free assessment"}
       </a>
     </nav>
   );
