@@ -14,7 +14,7 @@
 import { HONEYPOT_FIELD, type FieldErrors } from "./leads";
 import { readAttribution } from "./attribution";
 import { fbTrack } from "./fbpixel";
-import { trackLead, trackConversion } from "./analytics";
+import { trackLead, trackConversion, ADS_ENTERPRISE_ENQUIRY } from "./analytics";
 import { waHref } from "./whatsapp";
 import { BUSINESS } from "./seo";
 
@@ -199,6 +199,14 @@ export async function submitLead(
           trackConversion("consult_request", { form_name: opts.formName });
         else
           trackConversion("assessment_request", { form_name: opts.formName });
+        // Google Ads counts Ai Alerto enterprise enquiries only: not partner
+        // applications, not the older CCTV forms. transaction_id is the form's
+        // random ref, so Ads drops a repeat of the same enquiry.
+        if (opts.leadType === "enterprise")
+          trackConversion("conversion", {
+            send_to: ADS_ENTERPRISE_ENQUIRY,
+            transaction_id: opts.ref,
+          });
         if (!isPartner) trackLead(opts.formName, {
           cta: opts.cta,
           cameras: values.cameras,

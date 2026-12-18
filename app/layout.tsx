@@ -28,6 +28,7 @@ const ANALYTICS_ENABLED =
   process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === "true";
 import MobileActions from "@/components/b2b/MobileActions";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
+import { GOOGLE_ADS_ID } from "@/lib/analytics";
 import { FB_PIXEL_ID } from "@/lib/fbpixel";
 import ConversionEvents from "@/components/ConversionEvents";
 import MarketingOverlays from "@/components/MarketingOverlays";
@@ -123,7 +124,7 @@ export default function RootLayout({
           <MobileActions />
         </>
         {ANALYTICS_ENABLED && (
-          <DeferredAnalytics gaIds={GA_IDS} clarityId={CLARITY_ID} />
+          <DeferredAnalytics gaIds={GA_IDS} adsId={GOOGLE_ADS_ID} clarityId={CLARITY_ID} />
         )}
         {ANALYTICS_ENABLED && (
           <noscript
