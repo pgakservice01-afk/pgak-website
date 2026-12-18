@@ -3,17 +3,21 @@ import Footer from "@/components/sections/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import type { PagePicture } from "@/lib/page-pictures";
+import PagePictureFigure from "@/components/PagePictureFigure";
 export default function BuyerPage({
   title,
   intro,
   path,
   eyebrow = "TECHNICAL BUYER GUIDE",
+  picture,
   children,
 }: {
   title: string;
   intro: string;
   path: string;
   eyebrow?: string;
+  picture?: PagePicture;
   children: React.ReactNode;
 }) {
   const trail = [
@@ -37,6 +41,13 @@ export default function BuyerPage({
             <h1>{title}</h1>
             <p className="buyer-lede">{intro}</p>
           </header>
+          {picture && (
+            <PagePictureFigure
+              picture={picture}
+              priority
+              className="mb-10 max-w-[860px]"
+            />
+          )}
           {children}
         </div>
       </main>

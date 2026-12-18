@@ -23,6 +23,8 @@ import {
 } from "@/lib/schema";
 import { getAllInsights } from "@/lib/insights";
 import { SOLUTIONS, type Solution } from "@/lib/solutions";
+import { pagePicture } from "@/lib/page-pictures";
+import PagePictureFigure from "@/components/PagePictureFigure";
 
 /** The hero photo's column is ~45% of the page on desktop, full width below. */
 const HERO_PHOTO_SIZES = "(min-width: 1024px) 45vw, 100vw";
@@ -38,6 +40,8 @@ const HERO_PHOTO_SIZES = "(min-width: 1024px) 45vw, 100vw";
 export default function SolutionPage({ solution }: { solution: Solution }) {
   const s = solution;
   const path = `/${s.slug}`;
+  // A page without a stock hero photo shows its concept picture, if it has one.
+  const picture = s.heroPhoto ? undefined : pagePicture(path);
 
   const trail = [
     { name: "Home", path: "/" },
@@ -87,7 +91,7 @@ export default function SolutionPage({ solution }: { solution: Solution }) {
                 sizes, so the browser fetches one file. */}
             <div
               className={
-                s.heroPhoto
+                s.heroPhoto || picture
                   ? "lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-start lg:gap-12"
                   : undefined
               }
@@ -105,6 +109,13 @@ export default function SolutionPage({ solution }: { solution: Solution }) {
                   <StockFigure
                     photo={s.heroPhoto}
                     sizes={HERO_PHOTO_SIZES}
+                    priority
+                    className="mt-7 lg:hidden"
+                  />
+                )}
+                {picture && (
+                  <PagePictureFigure
+                    picture={picture}
                     priority
                     className="mt-7 lg:hidden"
                   />
@@ -145,6 +156,13 @@ export default function SolutionPage({ solution }: { solution: Solution }) {
                 <StockFigure
                   photo={s.heroPhoto}
                   sizes={HERO_PHOTO_SIZES}
+                  priority
+                  className="mt-10 hidden lg:block"
+                />
+              )}
+              {picture && (
+                <PagePictureFigure
+                  picture={picture}
                   priority
                   className="mt-10 hidden lg:block"
                 />

@@ -5,6 +5,7 @@ import { PROOF_NOTICE } from "@/lib/b2b/claims";
 import ProofBlock from "@/components/solutions/ProofBlock";
 import { getSolution } from "@/lib/solutions";
 import ScopeAndEvidence from "@/components/sections/ScopeAndEvidence";
+import { pagePicture } from "@/lib/page-pictures";
 export default function BuyerSolution({ slug }: { slug: string }) {
   // Proof lives on the original solution record, which this template does not
   // otherwise read.
@@ -15,6 +16,7 @@ export default function BuyerSolution({ slug }: { slug: string }) {
       title={s.title}
       intro={s.intro}
       path={`/${slug}`}
+      picture={pagePicture(`/${slug}`)}
       eyebrow={
         s.kind === "industry" ? "INDUSTRY WORKFLOW" : "PROBLEM & REQUIREMENTS"
       }

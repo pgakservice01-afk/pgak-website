@@ -18,6 +18,8 @@ import {
 import { CAPABILITIES, getCapability } from "@/lib/capabilities";
 import { industriesForCapability } from "@/lib/industries";
 import { SOLUTIONS } from "@/lib/solutions";
+import { pagePicture } from "@/lib/page-pictures";
+import PagePictureFigure from "@/components/PagePictureFigure";
 
 /**
  * Detailed page per AI capability. Statically generated from
@@ -64,6 +66,7 @@ export default async function CapabilityPage({
     .filter((s): s is NonNullable<typeof s> => Boolean(s));
 
   const siblings = CAPABILITIES.filter((x) => x.slug !== c.slug);
+  const picture = pagePicture(`/features/${c.slug}`);
 
   return (
     <>
@@ -101,6 +104,13 @@ export default async function CapabilityPage({
                 All features
               </Link>
             </div>
+            {picture && (
+              <PagePictureFigure
+                picture={picture}
+                priority
+                className="mt-10 max-w-[880px]"
+              />
+            )}
           </div>
         </section>
 

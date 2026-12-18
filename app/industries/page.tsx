@@ -11,6 +11,7 @@ import { INDUSTRIES } from "@/lib/industries";
 import { CAPABILITIES } from "@/lib/capabilities";
 import { SOLUTIONS } from "@/lib/solutions";
 import { getAllInsights } from "@/lib/insights";
+import { INDUSTRY_TILES } from "@/lib/page-pictures";
 
 /**
  * The industries hub: the site's existing pages, cut by sector.
@@ -88,6 +89,30 @@ export default function IndustriesPage() {
               Suitability is decided on your own camera views and stream access,
               not by your sector. If yours is not listed, the assessment is the
               same — <Link href="/contact" className="text-accent underline underline-offset-2">tell us about the site</Link>.
+            </p>
+
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {INDUSTRY_TILES.map((tile) => (
+                <Link key={tile.href} href={tile.href} className="group block">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={tile.picture.src}
+                    alt={tile.picture.alt}
+                    width={tile.picture.width}
+                    height={tile.picture.height}
+                    loading="lazy"
+                    decoding="async"
+                    className="aspect-[3/2] w-full rounded-[14px] border border-line object-cover transition-colors group-hover:border-accent/40"
+                  />
+                  <span className="mt-2 block text-[0.88rem] text-ink-soft transition-colors group-hover:text-accent">
+                    {tile.label} →
+                  </span>
+                </Link>
+              ))}
+            </div>
+            <p className="mt-3 text-[0.78rem] leading-snug text-ink-soft">
+              AI-generated illustrations of the idea on each linked page. They
+              are not PGAK screenshots, customer sites or measured results.
             </p>
           </div>
         </section>
