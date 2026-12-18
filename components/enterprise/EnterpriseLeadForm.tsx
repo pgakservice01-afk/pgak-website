@@ -56,12 +56,12 @@ const ROLES = [
 const SITES = ["1 site", "2–10 sites", "11–50 sites", "51–100 sites", "More than 100 sites"] as const;
 const CAMERAS = ["Under 50", "50–200", "201–1,000", "More than 1,000", "Not sure"] as const;
 const BUSINESS_TYPES = [
-  "CCTV installer",
   "ELV or security system integrator",
   "IT infrastructure reseller",
-  "Distributor",
   "MEP or ELV consultant",
   "Facility-management company",
+  "CCTV installer",
+  "Distributor",
   "Other",
 ] as const;
 

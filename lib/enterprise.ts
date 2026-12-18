@@ -16,8 +16,10 @@
  *     counting, ANPR, dispatch, forklift safety. Quality is a pilot programme.
  *   - Global audience, India pilots first. /ai-video-analytics and
  *     /partner-program are the India Google Ads landing pages.
- *   - Partner programme: four tiers, commercial terms on request, no exclusive
- *     territories.
+ *   - Partner programme (18 Dec 2026): written for system integrators serving
+ *     enterprises. Four tiers, no exclusive territories. Commission, margins
+ *     and other money terms are NOT mentioned on the site; the owner discusses
+ *     them in meetings.
  *
  * Evidence rules (lib/b2b/claims.ts, lib/proof/projects.ts): a recording is
  * shown only from an approved proof project, with its own conditions and
@@ -663,63 +665,75 @@ const ASSESSMENT: EntPageData = {
 
 const PARTNERS: EntPageData = {
   path: ENT_PARTNERS,
-  metaTitle: "Partner Programme for CCTV Integrators | Ai Alerto by PGAK",
+  metaTitle: "System Integrator Partner Programme | Ai Alerto by PGAK",
   description:
-    "Ai Alerto partner programme for CCTV installers, security integrators, IT resellers and distributors: add AI video analytics to the sites you serve.",
-  keywords: ["CCTV software partner program", "security system integrator partnership", "AI video analytics partner program India", "video analytics reseller", "CCTV integrator programme"],
+    "Ai Alerto partner programme for security, ELV and IT system integrators: add AI video analytics to the enterprise sites you deliver, with our team.",
+  keywords: ["system integrator partner programme", "security system integrator", "ELV system integrator", "AI video analytics partner program India", "video analytics for system integrators"],
   breadcrumb: "Partner programme",
   serviceName: "Ai Alerto partner programme",
   serviceType: "Channel partner programme",
-  audience: "CCTV installers, security integrators, IT resellers, distributors and consultants",
-  eyebrow: "Ai Alerto partner programme",
-  h1: "Build your enterprise video technology business with us",
-  lede: "For CCTV installers, ELV and security integrators, IT resellers, distributors and consultants who already serve enterprise sites. Add AI video analytics and recurring services to the camera estates you have installed.",
-  trustline: "Product training · demo access · technical support from our team in India · terms shared after a call",
+  audience: "Security, ELV and IT system integrators, consultants and facility-management companies that serve enterprises",
+  eyebrow: "Ai Alerto partner programme for system integrators",
+  h1: "AI video analytics for the enterprise projects you deliver",
+  lede: "For system integrators who design, install and support security and IT systems at factories, warehouses, logistics parks, hospitals and multi-site businesses. Add Ai Alerto to the camera estates you already look after, with our team beside you from the first customer meeting to rollout.",
+  trustline: "Product training · demo access · presales and pilot support from our team in India",
   primary: "Apply for partnership",
-  secondary: { label: "See what you can sell", href: "#solutions" },
+  secondary: { label: "See what you can offer", href: "#solutions" },
   blocks: [
     {
       type: "cards",
       id: "who",
       heading: "Who the programme is for",
+      cols: 2,
       items: [
-        { title: "CCTV installers", body: "Offer analytics on cameras you have already fitted, and a reason to go back to every customer." },
-        { title: "ELV and security integrators", body: "Add analytics to multi-site projects and tenders you already bid for." },
-        { title: "IT infrastructure resellers", body: "Sell software and services alongside network and server work." },
-        { title: "Distributors", body: "Carry a software line your dealer network can attach to camera sales." },
-        { title: "MEP and ELV consultants", body: "Specify analytics in designs, with the technical detail you need." },
+        { title: "Security and ELV system integrators", body: "Add analytics to the multi-site projects and tenders you already deliver." },
+        { title: "IT and network integrators", body: "Offer analytics alongside the network, server and storage work you do for enterprise sites." },
+        { title: "MEP and ELV consultants", body: "Specify analytics in your designs, with the technical detail you need." },
         { title: "Facility-management companies", body: "Support guarding and site services with analytics on the sites you run." },
       ],
     },
     {
       type: "solutions",
       id: "solutions",
-      heading: "What you can offer your customers",
-      lede: "Five solutions on one platform, sold into the camera estates you already know.",
+      heading: "What you can offer your enterprise customers",
+      lede: "Five solutions on one platform, running on the CCTV your customers already have.",
       tint: true,
+    },
+    {
+      type: "steps",
+      id: "project",
+      heading: "How a customer project runs with us",
+      lede: "You bring the customer. Our team works the opportunity with you at every step.",
+      items: [
+        { title: "You introduce the customer", body: "Register the opportunity and tell us the sites and the problem the customer wants solved." },
+        { title: "Free security cost assessment", body: "We assess the customer's cameras, sites and security costs with you, and show where the analytics fit." },
+        { title: "Demonstration on the customer's problem", body: "We demonstrate the relevant solution to the customer's team, with you in the room." },
+        { title: "Paid pilot at one site", body: "One location, the events that matter most and acceptance tests agreed in writing before it starts." },
+        { title: "Rollout across sites", body: "Once the pilot is accepted, the rollout is planned site by site, with each side's role agreed before it starts." },
+      ],
     },
     {
       type: "tiers",
       id: "tiers",
       heading: "Four partner levels",
       lede: "Every partner starts as Registered and moves up as you train, sell and support.",
+      tint: true,
       items: [
-        { name: "Registered", forWho: "Partners getting started", gets: ["Referral mechanism", "Introductory sales material", "Deal registration"] },
-        { name: "Certified", forWho: "Partners who sell and install", gets: ["Product training and certification", "Demo access", "Resale opportunity"] },
+        { name: "Registered", forWho: "Partners getting started", gets: ["Introductory sales material", "Deal registration", "Partner demo"] },
+        { name: "Certified", forWho: "Partners who sell and deliver", gets: ["Product training and certification", "Demo access for customer meetings", "Technical presales support"] },
         { name: "Gold", forWho: "Partners with an active pipeline", gets: ["Joint marketing", "Co-selling on opportunities", "Regional support"] },
         { name: "Strategic", forWho: "Partners on large and national projects", gets: ["Large projects and national accounts", "Integration support", "Dedicated contact"] },
       ],
-      note: "Commercial terms (margins, referral fees and pricing) are shared after a call. No exclusive territories are offered at this stage.",
+      note: "How we work together is agreed in a meeting with our team. No exclusive territories are offered at this stage.",
     },
     {
       type: "steps",
       id: "how",
       heading: "How to join",
-      tint: true,
       items: [
-        { title: "Apply", body: "Tell us about your business, your customers and the area you cover." },
-        { title: "Partner call and demo", body: "We show the product and talk through how partners work with us." },
-        { title: "Technical and commercial review", body: "We agree the level, the terms and what support you will need." },
+        { title: "Apply", body: "Tell us about your business, your enterprise customers and the area you cover." },
+        { title: "Partner meeting and demo", body: "We show the product and talk through how we work with integrators." },
+        { title: "Technical review", body: "We look at the projects you deliver and the support your customers will need." },
         { title: "Onboarding and training", body: "Product training, demo access and sales material for your team." },
         { title: "First joint opportunity", body: "We work the first customer together." },
       ],
@@ -729,30 +743,33 @@ const PARTNERS: EntPageData = {
       id: "need",
       heading: "What we look for in a partner",
       cols: 2,
+      tint: true,
       items: [
-        { title: "A registered business", body: "A company or firm that installs, integrates, resells or specifies security or IT systems." },
+        { title: "Enterprise customers", body: "Existing relationships with factories, warehouses, hospitals, campuses or other multi-site businesses." },
+        { title: "Large-project experience", body: "A record of delivering and supporting security, ELV or IT projects across several sites." },
         { title: "Installation and support capability", body: "A team that can visit sites, configure cameras and networks, and support customers." },
         { title: "A defined service area", body: "The cities, states or countries where you can deliver and support." },
-        { title: "Enterprise customers", body: "Existing relationships with factories, warehouses, hospitals, offices or other multi-site businesses." },
       ],
     },
   ],
   faqs: [
-    { q: "What do partners earn?", a: "Margins, referral fees and pricing depend on the level and the deal, and are shared after a call. They are not published." },
+    { q: "Who is the programme for?", a: "System integrators, consultants and facility-management companies that deliver security, ELV or IT projects for enterprises. It is built for multi-site projects; small single-site jobs are not its focus." },
+    { q: "What happens after I apply?", a: "Our partner team reviews your details and calls to arrange a meeting and a demo. How we work together on projects is discussed in that meeting." },
     { q: "Do you offer exclusive territories?", a: "Not at this stage. We will review it once partner performance and legal terms are established." },
     { q: "Do you sell direct as well?", a: "Yes, to some enterprise accounts. Deal registration protects the opportunities partners bring." },
     { q: "Do I need to be in India?", a: "Partners in India are onboarded first. Partners in the UAE, the UK, Germany and the USA can apply now and will be contacted as those regions open." },
-    { q: "Does Ai Alerto work with the cameras I install?", a: "With compatible cameras that provide standard video streams. Compatibility is confirmed model by model; partner training covers how to check it." },
+    { q: "Does Ai Alerto work with the cameras my customers already have?", a: "With compatible cameras that provide standard video streams. Compatibility is confirmed model by model; partner training covers how to check it." },
   ],
   form: {
     variant: "partner",
     formName: "partner_request",
     heading: "Apply for partnership",
-    lede: "Tell us about your business. We will call to arrange a partner demo and discuss the programme.",
+    lede: "Tell us about your business and the enterprise customers you serve. We will call to arrange a partner meeting and demo.",
     submitLabel: "Apply for partnership",
   },
   related: [
     { href: ENT_HUB, text: "The five Ai Alerto solutions" },
+    { href: ENT_ASSESSMENT, text: "The free security cost assessment" },
     { href: "/platform/compatibility", text: "Camera compatibility" },
     { href: "/elv-consulting", text: "ELV design consulting" },
   ],
