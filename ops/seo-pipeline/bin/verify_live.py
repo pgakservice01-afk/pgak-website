@@ -105,6 +105,13 @@ def check_page(slug, fm, max_wait=900):
         firewall.append("cover image (firewall)")
     elif icode != 200 or "image" not in ctype:
         problems.append(f"cover image URL returns {icode} {ctype}")
+    # In-article figures (RUNBOOK step 5b): every one the page shows must load.
+    for fig in sorted(set(re.findall(rf"/insights/figures/{re.escape(slug)}-[1-3]\.webp", html))):
+        fcode, fctype, _, fblk = http(f"{ORIGIN}{fig}")
+        if fblk:
+            firewall.append(f"{fig} (firewall)")
+        elif fcode != 200 or "image" not in fctype:
+            problems.append(f"figure {fig} returns {fcode} {fctype}")
     scode, _, sm, sblk = http(f"{ORIGIN}/sitemap.xml")
     if sblk:
         firewall.append("sitemap.xml (firewall)")

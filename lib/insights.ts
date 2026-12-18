@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { marked } from "marked";
+import { Marked } from "marked";
 
 /**
  * Insights (blog) loader — reads markdown files from content/insights/ at
@@ -27,6 +27,58 @@ const CONTENT_DIR = path.join(process.cwd(), "content", "insights");
  * level, replacing the live version, and deleting `draft: true`.
  */
 const DRAFT_DIR = path.join(CONTENT_DIR, "_drafts");
+
+
+/**
+ * Width and height of a WebP or PNG in /public, read from its file header, so
+ * an image inside an article reserves its space before it loads (no layout
+ * shift). Anything else, or a missing file, renders without dimensions.
+ */
+function publicImageSize(href: string): { width: number; height: number } | null {
+  if (!href.startsWith("/") || href.includes("..")) return null;
+  const b = Buffer.alloc(32);
+  try {
+    const fd = fs.openSync(path.join(process.cwd(), "public", href.split(/[?#]/)[0]), "r");
+    try {
+      fs.readSync(fd, b, 0, 32, 0);
+    } finally {
+      fs.closeSync(fd);
+    }
+  } catch {
+    return null;
+  }
+  if (b.toString("ascii", 0, 4) === "RIFF" && b.toString("ascii", 8, 12) === "WEBP") {
+    const chunk = b.toString("ascii", 12, 16);
+    if (chunk === "VP8X") return { width: 1 + b.readUIntLE(24, 3), height: 1 + b.readUIntLE(27, 3) };
+    if (chunk === "VP8 ") return { width: b.readUInt16LE(26) & 0x3fff, height: b.readUInt16LE(28) & 0x3fff };
+    if (chunk === "VP8L") {
+      const bits = b.readUInt32LE(21);
+      return { width: (bits & 0x3fff) + 1, height: ((bits >>> 14) & 0x3fff) + 1 };
+    }
+    return null;
+  }
+  if (b.readUInt32BE(0) === 0x89504e47) return { width: b.readUInt32BE(16), height: b.readUInt32BE(20) };
+  return null;
+}
+
+const attr = (v: string) =>
+  v.replace(/&(?!#?\w+;)/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/**
+ * Article markdown renderer. Images in a post body (the in-article figures the
+ * pipeline draws, see ops/seo-pipeline/bin/make_figure.mjs) get their real
+ * width/height and load lazily, since they always sit below the cover.
+ */
+const md = new Marked({
+  renderer: {
+    image({ href, title, text }) {
+      const size = publicImageSize(href);
+      const dims = size ? ` width="${size.width}" height="${size.height}"` : "";
+      const t = title ? ` title="${attr(title)}"` : "";
+      return `<img src="${attr(href)}" alt="${attr(text)}"${t}${dims} loading="lazy" decoding="async">`;
+    },
+  },
+});
 
 export function showDrafts(): boolean {
   if (process.env.VERCEL_ENV === "production") return false;
@@ -194,7 +246,7 @@ export function getInsight(slug: string): Insight | null {
   if (!fs.existsSync(file)) return null;
   const raw = fs.readFileSync(file, "utf8");
   const { data, content } = matter(raw);
-  const html = marked.parse(content, { async: false }) as string;
+  const html = md.parse(content, { async: false }) as string;
   const meta = toMeta(slug, data, content);
   return { ...meta, ...(file === draft ? { draft: true } : {}), html };
 }

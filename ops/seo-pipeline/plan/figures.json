@@ -1,0 +1,146 @@
+{
+  "note": "Owner, 18 Dec 2026 (\"Do all three\"): add in-article figures to the 20 posts with the most Google impressions (28 days to 16 Dec 2026) whose text has a list or table that can be drawn, a few a day. Only figure lines and figure files change; the text and dates stay as they are. RUNBOOK step 8b.",
+  "per_day": 3,
+  "posts": [
+    {
+      "slug": "cctv-camera-electricity-consumption-per-month",
+      "impressions": 620,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-footage-retention-period-india",
+      "impressions": 282,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "can-hotel-give-cctv-footage-india",
+      "impressions": 230,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "aadhaar-based-attendance-and-aebas-explained",
+      "impressions": 182,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "attendance-records-law-india",
+      "impressions": 131,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "how-to-take-cctv-footage-backup",
+      "impressions": 121,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-storage-how-many-days",
+      "impressions": 104,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-camera-without-dvr",
+      "impressions": 98,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-signage-requirements-india",
+      "impressions": 91,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-rack-size-nvr-switch-ups",
+      "impressions": 70,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "can-cctv-camera-see-in-the-dark",
+      "impressions": 61,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "how-much-area-does-a-cctv-camera-cover",
+      "impressions": 58,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-camera-layout-plan-drawing",
+      "impressions": 57,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-camera-for-shop-without-wifi",
+      "impressions": 47,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "ppe-vest-detection-existing-cctv",
+      "impressions": 47,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "employee-refuses-biometric-consent",
+      "impressions": 46,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-camera-mounting-height-guide",
+      "impressions": 45,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "digital-attendance-vs-time-attendance-system",
+      "impressions": 41,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "2mp-vs-5mp-cctv-camera",
+      "impressions": 37,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    },
+    {
+      "slug": "cctv-camera-for-clinic-placement-privacy",
+      "impressions": 37,
+      "status": "pending",
+      "date": null,
+      "figures": 0
+    }
+  ]
+}

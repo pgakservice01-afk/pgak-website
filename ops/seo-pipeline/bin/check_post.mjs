@@ -143,7 +143,7 @@ const h2 = [...bodyNoCode.matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim());
 if (h2.length < 4 || h2.length > 12) fail(`body has ${h2.length} H2 headings; use 4-12`);
 if (new Set(h2.map((h) => h.toLowerCase())).size !== h2.length) fail("two H2 headings are identical");
 if (h2.some((h) => h.toLowerCase() === title.toLowerCase())) fail("an H2 repeats the title");
-const words = bodyNoCode.replace(/[#*_>`\[\]\(\)]/g, " ").split(/\s+/).filter(Boolean).length;
+const words = bodyNoCode.replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/[#*_>`\[\]\(\)]/g, " ").split(/\s+/).filter(Boolean).length;
 if (words < 750 || words > 1700) fail(`body is ${words} words; must be 750-1700`);
 if (typeof data.readTime === "number") {
   const est = Math.max(1, Math.round(words / 220));
@@ -180,12 +180,18 @@ else {
 const linkRe = /(!?)\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g;
 const internal = new Set();
 const external = [];
+const figures = [];
 for (const m of bodyNoCode.matchAll(linkRe)) {
   const [, bang, text, href] = m;
   if (bang) {
     const src = href.startsWith("/") ? join(REPO, "public", href) : null;
     if (!src || !existsSync(src)) fail(`inline image ${href} does not exist in /public`);
     if (!text.trim()) fail(`inline image ${href} has empty alt text`);
+    else if (text.trim().length < 25 || text.trim().length > 320) fail(`inline image ${href} alt text is ${text.trim().length} chars; describe what it shows in 25-320`);
+    if (new RegExp(`^/insights/figures/${slug}-[1-3]\\.webp$`).test(href)) {
+      figures.push(href);
+      if (src && existsSync(src) && statSync(src).size > 300 * 1024) fail(`figure ${href} is over 300 KB`);
+    } else fail(`inline image ${href}: article images must be this post's figures, /insights/figures/${slug}-<n>.webp (RUNBOOK step 5b)`);
     continue;
   }
   if (!text.trim()) fail(`link to ${href} has empty anchor text`);
@@ -202,6 +208,10 @@ for (const m of bodyNoCode.matchAll(linkRe)) {
     else external.push(href);
   } else fail(`link "${href}" must start with /, # or https://`);
 }
+// In-article figures (owner, 18 Dec 2026: "a lot of content but not a lot of photos").
+if (figures.length === 0) fail(`no in-article figure: run node ops/seo-pipeline/bin/make_figure.mjs --slug ${slug} (RUNBOOK step 5b)`);
+if (figures.length > 3) fail(`${figures.length} in-article figures; use 1-3`);
+if (new Set(figures).size !== figures.length) fail("the same figure appears twice");
 if (internal.size < 2) fail(`only ${internal.size} distinct internal links to live PGAK pages; need >= 2 relevant ones`);
 if (external.length > 6) fail(`${external.length} external links; keep <= 6, only authoritative sources`);
 for (const href of [...new Set(external)]) {

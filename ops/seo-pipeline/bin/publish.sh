@@ -2,8 +2,9 @@
 # Publish gate + push for today's new posts. Pushing to main = Vercel production deploy.
 #   bash ops/seo-pipeline/bin/publish.sh slug1 [slug2 slug3]
 #   bash ops/seo-pipeline/bin/publish.sh --dry-run slug1 [...]
-# Allowed changes: content/insights/<slug>.md and public/insights/covers/<slug>.webp for the
-# given slugs, plus deletion of used photos in ops/seo-pipeline/library/images/.
+# Allowed changes: content/insights/<slug>.md, public/insights/covers/<slug>.webp and the
+# in-article figures public/insights/figures/<slug>-<n>.webp for the given slugs, plus
+# deletion of used photos in ops/seo-pipeline/library/images/.
 # Prints PUBLISH_OK sha=<sha> | PUBLISH_DRYRUN_OK | PUBLISH_FAIL:<reason>
 main() {
   set -u
@@ -24,6 +25,7 @@ main() {
     for s in "${SLUGS[@]}"; do
       [ "$f" = "content/insights/$s.md" ] && ok=1
       [ "$f" = "public/insights/covers/$s.webp" ] && ok=1
+      [[ "$f" =~ ^public/insights/figures/$s-[1-3]\.webp$ ]] && ok=1
     done
     if [[ "$f" =~ ^ops/seo-pipeline/library/images/[a-z0-9-]+\.webp$ ]] && [[ "$st" == *D* ]]; then ok=1; fi
     [ $ok = 1 ] || fail "unexpected change outside today's posts: '$line' (revert it; the pipeline only publishes posts)"
@@ -52,8 +54,10 @@ main() {
   for s in "${SLUGS[@]}"; do
     TITLE=$(node --input-type=module -e "import {matter} from '$PD/bin/lib.mjs'; import {readFileSync} from 'node:fs'; process.stdout.write(String(matter(readFileSync('content/insights/$s.md','utf8')).data.title))")
     git add -- "content/insights/$s.md" "public/insights/covers/$s.webp"
+    FIGS=$(ls public/insights/figures/"$s"-[1-3].webp 2>/dev/null | tr '\n' ' ')
+    [ -n "$FIGS" ] && git add -- $FIGS
     git -c user.name="PGAK SEO Pipeline (Claude)" -c user.email="pgak.service01@gmail.com" \
-      commit --quiet -m "Insight: $TITLE" -m "Daily SEO pipeline (cloud). Files: content/insights/$s.md, public/insights/covers/$s.webp" || fail "commit failed for $s"
+      commit --quiet -m "Insight: $TITLE" -m "Daily SEO pipeline (cloud). Files: content/insights/$s.md, public/insights/covers/$s.webp ${FIGS}" || fail "commit failed for $s"
   done
   if [ -n "$(git status --porcelain -- ops/seo-pipeline/library/images)" ]; then
     git add -A -- ops/seo-pipeline/library/images

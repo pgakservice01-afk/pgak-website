@@ -24,7 +24,10 @@ one consolidated report email goes out every day: `REPORT.md`.
 | `bin/pick_cover.mjs` | best unused photo from `library/` for an article |
 | `bin/fit_image.mjs` | brands a photo into a 1600×900 WebP cover |
 | `bin/make_cover.mjs` | code-drawn branded cover (fallback) |
-| `bin/check_post.mjs` | publish gate (frontmatter, links, FAQ visibility, claims, sources, duplicates, image) |
+| `bin/make_figure.mjs` | 1–2 code-drawn in-article diagrams from a post's own steps, checklists or tables (`public/insights/figures/`) |
+| `bin/check_post.mjs` | publish gate (frontmatter, links, FAQ visibility, claims, sources, duplicates, cover, in-article figures) |
+| `bin/backfill_figures.mjs` | the owner-approved figure backfill on older posts (`plan/figures.json`, 3 a day) |
+| `bin/publish_figures.sh` | ships backfilled figures only (figure lines and files, after a passing build) |
 | `bin/research.mjs` | Trends check and the compulsory research record; `publish.sh` stops without it |
 | `bin/publish.sh` | scope check, gate, `npm run build`, commits, push |
 | `bin/verify_live.py` | Vercel status + live page checks |
