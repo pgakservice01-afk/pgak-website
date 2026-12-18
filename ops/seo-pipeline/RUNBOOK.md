@@ -154,7 +154,7 @@ The plan is `PD/plan/CONTENT_PLAN.md` (rules), `pages.json` (each page's primary
 
 1. `node ops/seo-pipeline/bin/backfill_figures.mjs --next 3` → `BACKFILL_SLUGS a,b,c` (empty when the queue is done or already did today's 3; then skip to step 9). It skips any post with an open content-plan change.
 2. Read every new figure image and check it as in step 5b.3. For a bad one: `node ops/seo-pipeline/bin/make_figure.mjs --slug <slug> --remove`, set that post's `status` back to `pending` with a `note` in `figures.json`, and leave it out of step 3.
-3. `bash ops/seo-pipeline/bin/publish_figures.sh <slug> [<slug> <slug>]` → `FIGURES_PUBLISH_OK sha=<sha>`. Then `node scripts/indexnow.mjs /insights/<slug> …` for those posts. On `FIGURES_PUBLISH_FAIL:<reason>`: `git checkout -- content/insights ops/seo-pipeline/plan/figures.json && rm -f public/insights/figures/<slug>-*.webp` for those posts and report the reason as an attention item. This step never blocks or undoes the day's new posts.
+3. `bash ops/seo-pipeline/bin/publish_figures.sh <slug> [<slug> <slug>]` → `FIGURES_PUBLISH_OK sha=<sha>`. No separate IndexNow for them: section 0 allows 10 URLs a day and step 7 used them. On `FIGURES_PUBLISH_FAIL:<reason>`: `git checkout -- content/insights ops/seo-pipeline/plan/figures.json && rm -f public/insights/figures/<slug>-*.webp` for those posts and report the reason as an attention item. This step never blocks or undoes the day's new posts.
 4. In the report's `plan` block add `"figures": "<n> posts given figures (<slugs>) <sha> | queue done | none today: <reason>; <done> of 20 done"`.
 
 ## 9. Report hand-off (always)
