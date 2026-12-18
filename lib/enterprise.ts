@@ -161,10 +161,12 @@ const COMMON_FAQS: EntFaq[] = [
 
 const HUB: EntPageData = {
   path: ENT_HUB,
-  metaTitle: "AI Video Analytics for Enterprises | Ai Alerto by PGAK",
+  metaTitle: "AI Video Analytics Solutions for Enterprises | Ai Alerto",
   description:
     "Ai Alerto adds AI video analytics to the CCTV your sites already have: dispatch, safety, security, productivity and quality. Start with a free assessment.",
   keywords: [
+    "video analytics solutions",
+    "AI video analytics",
     "AI video analytics software",
     "AI CCTV analytics",
     "industrial video analytics",
@@ -368,10 +370,10 @@ const DISPATCH = solutionPage(sol("dispatch"), {
 });
 
 const SAFETY = solutionPage(sol("safety"), {
-  metaTitle: "AI Safety: Forklift and PPE Video Analytics | Ai Alerto",
+  metaTitle: "Forklift Safety and PPE Video Analytics | Ai Alerto",
   description:
     "Ai Alerto AI Safety flags people too close to forklifts, missing PPE and machine-zone entry on your existing CCTV, for a supervisor to act on.",
-  keywords: ["PPE detection software", "forklift safety AI camera", "industrial safety monitoring AI", "helmet detection camera software", "workplace safety video analytics"],
+  keywords: ["forklift safety", "forklift proximity warning system", "PPE detection software", "forklift safety AI camera", "industrial safety monitoring AI", "helmet detection camera software", "workplace safety video analytics"],
   serviceName: "Ai Alerto AI Safety",
   audience: "Plant heads, EHS and safety managers in manufacturing and warehousing",
   eyebrow: "AI Safety",
@@ -474,10 +476,10 @@ const SECURITY = solutionPage(sol("security"), {
 });
 
 const PRODUCTIVITY = solutionPage(sol("productivity"), {
-  metaTitle: "AI Productivity: People Counting Analytics | Ai Alerto",
+  metaTitle: "People Counting System and Occupancy Analytics | Ai Alerto",
   description:
-    "Ai Alerto AI Productivity measures people counts, occupancy and waiting time at bays, counters and stations on your existing CCTV.",
-  keywords: ["people counting video analytics", "occupancy analytics camera", "operational video analytics", "bottleneck detection CCTV", "queue analytics"],
+    "Ai Alerto AI Productivity is a people counting system for your existing CCTV: counts, occupancy and waiting time at bays, counters and stations.",
+  keywords: ["people counting system", "footfall counter", "people counting camera", "people counting video analytics", "occupancy analytics camera", "operational video analytics", "bottleneck detection CCTV", "queue analytics"],
   serviceName: "Ai Alerto AI Productivity",
   eyebrow: "AI Productivity",
   h1: "See where operations slow down, site by site",
@@ -524,10 +526,10 @@ const PRODUCTIVITY = solutionPage(sol("productivity"), {
 });
 
 const QUALITY = solutionPage(sol("quality"), {
-  metaTitle: "AI Quality: Visual Defect Detection Pilot | Ai Alerto",
+  metaTitle: "AI Visual Inspection and Defect Detection Pilot | Ai Alerto",
   description:
     "Ai Alerto AI Quality is a pilot programme for visual defect detection at a line station, scoped product by product with your quality team.",
-  keywords: ["AI defect detection", "visual inspection AI", "manufacturing defect detection camera", "AI quality inspection", "machine vision defect detection"],
+  keywords: ["vision inspection system", "AI inspection", "AI defect detection", "visual inspection AI", "manufacturing defect detection camera", "AI quality inspection", "machine vision defect detection"],
   serviceName: "Ai Alerto AI Quality pilot programme",
   audience: "Quality and plant heads in manufacturing",
   eyebrow: "AI Quality · pilot programme",

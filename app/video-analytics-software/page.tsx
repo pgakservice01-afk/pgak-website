@@ -1,3 +1,4 @@
+import Link from "next/link";
 import BuyerPage, { BuyerCTA } from "@/components/b2b/Page";
 import ScopeAndEvidence from "@/components/sections/ScopeAndEvidence";
 import { pageMeta } from "@/lib/seo";
@@ -86,6 +87,18 @@ export default function Page() {
         <a href="/resources/evaluation-method" className="text-link">
           Use the evaluation method →
         </a>
+      </section>
+      <section>
+        <h2>Video analytics solutions for multi-site enterprises</h2>
+        <p>
+          Ai Alerto, PGAK&apos;s enterprise product, runs video analytics on the
+          CCTV your sites already have. It comes as five solutions: loading-bay
+          dispatch, safety, security, people counting and a visual quality
+          pilot. Each one starts with a demonstration on your own problem.
+        </p>
+        <Link href="/ai-video-analytics" className="text-link">
+          See the five Ai Alerto solutions →
+        </Link>
       </section>
       <ScopeAndEvidence path="/video-analytics-software" variant="buyer" />
       <BuyerCTA />

@@ -245,6 +245,9 @@ export const SOLUTIONS: Solution[] = [
         a: "Processing runs on an edge device at your site, so video stays on your premises by default. Only the small alert clips you choose to receive leave the building. See our privacy policy for the full detail.",
       },
     ],
+    alsoSee: [
+      { href: "/ai-video-analytics/security", label: "Ai Alerto AI Security for multi-site enterprises" },
+    ],
     related: [
       "smart-perimeter-protection",
       "ai-cctv-for-warehouses",
@@ -615,12 +618,15 @@ export const SOLUTIONS: Solution[] = [
     navLabel: "PPE detection",
     primaryKeyword: "PPE kit detection",
     relatedKeywords: [
+      "helmet detection",
+      "PPE detection",
+      "PPE compliance",
       "PPE compliance monitoring",
       "safety helmet and vest detection",
       "construction site PPE monitoring",
       "factory safety CCTV",
     ],
-    title: "PPE Kit Detection on Existing CCTV, Tested On Site | PGAK",
+    title: "Helmet & PPE Detection, Tested on Your CCTV | PGAK",
     description:
       "PPE kit detection on existing CCTV. PGAK's recording flags bare hands on a line; helmets, vests and other kit are tested on your own cameras first.",
     eyebrow: "Factories, plants & construction sites",
@@ -738,6 +744,7 @@ export const SOLUTIONS: Solution[] = [
       "masks-helmets-turbans-face-recognition",
     ],
     alsoSee: [
+      { href: "/ai-video-analytics/safety", label: "Ai Alerto AI Safety: forklift and PPE alerts for plants" },
       { href: "/features/guides/ppe-detection", label: "How PPE detection works — the guide" },
       { href: "/platform/capabilities", label: "Hot-work monitoring and other on-camera checks" },
     ],
@@ -1310,6 +1317,9 @@ export const SOLUTIONS: Solution[] = [
         q: "How long a perimeter can this cover?",
         a: "Coverage follows the required target detail, view geometry, lighting, obstructions, supported streams and processing capacity. A view of the whole boundary may still miss usable detail at its far edge. Confirm each stretch with representative tests and record additional equipment or cabling needs in the quotation.",
       },
+    ],
+    alsoSee: [
+      { href: "/ai-video-analytics/security", label: "Ai Alerto AI Security for multi-site enterprises" },
     ],
     related: [
       "ai-intruder-detection",
@@ -2798,6 +2808,10 @@ export const SOLUTIONS: Solution[] = [
         a: "Multi-site viewing can be evaluated for a supported deployment. Confirm feed access, bandwidth, permissions, platform capacity and the response owner at each site. Test viewing and alert delivery under the agreed network conditions; see multi-site CCTV monitoring for the planning questions.",
       },
     ],
+    alsoSee: [
+      { href: "/ai-video-analytics", label: "Ai Alerto AI video analytics for multi-site enterprises" },
+      { href: "/ai-video-analytics/safety", label: "Ai Alerto AI Safety: forklift and PPE alerts for plants" },
+    ],
     related: [
       "factory-security",
       "ai-cctv-for-warehouses",
@@ -3102,15 +3116,18 @@ export const SOLUTIONS: Solution[] = [
     primaryKeyword: "ANPR system",
     relatedKeywords: [
       "number plate recognition system",
+      "ANPR camera",
+      "automatic number plate recognition",
+      "licence plate recognition",
       "ANPR camera system India",
       "automatic number plate recognition gate",
       "vehicle logging system",
       "licence plate recognition for factories",
     ],
     title:
-      "ANPR System for Factory & Warehouse Gates in India | PGAK",
+      "ANPR Camera & Number Plate Recognition System | PGAK",
     description:
-      "Assess ANPR for searchable gate records: plate reads, vehicle details, time and snapshots. Camera coverage and read performance are tested at your site.",
+      "ANPR camera and automatic number plate recognition for factory and warehouse gates: plate, time and snapshot in a searchable log, tested at your gate.",
     eyebrow: "Vehicles",
     h1: "An ANPR system that makes your gate register searchable",
     intro:
@@ -3206,6 +3223,10 @@ export const SOLUTIONS: Solution[] = [
         q: "Can ANPR open a boom barrier automatically?",
         a: "Automatic barrier opening is something a site may configure and test, not a PGAK default: recognition of a registered vehicle can trigger an action at the gate only where suitable barrier hardware is in place and can accept a trigger. Barrier supply and its electricals are a separate scope from recognition, so it is worth confirming what your gate already has before assuming automation is included.",
       },
+    ],
+    alsoSee: [
+      { href: "/ai-video-analytics/security", label: "Ai Alerto AI Security: gate and intrusion analytics across every site" },
+      { href: "/ai-video-analytics/dispatch", label: "Ai Alerto AI Dispatch: vehicle time at loading bays" },
     ],
     related: [
       "factory-security",
