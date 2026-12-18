@@ -49,7 +49,8 @@ question:'Does a loitering alert mean someone is suspicious?',answer:'No. It mea
 keyword:'ANPR camera for Indian number plates',
 intro:'An ANPR camera reads a visible number plate and creates a record your team can search. At a factory gate or housing society entrance, that can make vehicle arrivals easier to review. Access automation is a separate integration that needs its own rules and checks.',
 advice:'Test the actual Indian plates, approach angles and speeds seen at your entrance. Include two-wheelers, dirty plates and headlights after dark. Ask for the original plate image beside the recognised text so mistakes can be spotted and corrected.',
-question:'Can my existing CCTV camera read number plates?',answer:'Possibly, if the plate is captured at a suitable size and exposure. A wide overview camera may not provide enough detail. A dedicated plate-capture view can be necessary.'},
+question:'Can my existing CCTV camera read number plates?',answer:'Possibly, if the plate is captured at a suitable size and exposure. A wide overview camera may not provide enough detail. A dedicated plate-capture view can be necessary.',
+solution: { href: '/anpr-number-plate-recognition', label: 'ANPR system for factory and warehouse gates' }},
 'ptz-tracking': {
 keyword:'AI auto tracking PTZ camera',
 intro:'A PTZ camera can physically pan, tilt and zoom. With supported AI auto tracking, it can follow a selected person or vehicle through its viewing area. This can help an operator keep a moving subject in view across an open industrial yard.',
@@ -59,7 +60,8 @@ question:'Can software make a fixed camera auto-track like a PTZ?',answer:'Softw
 keyword:'People counting camera for retail stores',
 intro:'Busy feels different to different people. A people counting camera gives you a more consistent view of entries, exits or occupancy, depending on the setup. Retail teams can use the figures to compare opening hours, staffing patterns and periods of high footfall.',
 advice:'Decide what you want to measure before choosing the camera. Door crossings and current occupancy are different questions. Compare sample counts with a manual tally, and account for staff movement, multiple entrances and groups walking close together.',
-question:'Is footfall the same as the number of customers?',answer:'No. A crossing count may include staff, repeat visits and people who do not buy. Interpret it alongside your operating hours and other business data.'},
+question:'Is footfall the same as the number of customers?',answer:'No. A crossing count may include staff, repeat visits and people who do not buy. Interpret it alongside your operating hours and other business data.',
+solution: { href: '/ai-video-analytics/productivity', label: 'People counting across sites with Ai Alerto AI Productivity' }},
 'queue-analytics': {
 keyword:'CCTV queue management analytics',
 intro:'A queue can build before a supervisor notices it. CCTV queue analytics monitors a defined waiting area so a team can review congestion and decide when to open another counter or adjust staffing. The useful signal is the one that leads to a practical response.',

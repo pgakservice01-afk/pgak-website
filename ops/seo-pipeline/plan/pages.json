@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "pages": [
   {
    "page": "/",
@@ -2743,6 +2743,63 @@
    ],
    "status": "Shipped 2026-11-30",
    "note": "New 30 Nov (owner: 'go full throttle on seo… all over the globe'). Worldwide tool for integrators and consultants; closes on ELV 'Book a call'. Keyword Planner worldwide 30 Nov: cctv lens calculator 100–1K, camera fov calculator 100–1K, field of view / pixel density / dori calculators 10–100 each.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-video-analytics",
+   "primary_query": "video analytics solutions",
+   "primary_label": "video analytics solutions (Semrush India 210/mo, KD 34)",
+   "primary_data": "Semrush India 210/mo, KD 34",
+   "supporting": [
+    "ai video analytics",
+    "video analytics"
+   ],
+   "status": "Done",
+   "note": "Ai Alerto enterprise page. Title aimed at this query from Semrush India data, 18 Dec 2026. Blog posts must not target it.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-video-analytics/productivity",
+   "primary_query": "people counting system",
+   "primary_label": "people counting system (Semrush India 720/mo, KD 10)",
+   "primary_data": "Semrush India 720/mo, KD 10",
+   "supporting": [
+    "footfall counter",
+    "people counting camera",
+    "people counting"
+   ],
+   "status": "Done",
+   "note": "Ai Alerto enterprise page. Title aimed at this query from Semrush India data, 18 Dec 2026. Blog posts must not target it.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-video-analytics/safety",
+   "primary_query": "forklift safety",
+   "primary_label": "forklift safety (Semrush India 320/mo, KD 25)",
+   "primary_data": "Semrush India 320/mo, KD 25",
+   "supporting": [
+    "forklift proximity warning system",
+    "worker safety"
+   ],
+   "status": "Done",
+   "note": "Ai Alerto enterprise page. Title aimed at this query from Semrush India data, 18 Dec 2026. Blog posts must not target it.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/ai-video-analytics/quality",
+   "primary_query": "vision inspection system",
+   "primary_label": "vision inspection system (Semrush India 260/mo, KD 23)",
+   "primary_data": "Semrush India 260/mo, KD 23",
+   "supporting": [
+    "ai inspection",
+    "defect detection"
+   ],
+   "status": "Done",
+   "note": "Ai Alerto enterprise page. Title aimed at this query from Semrush India data, 18 Dec 2026. Blog posts must not target it.",
    "impressions_90d": 0,
    "clicks_90d": 0
   }
