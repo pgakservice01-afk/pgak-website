@@ -43,6 +43,8 @@ Ask three questions.
 2. **How long do disputes take to arrive?** Payment and staff disputes often surface weeks later.
 3. **Which requirements apply?** Record any applicable minimum, limit or preservation direction, and agree the period with the responsible person before configuring storage.
 
+![Step-by-step diagram: How to choose a number. 1. How long before you notice a problem? 2. How long do disputes take to arrive? 3. Which requirements apply?](/insights/figures/cctv-footage-retention-period-india-1.webp)
+
 Use a period justified by those requirements and the documented purpose. The examples below compare storage sizes; they do not recommend a retention period.
 
 ## What each retention period costs in disk
@@ -56,6 +58,8 @@ Disk need is simple arithmetic: bitrate times hours recorded times days kept. We
 | 30 | 5.18 TB | 6.48 TB |
 | 60 | 10.37 TB | 12.96 TB |
 | 90 | 15.55 TB | 19.44 TB |
+
+![Comparison: What each retention period costs in disk. Columns: Days kept, Footage recorded, Disk needed (four-fifths usable). Rows: 7; 15; 30; 60; 90](/insights/figures/cctv-footage-retention-period-india-2.webp)
 
 Each camera writes 21.6 GB a day at 2 Mbps, so eight cameras write 172.8 GB a day. Your own bitrate is on the recorder's stream settings. Use that figure, not ours. If usable storage is insufficient, a system configured to overwrite may retain fewer days; other configurations can stop recording or report a storage error. Check the actual behaviour and capacity instead of assuming the written target is being met.
 

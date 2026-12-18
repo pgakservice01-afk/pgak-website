@@ -45,6 +45,8 @@ Make a prompt, specific preservation request:
 4. **Ask what cameras cover the area.** Do not argue about the footage on the spot. A calm, specific request works better.
 5. **Report suspected crime to the appropriate authority.** Provide the facts and the requested camera/time window. The authority determines the applicable process; making a complaint does not itself confirm that footage exists or has been preserved.
 
+![Step-by-step diagram: What to do in the first hour. 1. Note the facts 2. Speak to the manager or security head 3. Put it in writing 4. Ask what cameras cover the area 5. Report suspected crime to the appropriate authority](/insights/figures/can-hotel-give-cctv-footage-india-1.webp)
+
 ## Why the police route matters
 
 A request from a guest and a formal production process are different. [Section 94 of the Bharatiya Nagarik Suraksha Sanhita, 2023](https://bprd.mha.gov.in/uploads/pdf/Final_BNSS.pdf) describes summons by a court or a written order by an officer in charge of a police station when material is considered necessary or desirable for specified proceedings. Its application depends on the circumstances; it does not mean every complaint automatically obtains a clip.

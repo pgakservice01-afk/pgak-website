@@ -54,6 +54,8 @@ Count everything that stays powered.
 - **Router and modem.** Needed for remote viewing, and often forgotten.
 - **Monitor.** If a screen stays on all day, count it.
 
+![Checklist: What goes into the total. Cameras; Recorder; Switch or PoE injectors; Router and modem; Monitor](/insights/figures/cctv-camera-electricity-consumption-per-month-1.webp)
+
 Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-budget) explains why PoE power is counted once, at the switch.
 
 ## Three common mistakes
@@ -61,6 +63,8 @@ Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-b
 1. **Mixing measurement boundaries.** Do not add camera watts to a measured loaded PoE switch input that already includes them. A component estimate using only switch overhead must also allow for the connected loads and applicable losses.
 2. **Treating a rating as measured use.** Typical and maximum values depend on the model and stated test conditions. Identify which figure you used, include the rest of the system, and label the result as an estimate.
 3. **Forgetting the disk.** Recorder wattage rises with more drives.
+
+![Step-by-step diagram: Three common mistakes. 1. Mixing measurement boundaries 2. Treating a rating as measured use 3. Forgetting the disk](/insights/figures/cctv-camera-electricity-consumption-per-month-2.webp)
 
 ## Measure it for a week
 
