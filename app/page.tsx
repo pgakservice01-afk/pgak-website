@@ -6,10 +6,14 @@ import JsonLd from "@/components/JsonLd";
 import AssessmentForm from "@/components/home/AssessmentForm";
 import HeroVideo from "@/components/home/HeroVideo";
 import { ClientLogos, ClientVoices, RealWork } from "@/components/home/Proof";
-import { BUSINESS, pageMeta } from "@/lib/seo";
+import SolutionTiles from "@/components/enterprise/SolutionTiles";
+import { ENT_ASSESSMENT, ENT_HUB, TRUST_CARDS } from "@/lib/enterprise";
+import { pageMeta } from "@/lib/seo";
 import { organizationSchema, webPageSchema } from "@/lib/schema";
 
 import "./home.css";
+import "./elv.css";
+import "./enterprise.css";
 
 /**
  * The homepage, rebuilt 2026-09-24; restructured 2026-09-27.
@@ -78,37 +82,11 @@ export const metadata: Metadata = pageMeta({
 });
 
 /**
- * What Ai Alerto does: four tiles, one line each, each handing off to the page
- * that explains it properly. Wording follows the language rule above — no
- * "every", no "instant", no accuracy claim; the PPE line says a supervisor
- * checks, because that is what a detection is for.
+ * What Ai Alerto does: the five enterprise solutions (owner, 17 Dec 2026),
+ * rendered by components/enterprise/SolutionTiles. They replaced four
+ * capability tiles; those capability pages are still linked from each
+ * solution page and from the menu.
  */
-const CAPABILITIES = [
-  {
-    n: "01",
-    title: "Intrusion alerts",
-    body: "Assess after-hours events on your camera views, then test alert delivery and the team's acknowledgement.",
-    href: "/smart-perimeter-protection",
-  },
-  {
-    n: "02",
-    title: "Number plates at the gate",
-    body: "Assess readable plate records and missed or uncertain reads against the gate's review process.",
-    href: "/anpr-number-plate-recognition",
-  },
-  {
-    n: "03",
-    title: "Face attendance",
-    body: "Assess arrival records for authorised enrolled staff, with human review of missing or uncertain matches.",
-    href: "/face-recognition-attendance-system",
-  },
-  {
-    n: "04",
-    title: "Safety and PPE",
-    body: "Bare hands flagged on the line, for a supervisor to check. Helmets and other kit are tested on your cameras first.",
-    href: "/ppe-kit-detection",
-  },
-];
 
 /** The whole engagement in three lines — the detail lives on /free-audit. */
 const STEPS = [
@@ -166,19 +144,22 @@ export default function Home() {
               as the product name. The line, chosen 2026-09-27, is unchanged:
               no "never miss", no "instant", no accuracy claim. */}
           <div className="h-wrap h-vhero__content">
-            <h1 id="hero-heading">AI video analytics software for your existing CCTV</h1>
-            <p className="h-vhero__tagline">Ai Alerto — your cameras, finally paying attention.</p>
+            {/* Enterprise launch campaign (owner, 17 Dec 2026). The category
+                line sits directly above the H1 so non-brand searchers still
+                read what the product is (the 2026-10-03 audit's point); the
+                <title> keeps the category keywords. */}
+            <p className="h-vhero__kicker">Ai Alerto · AI video analytics for enterprise security</p>
+            <h1 id="hero-heading">Your CCTV is watching. Who is understanding?</h1>
+            <p className="h-vhero__tagline">
+              Lower security spend and better protection from the cameras your sites already have, proved at one location before you scale.
+            </p>
 
             <div className="h-actions">
-              <a href="#assessment" className="h-btn h-btn--primary" data-cta="hero-assessment">
-                Request a free CCTV assessment
+              <a href={ENT_ASSESSMENT} className="h-btn h-btn--primary" data-cta="hero-assessment" data-intent="assessment">
+                Get a free enterprise CCTV assessment
               </a>
-              <a
-                href={`tel:${BUSINESS.phoneE164}`}
-                className="h-btn h-btn--ghost"
-                data-cta="hero-specialist"
-              >
-                Talk to a security specialist
+              <a href={ENT_HUB} className="h-btn h-btn--ghost" data-cta="hero-solutions">
+                See the five solutions
               </a>
             </div>
           </div>
@@ -192,28 +173,13 @@ export default function Home() {
           <div className="h-wrap">
             <div className="h-intro">
               <p className="h-eyebrow">What Ai Alerto does</p>
-              <h2 id="does-heading">Make your CCTV more useful.</h2>
+              <h2 id="does-heading">Five solutions for enterprise sites.</h2>
               <p className="h-lede">
-                Start with a compatibility assessment of your existing CCTV, then agree the events and review process to test.
+                Start with the problem that costs you most. Most run on the cameras you already have, and each is proved at one site before it goes to the rest.
               </p>
             </div>
 
-            <ul className="h-caps">
-              {CAPABILITIES.map((c) => (
-                <li key={c.href}>
-                  <a className="h-cap" href={c.href}>
-                    <span className="h-cap__n" aria-hidden="true">
-                      {c.n}
-                    </span>
-                    <h3>{c.title}</h3>
-                    <p>{c.body}</p>
-                    <span className="h-cap__more" aria-hidden="true">
-                      Learn more →
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <SolutionTiles />
 
             {/*
               The qualification keeps its place on the homepage, not only on a
@@ -226,6 +192,29 @@ export default function Home() {
                 What analytics can and cannot do →
               </a>
             </p>
+          </div>
+        </section>
+
+        {/* ══════════════════════ 3b. FOR SECURITY, IT AND FINANCE LEADERS */}
+        <section className="h-sec" id="trusted" aria-labelledby="trusted-heading">
+          <div className="h-wrap">
+            <div className="h-intro">
+              <p className="h-eyebrow">For enterprises</p>
+              <h2 id="trusted-heading">Built for security leaders. Checked by IT and finance.</h2>
+            </div>
+            <div className="h-grid h-grid--3">
+              {TRUST_CARDS.map((c) => (
+                <article className="h-card" key={c.title}>
+                  <h3>{c.title}</h3>
+                  <p className="h-body">{c.body}</p>
+                  {c.href && (
+                    <a href={c.href} className="elv-link">
+                      {c.linkText} →
+                    </a>
+                  )}
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 

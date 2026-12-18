@@ -45,6 +45,13 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // The dealer page became the Ai Alerto partner programme (owner,
+      // 17 Dec 2026). Permanent, so links and rankings carry over.
+      {
+        source: "/partners",
+        destination: "/partner-program",
+        permanent: true,
+      },
       // Case studies moved under /insights. These URLs were live and in the
       // sitemap, so they get permanent redirects rather than 404s — that
       // preserves any link equity and doesn't break shared links.

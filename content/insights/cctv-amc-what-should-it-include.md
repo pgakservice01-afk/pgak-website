@@ -103,7 +103,7 @@ For retention questions, use the [storage guide](/insights/cctv-storage-how-many
 
 Bring the equipment inventory, current agreement, known fault and the function you need to confirm. For AI Alerto by PGAK, explain where an additional analytics or notification layer is proposed and who currently maintains the recorder, network and recipient route. Feasibility and support responsibilities need checking before adding that layer.
 
-[Request a site-specific assessment](/free-audit). Installers and dealers can use the separate [partner enquiry route](/partners).
+[Request a site-specific assessment](/free-audit). Installers and dealers can use the separate [partner enquiry route](/partner-program).
 
 ## Frequently asked questions
 

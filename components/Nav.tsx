@@ -21,6 +21,22 @@ import Logo from "@/components/Logo";
 type NavLink = readonly [href: string, label: string];
 
 const groups: { label: string; href: string; items: NavLink[] }[] = [
+  // Ai Alerto enterprise offer, first at the owner's request (17 Dec 2026).
+  // The existing menus below are unchanged.
+  {
+    label: "Enterprise",
+    href: "/ai-video-analytics",
+    items: [
+      ["/ai-video-analytics", "AI video analytics"],
+      ["/ai-video-analytics/dispatch", "AI Dispatch"],
+      ["/ai-video-analytics/safety", "AI Safety"],
+      ["/ai-video-analytics/security", "AI Security"],
+      ["/ai-video-analytics/productivity", "AI Productivity"],
+      ["/ai-video-analytics/quality", "AI Quality (pilot)"],
+      ["/enterprise-assessment", "Free security cost assessment"],
+      ["/partner-program", "Partner programme"],
+    ],
+  },
   {
     label: "Solutions",
     href: "/solutions",
@@ -95,7 +111,7 @@ export default function Nav({ overlay = false }: { overlay?: boolean }) {
           ))}
         </nav>
         <div className="nav-actions">
-          <a href="/partners" className="nav-action-link">
+          <a href="/partner-program" className="nav-action-link">
             Partners
           </a>
           <a href="/live" className="nav-action-link">
@@ -124,7 +140,7 @@ export default function Nav({ overlay = false }: { overlay?: boolean }) {
                 ))}
               </div>
             ))}
-            <a href="/partners">Partners</a>
+            <a href="/partner-program">Partners</a>
             <a href="/live">Customer sign in</a>
             <a href="/free-audit">Check my cameras</a>
             <a href="/contact">Support & contact</a>

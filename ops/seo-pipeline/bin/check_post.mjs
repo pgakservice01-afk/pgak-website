@@ -151,14 +151,17 @@ if (typeof data.readTime === "number") {
     fail(`readTime ${data.readTime} should be an integer near ${est} (words/220), minimum 3`);
 } else if (data.readTime !== undefined) fail("readTime must be a number");
 
-// ELV design posts (RUNBOOK step 4) end with the ELV call line instead.
+// ELV design posts (RUNBOOK step 4) end with the ELV call line instead, and
+// enterprise posts (owner, 17 Dec 2026) with the enterprise assessment line.
 const CTA_PRODUCT = "[Ask for a free feasibility check](#dealer).";
 const CTA_ELV = "[Book a call about your ELV design](/elv-consulting#book-call).";
+const CTA_ENTERPRISE = "[Get a free enterprise security cost assessment](/enterprise-assessment).";
+const CTAS = [CTA_PRODUCT, CTA_ELV, CTA_ENTERPRISE];
 const nonEmpty = lines.map((l) => l.trim()).filter(Boolean);
 const lastLine = nonEmpty[nonEmpty.length - 1];
-const CTA = lastLine === CTA_ELV ? CTA_ELV : CTA_PRODUCT;
-const ctaCount = lines.filter((l) => l.trim() === CTA_PRODUCT || l.trim() === CTA_ELV).length;
-if (ctaCount !== 1) fail(`body must contain exactly one CTA line, ${CTA_PRODUCT} or (ELV posts) ${CTA_ELV} (found ${ctaCount})`);
+const CTA = CTAS.includes(lastLine) ? lastLine : CTA_PRODUCT;
+const ctaCount = lines.filter((l) => CTAS.includes(l.trim())).length;
+if (ctaCount !== 1) fail(`body must contain exactly one CTA line: ${CTA_PRODUCT}, or (ELV posts) ${CTA_ELV}, or (enterprise posts) ${CTA_ENTERPRISE} (found ${ctaCount})`);
 if (lastLine !== CTA) fail("the CTA line must be the last line of the article");
 
 // FAQ answers must be visible on the page (Google rule) — the template does not render faqs.

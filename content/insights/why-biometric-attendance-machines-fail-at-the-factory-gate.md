@@ -67,7 +67,7 @@ Write a decision for each observed problem: repair the existing arrangement, cha
 
 For AI Alerto by PGAK, camera attendance is a site assessment: suitable views, authorized enrolment, employee mapping, exceptions and the required output need confirmation. There is no general throughput, accuracy, payroll or maintenance guarantee in this guide. Compare the full workflow using the [face-versus-fingerprint guide](/insights/face-recognition-attendance-vs-biometric-machine) once the failure has been diagnosed.
 
-[Request a gate-attendance assessment](/free-audit) with your city, gate count, shift pattern, device models if known and the specific failure to investigate. Keep passwords, unrestricted camera access and employee footage out of the enquiry form; agree a permissioned technical review separately. Installers seeking a partnership can use the separate [partner route](/partners).
+[Request a gate-attendance assessment](/free-audit) with your city, gate count, shift pattern, device models if known and the specific failure to investigate. Keep passwords, unrestricted camera access and employee footage out of the enquiry form; agree a permissioned technical review separately. Installers seeking a partnership can use the separate [partner route](/partner-program).
 
 ## Questions before changing the system
 

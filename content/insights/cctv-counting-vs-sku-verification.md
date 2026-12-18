@@ -122,4 +122,4 @@ No. PGAK needs the task definition, actual view, camera and recorder details, op
 
 [Request a site-specific assessment](/free-audit)
 
-Installers assessing a customer project can use the separate [partner enquiry path](/partners) and describe the proposed scope without assuming a supported integration.
+Installers assessing a customer project can use the separate [partner enquiry path](/partner-program) and describe the proposed scope without assuming a supported integration.

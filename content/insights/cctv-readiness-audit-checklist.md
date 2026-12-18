@@ -132,7 +132,7 @@ Use the [pilot evaluation method](/resources/evaluation-method) for an agreed ev
 
 PGAK helps businesses assess suitable existing CCTV camera views and design practical video-analytics workflows around real operational events. Suitability depends on the camera, scene, lighting, connectivity and response process; it should be assessed before rollout.
 
-Explore [AI CCTV for warehouses](/ai-cctv-for-warehouses) or [request a scoped AI Alerto by PGAK assessment](/free-audit) with the site context and the decision you need to make. Keep passwords and identifiable footage out of the enquiry form; agree a permitted review process separately. Installer and dealer enquiries belong in the [partner route](/partners).
+Explore [AI CCTV for warehouses](/ai-cctv-for-warehouses) or [request a scoped AI Alerto by PGAK assessment](/free-audit) with the site context and the decision you need to make. Keep passwords and identifiable footage out of the enquiry form; agree a permitted review process separately. Installer and dealer enquiries belong in the [partner route](/partner-program).
 
 ## Common questions
 

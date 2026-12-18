@@ -85,7 +85,7 @@ After a change, repeat the same local, phone and playback checks. Note the resul
 
 For a business site, prepare the camera count, recorder and camera models, app name, affected channels, error time and the comparison results. State whether the need is remote access, recording reliability or a later analytics assessment. These are different scopes.
 
-[Request a camera assessment](/free-audit) to discuss the requirement and agree scope and timing. File transfer, access permissions and any repair work need separate agreement. Installers and dealers can use the [partner route](/partners).
+[Request a camera assessment](/free-audit) to discuss the requirement and agree scope and timing. File transfer, access permissions and any repair work need separate agreement. Installers and dealers can use the [partner route](/partner-program).
 
 ## Frequently asked questions
 

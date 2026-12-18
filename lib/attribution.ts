@@ -9,7 +9,7 @@
  *
  * ── What is stored ──
  * The landing path, the referrer's HOSTNAME (never the full URL), the campaign
- * tags Google Ads and Meta append (`utm_*`, `gclid`, `fbclid`) and nothing
+ * tags Google Ads and Meta append (`utm_*`, `gclid`, `gbraid`, `wbraid`, `fbclid`) and nothing
  * else. Click IDs can link an ad interaction to a conversion. `gclid` is kept whole because it is
  * the key Google Ads needs to import an offline conversion later.
  *
@@ -36,6 +36,9 @@ const TAG_KEYS = [
   "utm_term",
   "utm_content",
   "gclid",
+  // Google Ads sends these instead of gclid on some iOS and app paths.
+  "gbraid",
+  "wbraid",
   "fbclid",
 ] as const;
 

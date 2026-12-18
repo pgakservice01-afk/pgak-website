@@ -35,6 +35,8 @@ export type LeadValues = {
   requirement?: string;
   contactTime?: string;
   honeypot?: string;
+  /** "global" on the enterprise and partner forms; see LeadInput.market. */
+  market?: "global";
 };
 
 export type SubmitOutcome =
@@ -87,6 +89,10 @@ export type SubmitOpts = {
   /** Registry ids for the page or calculator the enquiry came from. */
   featureId?: string;
   calculatorId?: string;
+  /** "enterprise" or "partner" on the Ai Alerto forms. Non-PII, sent to GA4. */
+  leadType?: "enterprise" | "partner";
+  /** Solution slug the enquiry is about (e.g. "dispatch"). Non-PII. */
+  interest?: string;
 };
 
 export async function submitLead(
@@ -98,6 +104,8 @@ export async function submitLead(
   const ctx: Record<string, string> = {};
   if (opts.featureId) ctx.feature_id = opts.featureId;
   if (opts.calculatorId) ctx.calculator_id = opts.calculatorId;
+  if (opts.leadType) ctx.lead_type = opts.leadType;
+  if (opts.interest) ctx.product_interest = opts.interest;
   // Counted once per form instance, not per retry: `ref` is minted with the
   // form and reused on every attempt, so a customer who retries twice is one
   // person trying to reach us, not three. Without this the funnel jumps
@@ -131,6 +139,7 @@ export async function submitLead(
         requirement: values.requirement ?? "",
         contactTime: values.contactTime ?? "",
         [HONEYPOT_FIELD]: values.honeypot ?? "",
+        ...(values.market ? { market: values.market } : {}),
         ref: opts.ref,
         form: opts.formName,
         attribution: readAttribution(opts.cta, {

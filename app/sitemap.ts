@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { ENT_PAGES } from "@/lib/enterprise";
 import { getAllInsights } from "@/lib/insights";
 import { liveCalculators } from "@/lib/calc/registry";
 import { INDEXED_SOLUTIONS } from "@/lib/solutions";
@@ -27,6 +28,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const core: MetadataRoute.Sitemap = [
     { url: SITE_URL },
+    // Ai Alerto enterprise pages (Dec 2026): bespoke routes, listed by hand.
+    ...ENT_PAGES.map((p) => ({ url: `${SITE_URL}${p.path}` })),
     { url: `${SITE_URL}/platform` },
     { url: `${SITE_URL}/platform/compatibility` },
     { url: `${SITE_URL}/platform/deployment` },
@@ -37,7 +40,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/resources/evaluation-method` },
     { url: `${SITE_URL}/resources/scope-worksheet` },
     { url: `${SITE_URL}/resources/storage-bandwidth` },
-    { url: `${SITE_URL}/partners` },
 
     { url: `${SITE_URL}/solutions` },
     { url: `${SITE_URL}/industries` },
@@ -78,7 +80,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/elv-consulting/cctv-design` },
     { url: `${SITE_URL}/elv-consulting/network-cabling-design` },
     { url: `${SITE_URL}/elv-consulting/sample-deliverables` },
-    { url: `${SITE_URL}/partners` },
     { url: `${SITE_URL}/contact` },
     { url: `${SITE_URL}/about` },
     { url: `${SITE_URL}/leadership` },
@@ -120,7 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...caseStudies,
     ...posts,
   ];
-  // The B2B routes (/platform/*, /resources/*, /partners) were listed in `core`
+  // The B2B routes (/platform/*, /resources/*, /partner-program) were listed in `core`
   // and again by their own section: 206 entries for 196 URLs, ten of them exact
   // duplicates. First occurrence wins and every URL appears once.
   const seen = new Set<string>();

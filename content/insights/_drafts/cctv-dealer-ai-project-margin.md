@@ -21,7 +21,7 @@ faqs:
 
 Many CCTV dealers and installers in Punjab are being asked by customers about "AI cameras" and analytics. Some suppliers invite dealers to resell or refer. Before taking on that work, it is worth knowing what one project actually earns you.
 
-One thing to be clear about first: **PGAK does not publish a partner margin, discount or commission**, and nothing in this article implies one. Our [partners page](/partners) handles dealer and integrator enquiries separately from customer sales, and says plainly that no appointment, territory or commercial arrangement is implied by an enquiry. This worksheet is for your own numbers, whichever supplier you work with.
+One thing to be clear about first: **PGAK does not publish a partner margin, discount or commission**, and nothing in this article implies one. Our [partners page](/partner-program) handles dealer and integrator enquiries separately from customer sales, and says plainly that no appointment, territory or commercial arrangement is implied by an enquiry. This worksheet is for your own numbers, whichever supplier you work with.
 
 ## Why an analytics job is a different kind of job
 
@@ -138,4 +138,4 @@ It is also not worth taking a project where the customer's cameras clearly canno
 
 When you discuss a project with any supplier, do not send customer contact lists, recorder passwords, stream addresses or footage in an enquiry, by WhatsApp, or through a web form. A supplier who needs stream access should arrange it with the customer's authorisation at the assessment.
 
-If you are a dealer or integrator and want to discuss how responsibilities would be split on a specific project, use the [partners page](/partners). If you are quoting a site and want a second view on whether its cameras can be reused, [ask for a site-specific assessment](/free-audit).
+If you are a dealer or integrator and want to discuss how responsibilities would be split on a specific project, use the [partners page](/partner-program). If you are quoting a site and want a second view on whether its cameras can be reused, [ask for a site-specific assessment](/free-audit).
