@@ -15,6 +15,7 @@ function setup(response) {
       trackConversion: (name, params) => events.push({ name, params }),
       trackLead: (name, params) =>
         events.push({ name: "generate_lead", params }),
+      ADS_ENTERPRISE_ENQUIRY: "AW-18420462328/FJl2CKP4kM8dEPjlx89E",
     },
     "./whatsapp": {
       waHref: (s) => "https://wa.me/916283993600?text=" + encodeURIComponent(s),
@@ -207,4 +208,33 @@ test("honeypot-style 200 with a failure body never counts as a lead", async () =
   const out = await h.submitLead(values, { ref: "hp-reference-1", cta: "x", formName: "demo_request" });
   assert.equal(out.kind, "fallback");
   assert.ok(!h.events.some((e) => ["lead_accepted", "generate_lead"].includes(e.name)));
+});
+
+test("Ai Alerto enterprise enquiry fires one Google Ads conversion keyed by ref", async () => {
+  for (const formName of ["demo_request", "enterprise_assessment"]) {
+    const h = setup({ ok: true, body: { received: true, delivered: false } });
+    const opts = { ref: "ent-ref-" + formName, cta: "ai-alerto", formName, leadType: "enterprise", interest: "safety" };
+    assert.equal((await h.submitLead(values, opts)).kind, "done");
+    await h.submitLead(values, opts);
+    const ads = h.events.filter((e) => e.name === "conversion");
+    assert.equal(ads.length, 1, formName + " counts once across a retry");
+    assert.equal(ads[0].params.send_to, "AW-18420462328/FJl2CKP4kM8dEPjlx89E");
+    assert.equal(ads[0].params.transaction_id, opts.ref);
+    assert.ok(!JSON.stringify(ads).includes(values.phone));
+  }
+});
+
+test("partner applications, older forms and failed submits never reach Google Ads", async () => {
+  const cases = [
+    [{ ok: true, body: { delivered: true } }, { ref: "partner-ref-1", cta: "p", formName: "partner_request", leadType: "partner" }],
+    [{ ok: true, body: { delivered: true } }, { ref: "legacy-ref-1", cta: "d", formName: "demo_request" }],
+    [{ ok: true, body: { delivered: true } }, { ref: "legacy-ref-2", cta: "h", formName: "home_assessment" }],
+    [{ ok: true, body: { delivered: false } }, { ref: "ent-fail-1", cta: "e", formName: "enterprise_assessment", leadType: "enterprise" }],
+    [new Error("offline"), { ref: "ent-fail-2", cta: "e", formName: "demo_request", leadType: "enterprise" }],
+  ];
+  for (const [response, opts] of cases) {
+    const h = setup(response);
+    await h.submitLead(values, opts);
+    assert.ok(!h.events.some((e) => e.name === "conversion"), opts.ref + " must not fire an Ads conversion");
+  }
 });
