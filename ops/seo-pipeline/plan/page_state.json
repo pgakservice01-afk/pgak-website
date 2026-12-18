@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "1838f3c6b5cf77bb",
-   "last_changed": "2026-12-16"
+   "hash": "913c21f83de74d7d",
+   "last_changed": "2026-12-18"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "672d6346223aa27f",
-   "last_changed": "2026-12-16"
+   "hash": "48be759f7f7815f4",
+   "last_changed": "2026-12-18"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "1d3a0b3f3e982052",
-   "last_changed": "2026-12-16"
+   "hash": "2ede349f0984d511",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-amritsar": {
-   "hash": "59de47a0317c5cd1",
-   "last_changed": "2026-12-16"
+   "hash": "e93cc4e102382ed0",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "c912d81c935986eb",
-   "last_changed": "2026-12-16"
+   "hash": "6aaa3c303d752047",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-patiala": {
-   "hash": "41f25306331a6765",
-   "last_changed": "2026-12-16"
+   "hash": "5454f7e2df2ec076",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-bathinda": {
-   "hash": "b6e49eb307a83e7a",
-   "last_changed": "2026-12-16"
+   "hash": "f4d8590df996a9a1",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "9bc0fd52a5d634dc",
-   "last_changed": "2026-12-16"
+   "hash": "b27dda8cdc603397",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-khanna": {
-   "hash": "bd9b38945442a715",
-   "last_changed": "2026-12-16"
+   "hash": "5d32ab9993dd3e75",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-moga": {
-   "hash": "6cbf1eb7ec9988b3",
-   "last_changed": "2026-12-16"
+   "hash": "fed60b98bc70d287",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "bcbcba96ea684ed0",
-   "last_changed": "2026-12-16"
+   "hash": "b72723aecc692a9d",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-batala": {
-   "hash": "ef8a7f5e279f5777",
-   "last_changed": "2026-12-16"
+   "hash": "9f9245d0c318c99e",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "e7e6b73562573969",
-   "last_changed": "2026-12-16"
+   "hash": "46467a10c8da52bb",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-noida": {
-   "hash": "2b7226b17e68e845",
-   "last_changed": "2026-12-16"
+   "hash": "db6f87f724f5bab0",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-gurugram": {
-   "hash": "4a7f4bde6ac7f07d",
-   "last_changed": "2026-12-16"
+   "hash": "d9fa0b3fc6f5d71a",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-mumbai": {
-   "hash": "f746ebac142e88aa",
-   "last_changed": "2026-12-16"
+   "hash": "a550861627792d60",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "6a48ea374a1bfcb4",
-   "last_changed": "2026-12-16"
+   "hash": "123914214effd8bc",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-jaipur": {
-   "hash": "9ef2bc0b72662e3b",
-   "last_changed": "2026-12-16"
+   "hash": "57245ce7dd0d1226",
+   "last_changed": "2026-12-18"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "d32a66bdc3da2e8d",
-   "last_changed": "2026-12-16"
+   "hash": "7079308e404c5178",
+   "last_changed": "2026-12-18"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1123,8 +1123,32 @@
   "/insights/cctv-camera-for-dental-clinic": {
    "hash": "9b8c8466cd4506ce",
    "last_changed": "2026-12-16"
+  },
+  "/insights/is-cctv-always-monitored": {
+   "hash": "f1e7ca1d3b76c8d7",
+   "last_changed": "2026-12-18"
+  },
+  "/insights/why-cctv-camera-beep-sound": {
+   "hash": "1acd4e221694e0a1",
+   "last_changed": "2026-12-18"
+  },
+  "/insights/how-to-design-cctv-network": {
+   "hash": "531b9e40b2d7c2e2",
+   "last_changed": "2026-12-18"
+  },
+  "/insights/ai-video-analytics-modules-existing-cctv": {
+   "hash": "f90da32216e4571d",
+   "last_changed": "2026-12-18"
+  },
+  "/insights/cctv-camera-for-temple": {
+   "hash": "99532f333fce4dbd",
+   "last_changed": "2026-12-18"
+  },
+  "/insights/cctv-camera-light-blinking": {
+   "hash": "fa175cad0b98124e",
+   "last_changed": "2026-12-18"
   }
  },
- "snapshot_date": "2026-12-17",
+ "snapshot_date": "2026-12-18",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
