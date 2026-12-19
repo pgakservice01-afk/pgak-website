@@ -896,5 +896,172 @@
    "elv"
   ],
   "scene": "Close view of a network rack with blue patch cords running from a patch panel into a switch, cable labels blank, cool LED light."
+ },
+ {
+  "id": "residential-staircase-camera",
+  "tags": [
+   "residential",
+   "staircase",
+   "apartment",
+   "camera",
+   "interior",
+   "building"
+  ],
+  "scene": "A clean stairwell in an Indian apartment building with a dome camera on the landing ceiling, afternoon light through a grille window, no people."
+ },
+ {
+  "id": "data-centre-cold-aisle",
+  "tags": [
+   "data centre",
+   "server racks",
+   "cold aisle",
+   "raised floor",
+   "dome camera",
+   "enterprise"
+  ],
+  "scene": "A data centre cold aisle with rows of closed black server racks on a raised floor, cool blue light and a small dome camera at the far end of the ceiling."
+ },
+ {
+  "id": "pharma-cleanroom-corridor",
+  "tags": [
+   "pharmaceutical plant",
+   "cleanroom",
+   "corridor",
+   "glass partition",
+   "camera",
+   "manufacturing"
+  ],
+  "scene": "A pharmaceutical plant corridor beside a glass-walled cleanroom with stainless steel equipment inside, white epoxy floor and a dome camera on the ceiling, nobody present."
+ },
+ {
+  "id": "logistics-hub-sorting-conveyor",
+  "tags": [
+   "logistics hub",
+   "sorting",
+   "conveyor",
+   "parcels",
+   "warehouse",
+   "night shift"
+  ],
+  "scene": "A large Indian logistics hub at night with a long sorting conveyor carrying brown parcels under high-bay lights and a bullet camera on a steel column."
+ },
+ {
+  "id": "it-park-entrance-turnstiles",
+  "tags": [
+   "it park",
+   "office tower",
+   "lobby",
+   "turnstiles",
+   "access control",
+   "security desk"
+  ],
+  "scene": "The ground-floor lobby of an Indian IT park tower with a row of glass turnstiles, an unattended security desk and a dome camera above, early morning light."
+ },
+ {
+  "id": "hospital-corridor-night-beds",
+  "tags": [
+   "hospital",
+   "corridor",
+   "night",
+   "ward",
+   "dome camera",
+   "healthcare"
+  ],
+  "scene": "A long hospital ward corridor at night with two empty beds parked against the wall, dimmed lights and a ceiling dome camera, no people."
+ },
+ {
+  "id": "factory-gate-boom-barrier-truck",
+  "tags": [
+   "factory gate",
+   "boom barrier",
+   "truck",
+   "security cabin",
+   "entry",
+   "anpr"
+  ],
+  "scene": "A factory main gate in India at dusk with a boom barrier, a small security cabin and a goods truck waiting outside, a camera on a pole aimed at the lane."
+ },
+ {
+  "id": "steel-plant-shopfloor-sparks",
+  "tags": [
+   "steel plant",
+   "shop floor",
+   "heavy industry",
+   "crane",
+   "safety",
+   "manufacturing"
+  ],
+  "scene": "A steel fabrication shop floor with an overhead crane, stacked steel beams and a distant glow of welding, a bullet camera on a roof truss, no visible faces."
+ },
+ {
+  "id": "server-room-rack-camera-door",
+  "tags": [
+   "server room",
+   "rack",
+   "door",
+   "access",
+   "small enterprise",
+   "network"
+  ],
+  "scene": "A compact enterprise server room with two open network racks, a cable ladder overhead and a dome camera above the steel door."
+ },
+ {
+  "id": "multi-site-monitoring-desk-empty",
+  "tags": [
+   "control room",
+   "monitoring desk",
+   "multi-site",
+   "screens off",
+   "security operations"
+  ],
+  "scene": "An empty security monitoring desk in an Indian corporate office with three dark switched-off monitors, a keyboard and a chair, soft blue ambient light."
+ },
+ {
+  "id": "mall-parking-basement-cameras",
+  "tags": [
+   "mall",
+   "basement parking",
+   "cars",
+   "pillars",
+   "cameras",
+   "commercial real estate"
+  ],
+  "scene": "A mall basement car park in India with numbered concrete pillars, a few parked cars and bullet cameras on the pillars under fluorescent light."
+ },
+ {
+  "id": "electrical-panel-room-plant",
+  "tags": [
+   "plant",
+   "electrical panel room",
+   "switchgear",
+   "safety",
+   "manufacturing",
+   "camera"
+  ],
+  "scene": "A plant electrical panel room with a row of grey switchgear cabinets, a rubber floor mat and a dome camera on the ceiling, nobody present."
+ },
+ {
+  "id": "campus-fibre-trench-site",
+  "tags": [
+   "construction",
+   "fibre backbone",
+   "trench",
+   "campus",
+   "structured cabling",
+   "elv"
+  ],
+  "scene": "An open cable trench on an Indian industrial campus under construction with orange fibre ducts laid in it and a coil of duct beside, overcast daylight."
+ },
+ {
+  "id": "retail-chain-backroom-stock",
+  "tags": [
+   "retail chain",
+   "stock room",
+   "cartons",
+   "shelves",
+   "loss prevention",
+   "store"
+  ],
+  "scene": "The back stock room of a retail chain store with tall metal shelves of sealed cartons, a narrow aisle and a dome camera on the ceiling."
  }
 ]
