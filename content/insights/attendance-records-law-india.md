@@ -64,6 +64,8 @@ Systems that conflate them, storing raw biometric data indefinitely as part of t
 - Biometric templates deleted on exit, separately from the retained attendance register.
 - A clean per-employee register export you can produce during an inspection.
 
+![Checklist: A five-line checklist. A written employee notice covering collection, purpose and retention, issued at rollout; Clarity on which statute and state rules govern your establishment's registers; Contract labour included in the attendance record where obligations attach; Biometric templates](/insights/figures/attendance-records-law-india-1.webp)
+
 Get those five in place and the compliance question stops being the reason to delay a decision.
 
 If your gates already have cameras, the option these constraints leave open is [attendance from the gate camera, with no machine to queue at](/biometric-attendance) — enrolled faces, each record backed by its own frame, and the correction workflow this article describes. [Ask for a free audit of your entrance cameras →](/free-audit)

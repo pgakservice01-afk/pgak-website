@@ -32,6 +32,8 @@ Before you plug anything in, write down three things:
 - the cameras that could have seen it, not only the obvious one;
 - the recorder's own clock, and how far it is from the real time.
 
+![Checklist: Act first: decide what to copy. the date and the time window, with ten minutes extra either side; the cameras that could have seen it, not only the obvious one; the recorder's own clock, and how far it is from the real time](/insights/figures/how-to-take-cctv-footage-backup-1.webp)
+
 That last one matters. A recorder clock that runs fast or slow will put the event in the wrong place on the timeline. Note the difference so the copy is not mistaken for a different time.
 
 ## The usual steps on a DVR or NVR
@@ -45,6 +47,8 @@ The menus differ by brand, but the order is almost always the same. Recorder mak
 5. Choose backup or export. Select the clips and watch the total size against the free space on the drive.
 6. Pick a file format that plays on a computer, such as MP4 or AVI, if the recorder offers one.
 7. Start the export and wait for the finished message.
+
+![Step-by-step diagram: The usual steps on a DVR or NVR. 1. Connect a USB mouse and a monitor if the recorder needs them 2. Plug in a formatted USB drive 3. Open the search or playback menu 4. Run the search and play a few seconds to check it is the right scene 5. Choose backup or export 6. Pick a](/insights/figures/how-to-take-cctv-footage-backup-2.webp)
 
 Export short sections, not the whole archive. A smaller export finishes faster and fails less often.
 

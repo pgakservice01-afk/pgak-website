@@ -27,6 +27,8 @@ Do not assume every office uses the same app, device, registration procedure or 
 4. Record the time and error message for the authorised helpdesk without sharing Aadhaar details publicly.
 5. Follow the department's approved process for a missed mark; do not create duplicate records to work around an error.
 
+![Step-by-step diagram: What should you do if your attendance ID does not work?. 1. Check that you are using the correct department or organisation portal 2. Confirm enrolment and activation with the organisation's nodal officer 3. Check the official instructions for the supported device/app and](/insights/figures/aadhaar-based-attendance-and-aebas-explained-1.webp)
+
 Never enter Aadhaar details into a vendor's enquiry form to recover government attendance access. We do not provide that service.
 
 ## Can a private company buy “Aadhaar attendance”?
