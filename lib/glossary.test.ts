@@ -59,7 +59,7 @@ test("definitions stand alone as snippets (15 to 65 words)", () => {
 });
 
 test("term pages have the parts a reader and Google expect", () => {
-  assert.ok(GLOSSARY_PAGES.length >= 10);
+  assert.ok(GLOSSARY_PAGES.length >= 9);
   for (const t of GLOSSARY_PAGES) {
     const p = t.page;
     assert.ok(p.metaTitle.length <= 70, `${t.slug} title ${p.metaTitle.length} chars`);

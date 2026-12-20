@@ -700,70 +700,14 @@ export const GLOSSARY: GlossaryTerm[] = [
     href: "/features/guides/edge-ai",
   },
   {
+    // A full RTSP post went live on 19 Dec 2026, so the glossary links to it
+    // instead of publishing a second RTSP page that would compete with it.
     slug: "rtsp",
     term: "RTSP (Real Time Streaming Protocol)",
-    fullForm: "RTSP stands for Real Time Streaming Protocol.",
     category: "Video analytics and security",
     definition:
       "RTSP, the Real Time Streaming Protocol, is the network protocol most IP cameras and recorders use to let other systems request and control a live video stream. A video analytics system usually connects to a camera through its RTSP address.",
-    page: {
-      metaTitle: "What Is RTSP? Real Time Streaming Protocol for CCTV | Ai Alerto",
-      metaDescription:
-        "RTSP is the protocol IP cameras and NVRs use to share live video. What it is, what an RTSP address looks like, the default port, and how to share access safely.",
-      keywords: ["rtsp", "what is rtsp", "rtsp full form", "rtsp port", "rtsp camera"],
-      sections: [
-        {
-          heading: "What RTSP does",
-          paragraphs: [
-            "RTSP sets up and controls a stream with commands such as DESCRIBE, SETUP, PLAY and TEARDOWN. The video itself usually travels over RTP, the Real-time Transport Protocol. RTSP 1.0 is defined in RFC 2326 and RTSP 2.0 in RFC 7826.",
-          ],
-        },
-        {
-          heading: "What an RTSP address looks like",
-          paragraphs: [
-            "An RTSP address takes the form rtsp://camera-address:port/path. The default port is 554. The path differs by manufacturer and usually selects the channel and the main or sub stream. Cameras that conform to ONVIF can report their own stream addresses, so nobody has to guess the path.",
-          ],
-        },
-        {
-          heading: "Main stream and sub stream",
-          paragraphs: [
-            "Most cameras offer at least two streams: a high-resolution main stream for recording, and a lower-resolution sub stream for phones and multi-camera screens. Analytics can use either, depending on how much detail the task needs and how much network and processing capacity the site has.",
-          ],
-        },
-        {
-          heading: "Sharing RTSP access safely",
-          list: [
-            "Do not expose port 554 to the internet. Use a VPN or an on-site processing device.",
-            "Give each system that needs video its own view-only camera account.",
-            "Never send camera passwords, or RTSP addresses that contain them, by email, chat or web form.",
-            "Change default passwords and keep firmware up to date.",
-            "Remove access when a project or contract ends.",
-          ],
-        },
-      ],
-      fit: {
-        heading: "How Ai Alerto connects to your cameras",
-        paragraphs: [
-          "Ai Alerto reads the stream from your existing cameras or recorder. Which stream, which channels and how access is granted are agreed in the technical review, through a permissioned process and never through a website form. Compatibility is confirmed model by model in a test.",
-        ],
-        link: { href: "/platform/compatibility", text: "Check camera compatibility" },
-      },
-      faqs: [
-        {
-          q: "What is the default RTSP port?",
-          a: "554. Some devices let you change it, and some recorders use a different port or path for each channel.",
-        },
-        {
-          q: "Is RTSP the same as ONVIF?",
-          a: "No. ONVIF is a standard for discovering and configuring devices from different makers. RTSP is the protocol used to request the stream. ONVIF devices report their RTSP stream addresses.",
-        },
-        {
-          q: "Can I open an RTSP stream in VLC?",
-          a: "Yes. VLC and similar players can open an RTSP address, which is a quick way to check that a stream works on your local network.",
-        },
-      ],
-      related: ["onvif", "vision-ai", "edge-ai"],
-    },
+    href: "/insights/rtsp-cctv-integration-explained",
   },
   {
     slug: "onvif",
