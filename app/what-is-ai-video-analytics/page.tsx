@@ -1,7 +1,12 @@
 import BuyerPage, { BuyerCTA } from "@/components/b2b/Page";
 import Architecture from "@/components/b2b/Architecture";
+import PagePictureFigure from "@/components/PagePictureFigure";
+import ProofVideo from "@/components/ProofVideo";
 import { pageMeta } from "@/lib/seo";
 import { faqSchema, guideArticleSchema } from "@/lib/schema";
+import { FEATURE_PHOTOS } from "@/lib/feature-explorer";
+import type { PagePicture } from "@/lib/page-pictures";
+import { publishedProjects } from "@/lib/proof/projects";
 
 /**
  * Pillar guide (Dec 2026). Semrush showed Staqu's most-linked page after its
@@ -21,11 +26,79 @@ const TITLE = "What is AI video analytics? A complete guide";
 const INTRO =
   "AI video analytics is software that watches camera video, recognises people, vehicles and objects, and applies rules to them, so a defined event, such as a person entering a restricted zone after hours, becomes an alert or a record someone can act on. It turns CCTV from footage you search after something goes wrong into information you can use while it is happening.";
 
+/* ─── Pictures (owner, 20 Dec 2026: "add some pictures, it looks very boring").
+ * Only pictures the site already publishes: the AI-generated feature-guide
+ * illustrations, one illustrative insight cover, and PGAK's own recordings.
+ * Every caption says what the picture is not. Grid pictures use 720px copies
+ * in public/features/thumbs so the page stays light. */
+
+const ai = (key: keyof typeof FEATURE_PHOTOS, subject: string): PagePicture => ({
+  src: FEATURE_PHOTOS[key].src,
+  alt: FEATURE_PHOTOS[key].alt,
+  width: 1200,
+  height: 800,
+  kind: "ai",
+  subject,
+});
+
+const HERO = ai("object-classification", "a person and a vehicle marked while a dog is left alone");
+const EDGE = ai("edge-ai", "analytics running on a chip inside the camera");
+const PRIVACY = ai("privacy-masking", "faces masked in an office lobby");
+
+type Tile = { key: keyof typeof FEATURE_PHOTOS; label: string };
+const thumb = (key: string) => `/features/thumbs/${key}-720.webp`;
+
+const DETECT_TILES: Tile[] = [
+  { key: "custom-text-alerts", label: "A person inside a forklift zone" },
+  { key: "ppe-detection", label: "A missing helmet in a marked zone" },
+  { key: "virtual-perimeter", label: "A boundary crossed after hours" },
+  { key: "number-plates", label: "A number plate logged at a gate" },
+  { key: "people-counting", label: "People counted in and out" },
+  { key: "scene-change", label: "An exit newly blocked by cartons" },
+];
+
+const MODE_TILES: Tile[] = [
+  { key: "smoke-flame", label: "Real time: visible smoke flagged as it happens, alongside detectors" },
+  { key: "natural-language-search", label: "Search: finding a white van at the gate in recorded video" },
+];
+
+const AI_NOTE =
+  "AI-generated illustrations. They explain the idea; they are not PGAK screenshots, customer sites or measured results.";
+
+function Tiles({ tiles, cols, note }: { tiles: Tile[]; cols: 2 | 3; note: string }) {
+  return (
+    <figure className="m-0 my-8">
+      <div className={`grid gap-4 ${cols === 3 ? "grid-cols-2 md:grid-cols-3" : "grid-cols-1 sm:grid-cols-2"}`}>
+        {tiles.map((t) => (
+          <div key={t.key}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={thumb(t.key)}
+              width={720}
+              height={480}
+              alt={FEATURE_PHOTOS[t.key].alt}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[3/2] w-full rounded-[14px] border border-line object-cover"
+            />
+            <p className="mt-2 text-[0.92rem] font-semibold leading-snug text-ink">{t.label}</p>
+          </div>
+        ))}
+      </div>
+      <figcaption className="mt-3 text-[0.78rem] leading-snug text-ink-soft">{note}</figcaption>
+    </figure>
+  );
+}
+
+/** PGAK's own clips, through the same approval gate as the homepage. */
+const RECORDING_IDS = ["dock-count", "ppe-assembly-line", "hot-work-flammable"];
+
 export const metadata = pageMeta({
   title: "What Is AI Video Analytics? How It Works, Uses, Limits | Ai Alerto",
   description:
     "AI video analytics turns CCTV feeds into events people can act on. How it works, what it detects, edge vs cloud, its limits, privacy in India, and how to test it.",
   path: PATH,
+  image: HERO.src,
   type: "article",
   publishedTime: PUBLISHED,
   keywords: [
@@ -42,6 +115,7 @@ const TOC: [string, string][] = [
   ["in-one-minute", "In one minute"],
   ["how-it-works", "How it works, step by step"],
   ["what-it-detects", "What it can detect"],
+  ["real-recordings", "What it looks like on real cameras"],
   ["real-time-and-search", "Real-time alerts and searching recorded video"],
   ["where-it-runs", "Edge, on-premise or cloud"],
   ["what-it-needs", "What it needs from your cameras"],
@@ -88,9 +162,10 @@ export default function Page() {
       intro={INTRO}
       path={PATH}
       eyebrow="AI ALERTO GUIDE"
+      picture={HERO}
       schema={[
         {
-          ...guideArticleSchema({ headline: TITLE, description: INTRO, path: PATH }),
+          ...guideArticleSchema({ headline: TITLE, description: INTRO, path: PATH, image: HERO.src }),
           datePublished: PUBLISHED,
           dateModified: PUBLISHED,
         },
@@ -160,6 +235,7 @@ export default function Page() {
 
       <section id="what-it-detects">
         <h2>What AI video analytics can detect</h2>
+        <Tiles tiles={DETECT_TILES} cols={3} note={`${AI_NOTE} Real recordings are in the next section.`} />
         <div className="buyer-table-wrap">
           <table className="buyer-table">
             <caption>Typical events by area. What works on a given site is confirmed on its own cameras.</caption>
@@ -211,6 +287,36 @@ export default function Page() {
         </div>
       </section>
 
+      <section id="real-recordings">
+        <h2>What it looks like on real cameras</h2>
+        <p>
+          Three short clips we recorded ourselves, on ordinary fixed cameras. Each one says the conditions it was recorded under and what it
+          does not prove. Press play; none of them has sound.
+        </p>
+        <div className="mt-8 grid gap-8 md:grid-cols-3">
+          {publishedProjects()
+            .filter((p) => RECORDING_IDS.includes(p.id))
+            .map((p) =>
+              p.media.kind === "video" ? (
+                <ProofVideo
+                  key={p.id}
+                  src={p.media.src}
+                  poster={p.media.poster}
+                  durationSeconds={p.media.durationSeconds}
+                  title={p.title}
+                  caption={p.description}
+                  conditions={`${p.conditions} ${p.limits}`}
+                />
+              ) : null,
+            )}
+        </div>
+        <p className="mt-6">
+          <a href="/resources/evidence" className="text-link">
+            See all our recorded demonstrations →
+          </a>
+        </p>
+      </section>
+
       <section id="real-time-and-search">
         <h2>Real-time alerts and searching recorded video</h2>
         <p>
@@ -223,10 +329,12 @@ export default function Page() {
           gate 2 on Tuesday night&rdquo; without watching hours of footage. It needs the index to be kept, and access to it controlled.
         </p>
         <p>Many projects start with one of the two. Decide which problem you are solving first; it changes what you test.</p>
+        <Tiles tiles={MODE_TILES} cols={2} note={AI_NOTE} />
       </section>
 
       <section id="where-it-runs">
         <h2>Where the processing runs: edge, on-premise or cloud</h2>
+        <PagePictureFigure picture={EDGE} className="my-8 max-w-[640px]" />
         <div className="buyer-table-wrap">
           <table className="buyer-table">
             <caption>Deployment options. Many enterprise projects combine them.</caption>
@@ -334,6 +442,7 @@ export default function Page() {
           coming into force in phases, so plan any analytics project around a clear purpose, notice to the people recorded, controlled access
           and a defined retention period. Treat face recognition as a separate decision from detection.
         </p>
+        <PagePictureFigure picture={PRIVACY} className="my-8 max-w-[640px]" />
         <p>This guide is not legal advice. Review the actual deployment with your adviser. These explainers help you prepare:</p>
         <ul className="buyer-list glossary-list">
           <li>
@@ -353,6 +462,22 @@ export default function Page() {
 
       <section id="how-to-test">
         <h2>How to test a supplier: a pilot on your own cameras</h2>
+        <figure className="my-8 max-w-[760px]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/insights/covers/top-ai-video-analytics-for-factories.webp"
+            width={1600}
+            height={900}
+            alt="Illustration of a factory control room where a supervisor reviews camera views and alerts on large screens"
+            loading="lazy"
+            decoding="async"
+            className="aspect-[16/9] w-full rounded-[18px] border border-line object-cover"
+          />
+          <figcaption className="mt-2 text-[0.78rem] leading-snug text-ink-soft">
+            Illustrative image of a factory control room. It does not show a PGAK product screen, customer site or installation. In a
+            pilot, the people who will act on the alerts are the ones who review them.
+          </figcaption>
+        </figure>
         <ol className="buyer-list glossary-list">
           <li>Pick the few camera views where the problem actually happens, not the easiest views on site.</li>
           <li>Write down each event in one sentence: who or what, where, when, and for how long.</li>
