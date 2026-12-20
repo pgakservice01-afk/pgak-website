@@ -420,6 +420,8 @@ const SAFETY = solutionPage(sol("safety"), {
   moreRelated: [
     { href: "/ppe-kit-detection", text: "PPE kit detection" },
     { href: "/industrial-cctv", text: "Industrial CCTV analytics" },
+    { href: "/glossary/near-miss", text: "What is a near miss?" },
+    { href: "/glossary/line-of-fire", text: "Line of fire, explained" },
   ],
   formLede: "Tell us about your plants or warehouses and the safety risk you worry about most. We will demonstrate AI Safety on it.",
 });

@@ -23,6 +23,7 @@ const groups = [
       ["/platform", "Platform & requirements"],
       ["/pricing", "Pricing & scope"],
       ["/resources", "Resources"],
+      ["/glossary", "Glossary"],
       ["/areas-we-serve", "Service locations"],
     ],
   },

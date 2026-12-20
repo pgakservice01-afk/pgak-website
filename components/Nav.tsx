@@ -60,6 +60,7 @@ const groups: { label: string; href: string; items: NavLink[] }[] = [
     items: [
       ["/insights", "Insights"],
       ["/resources", "Resources"],
+      ["/glossary", "Glossary"],
     ],
   },
   {

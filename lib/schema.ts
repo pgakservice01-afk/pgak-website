@@ -419,6 +419,50 @@ export function softwareApplicationSchema(): Json {
   };
 }
 
+/** A glossary as a schema.org DefinedTermSet; terms reference it by @id. */
+export const GLOSSARY_SET_ID = abs("/glossary") + "#termset";
+
+export function definedTermSetSchema(opts: {
+  name: string;
+  description: string;
+  terms: { name: string; description: string; url: string }[];
+}): Json {
+  return {
+    "@type": "DefinedTermSet",
+    "@id": GLOSSARY_SET_ID,
+    name: opts.name,
+    description: opts.description,
+    url: abs("/glossary"),
+    inLanguage: "en-IN",
+    publisher: { "@id": ORG_ID },
+    hasDefinedTerm: opts.terms.map((t) => ({
+      "@type": "DefinedTerm",
+      name: t.name,
+      description: t.description,
+      url: t.url.startsWith("http") ? t.url : abs(t.url),
+      inDefinedTermSet: { "@id": GLOSSARY_SET_ID },
+    })),
+  };
+}
+
+export function definedTermSchema(opts: {
+  name: string;
+  description: string;
+  path: string;
+  termCode?: string;
+}): Json {
+  const url = abs(opts.path);
+  return {
+    "@type": "DefinedTerm",
+    "@id": `${url}#term`,
+    name: opts.name,
+    description: opts.description,
+    url,
+    ...(opts.termCode ? { termCode: opts.termCode } : {}),
+    inDefinedTermSet: { "@id": GLOSSARY_SET_ID },
+  };
+}
+
 /** Wraps nodes in a single @graph document. */
 export function graph(nodes: Json[]): Json {
   return { "@context": "https://schema.org", "@graph": nodes };

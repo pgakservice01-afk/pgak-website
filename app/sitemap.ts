@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { ENT_PAGES } from "@/lib/enterprise";
+import { GLOSSARY_PAGES, GLOSSARY_PATH, glossaryPath } from "@/lib/glossary";
 import { getAllInsights } from "@/lib/insights";
 import { liveCalculators } from "@/lib/calc/registry";
 import { INDEXED_SOLUTIONS } from "@/lib/solutions";
@@ -30,6 +31,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: SITE_URL },
     // Ai Alerto enterprise pages (Dec 2026): bespoke routes, listed by hand.
     ...ENT_PAGES.map((p) => ({ url: `${SITE_URL}${p.path}` })),
+    // Glossary (Dec 2026): generated from lib/glossary.ts. Terms that link to
+    // an existing page have no page of their own, so they are not listed.
+    { url: `${SITE_URL}${GLOSSARY_PATH}` },
+    ...GLOSSARY_PAGES.map((t) => ({ url: `${SITE_URL}${glossaryPath(t.slug)}` })),
     { url: `${SITE_URL}/platform` },
     { url: `${SITE_URL}/platform/compatibility` },
     { url: `${SITE_URL}/platform/deployment` },

@@ -239,6 +239,16 @@ h3 {
   color: #4a5866;
   line-height: 1.7;
 }
+/* Glossary term pages: the base reset strips list markers, and steps need numbers. */
+.glossary-list {
+  list-style: disc;
+}
+ol.glossary-list {
+  list-style: decimal;
+}
+.glossary-list li::marker {
+  color: #075fc7;
+}
 .buyer-list li {
   margin-block: 12px;
 }

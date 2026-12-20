@@ -11,6 +11,8 @@ export default function BuyerPage({
   path,
   eyebrow = "TECHNICAL BUYER GUIDE",
   picture,
+  parent,
+  schema = [],
   children,
 }: {
   title: string;
@@ -18,10 +20,15 @@ export default function BuyerPage({
   path: string;
   eyebrow?: string;
   picture?: PagePicture;
+  /** Optional middle crumb, e.g. the glossary hub for a term page. */
+  parent?: { name: string; path: string };
+  /** Extra JSON-LD nodes for this page (FAQ, defined term, ...). */
+  schema?: Record<string, unknown>[];
   children: React.ReactNode;
 }) {
   const trail = [
     { name: "Home", path: "/" },
+    ...(parent ? [parent] : []),
     { name: title, path },
   ];
   return (
@@ -31,6 +38,7 @@ export default function BuyerPage({
         nodes={[
           breadcrumbSchema(trail),
           webPageSchema({ path, name: title, description: intro }),
+          ...schema,
         ]}
       />
       <main id="main-content" className="buyer-page">
