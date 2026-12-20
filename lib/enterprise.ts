@@ -269,6 +269,7 @@ const HUB: EntPageData = {
     { href: ENT_ASSESSMENT, text: "Free security cost assessment" },
     { href: "/calculators", text: "Storage, bandwidth and cost calculators" },
     { href: "/resources/evidence", text: "All recorded demonstrations" },
+    { href: "/what-is-ai-video-analytics", text: "What is AI video analytics? A complete guide" },
     { href: ENT_PARTNERS, text: "Partner programme for integrators" },
   ],
 };

@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Glossary (Dec 2026): generated from lib/glossary.ts. Terms that link to
     // an existing page have no page of their own, so they are not listed.
     { url: `${SITE_URL}${GLOSSARY_PATH}` },
+    { url: `${SITE_URL}/what-is-ai-video-analytics` },
     ...GLOSSARY_PAGES.map((t) => ({ url: `${SITE_URL}${glossaryPath(t.slug)}` })),
     { url: `${SITE_URL}/platform` },
     { url: `${SITE_URL}/platform/compatibility` },

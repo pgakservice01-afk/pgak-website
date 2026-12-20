@@ -60,6 +60,7 @@ const groups: { label: string; href: string; items: NavLink[] }[] = [
     items: [
       ["/insights", "Insights"],
       ["/resources", "Resources"],
+      ["/what-is-ai-video-analytics", "What is AI video analytics?"],
       ["/glossary", "Glossary"],
     ],
   },

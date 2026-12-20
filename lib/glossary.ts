@@ -623,7 +623,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     category: "Video analytics and security",
     definition:
       "Video analytics is software that watches camera feeds and raises events, such as a person in a restricted zone or a vehicle at a gate, so people do not have to watch every screen.",
-    href: "/ai-video-analytics",
+    href: "/what-is-ai-video-analytics",
   },
   {
     slug: "vision-ai",

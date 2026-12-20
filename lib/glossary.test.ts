@@ -86,3 +86,10 @@ test("pages that mention Ai Alerto keep its alerts human-reviewed and piloted", 
     assert.match(fit, /supervisor|pilot|test|review/i, t.slug);
   }
 });
+
+test("the AI video analytics guide follows the same rules", () => {
+  const src = fs.readFileSync("app/what-is-ai-video-analytics/page.tsx", "utf8");
+  const text = src.replace(/^import .*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "");
+  for (const re of BANNED) assert.ok(!re.test(text), `guide matches ${re}`);
+  for (const [, href] of text.matchAll(/href="(\/[^"#]*)"/g)) assert.ok(routeExists(href), `guide link ${href}`);
+});

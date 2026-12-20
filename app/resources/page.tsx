@@ -58,6 +58,16 @@ export default function Page() {
             "/calculators/shrinkage-reduction",
           ],
           [
+            "What is AI video analytics?",
+            "How it works, what it detects, its limits and how to test a supplier.",
+            "/what-is-ai-video-analytics",
+          ],
+          [
+            "Workplace safety and video analytics glossary",
+            "Plain definitions, from near miss and LOTO to vision AI.",
+            "/glossary",
+          ],
+          [
             "What CCTV analytics can and cannot do",
             "A plain-language guide to capability and limits.",
             "/capabilities-explained",
