@@ -29,8 +29,8 @@
    "last_changed": "2026-11-30"
   },
   "/resources": {
-   "hash": "847e2d3241a317c8",
-   "last_changed": "2026-11-30"
+   "hash": "633160152cb203b7",
+   "last_changed": "2026-12-21"
   },
   "/resources/scope-worksheet": {
    "hash": "09fa23bf20f425cc",
@@ -1203,8 +1203,52 @@
   "/insights/can-cctv-camera-record-voice": {
    "hash": "2957b975c55685c8",
    "last_changed": "2026-12-19"
+  },
+  "/what-is-ai-video-analytics": {
+   "hash": "c38e2ea96cf35a2b",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/near-miss": {
+   "hash": "8d3f7b49ded45923",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/lost-time-injury-lti": {
+   "hash": "4c8e61ef485af4b2",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary": {
+   "hash": "90edee3fea44c0fb",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/lockout-tagout-loto": {
+   "hash": "1461f4f4ecf4c02e",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/hazop": {
+   "hash": "9ffbf629879909ff",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/permit-to-work": {
+   "hash": "bb1afcfff571a5d4",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/mewp": {
+   "hash": "17b9d05b2903e0e5",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/line-of-fire": {
+   "hash": "4ec84ad014e60fc9",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/safety-management-system": {
+   "hash": "0310cda25a2c226b",
+   "last_changed": "2026-12-21"
+  },
+  "/glossary/vision-ai": {
+   "hash": "a1ff1d25ad0a12fc",
+   "last_changed": "2026-12-21"
   }
  },
- "snapshot_date": "2026-12-19",
+ "snapshot_date": "2026-12-21",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
