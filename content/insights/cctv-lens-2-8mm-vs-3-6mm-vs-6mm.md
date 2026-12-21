@@ -10,24 +10,24 @@ image: "/insights/covers/cctv-lens-2-8mm-vs-3-6mm-vs-6mm.webp"
 imageCaption: "Illustrative image; not a customer site."
 faqs:
   - q: "Which CCTV lens is best, 2.8 mm or 3.6 mm?"
-    a: "Neither is best for everything. A 2.8 mm lens shows a wider area, so it suits close, wide views such as a small room. A 3.6 mm lens gives more detail at the same distance. Pick from the distance to the person or plate you need to see."
+    a: "For the same sensor, a 2.8 mm lens generally covers a wider scene than a 3.6 mm lens. Compare the required scene width and target detail at the actual distance, then review representative footage."
   - q: "What does the mm number on a CCTV lens mean?"
     a: "It is the focal length. A smaller number gives a wider angle of view and a wider scene, with less detail on each object. A larger number narrows the view and gives more detail at a distance. The exact angle also depends on the sensor size."
   - q: "When should I use a 6 mm lens?"
-    a: "Use it when the target is far and the view can be narrow, such as a gate, a door or one aisle. It gives more pixels on each person than a wider lens at the same distance, but it will not cover a wide area."
+    a: "Consider a 6 mm lens where a narrower view fits the task. Compare the actual sensor and field of view, and check the proposed scene before selecting it."
   - q: "Is a varifocal lens better than a fixed lens?"
     a: "A varifocal lens lets the installer adjust the angle after mounting, which helps when the distance is uncertain. Fixed lenses are simpler. Check the datasheet for the angle range, and set it on site while looking at the live picture."
 ---
 
-You are buying a camera and the listing offers 2.8 mm, 3.6 mm or 6 mm. Most people choose by guess. The wrong lens shows either a wide picture where nobody can be recognised, or a narrow picture that misses the door.
+A camera listing may offer 2.8 mm, 3.6 mm or 6 mm lenses. Start with the scene width and the detail needed at the target position. Check both on the proposed sensor and camera.
 
-The choice is simple once you work from distance. This post shows the angle each lens gives and the detail it keeps at 5, 10, 15 and 20 metres.
+The examples below compare ideal geometric scene width and pixel density at several distances. They do not establish recognition, plate readability or analytics performance.
 
 ## What the mm number means
 
 The number is the focal length of the lens. Smaller means a wider view. Larger means a narrower view with more detail on far objects.
 
-The exact angle also depends on the size of the camera's sensor, and wide lenses bend the picture near the edges. A measured angle from the datasheet is better than any figure computed from the lens number. The figures below are the ideal geometric case, so real pictures will give a little less.
+The angle also depends on sensor size and lens distortion. Prefer the camera’s specified angle of view for the selected lens. The figures below use an ideal straight-on geometric model.
 
 ## What we calculated
 
@@ -52,35 +52,35 @@ These are our own calculated values for one sensor and one resolution. A differe
 
 ## What the pixel numbers mean
 
-The calculator uses commonly cited planning bands for the detail needed:
+The following are nominal human-viewing planning bands from the IEC 62676-4:2014 DORI model as described by Axis. They are guidance for interpreting a scene, not acceptance thresholds for analytics or plate capture.
 
-| Purpose | Pixels per metre |
+| Human-viewing planning purpose | Pixels per metre |
 | --- | --- |
-| Identify a person or read a plate | 250 |
-| Recognise a known person | 125 |
-| See clothing and actions | 62.5 |
-| See that someone is there | 25 |
+| Identification planning band | 250 |
+| Recognition planning band | 125 |
+| Observation planning band | 62.5 |
+| Detection planning band | 25 |
 
-These are planning values, not promises. Low light, motion, compression and focus all take detail away, so real footage will be below the figure.
+See [Axis’s explanation of the 2014 pixel-density model](https://whitepapers.axis.com/en-us/pixel-density-based-on-iec-62676-4-2014). Lighting, motion, focus, angle and compression affect usable detail. Plate capture has separate product and scene requirements; see [Axis’s plate-capture guidance](https://whitepapers.axis.com/en-us/license-plate-capture).
 
-Read the tables together. At 10 m, the 2.8 mm lens gives 128 ppm, enough to recognise a known person in good light. The 6 mm lens gives 274 ppm, which reaches the identify band. At 20 m, the 2.8 mm lens gives 64 ppm: you can see what a person is doing, not who they are.
+At 10 m, the example gives 128 ppm for 2.8 mm and 274 ppm for 6 mm. At 20 m, 2.8 mm gives 64 ppm. These are nominal densities under the assumptions above. Review representative footage for the actual human task and test any analytics or plate workflow separately.
 
 ## Choose from the distance
 
-1. Mark the place where the person or plate will be, and measure the distance from the camera.
-2. Decide the purpose: identify, recognise, or just observe.
-3. Find the lens that gives the ppm you need at that distance.
+1. Mark the target position and measure the distance and viewing angle from the camera.
+2. Define the human viewing task or the specific analytics acceptance requirement.
+3. Compare nominal density and the camera’s actual specifications at that position.
 4. Check that the scene width still covers the area you need to watch.
 
-The trade is always the same. A longer lens gives more detail but covers less width. If one camera cannot do both, use two: a wide camera for the overview and a narrower one on the entry point.
+A longer lens generally narrows the scene for the same sensor. If one view cannot cover the area and the required detail, assess separate overview and target views.
 
 ## Where each lens usually fits
 
 - **2.8 mm:** wide views at short range, such as a small room, a shop counter, a corridor corner or a car park overview.
 - **3.6 mm:** a general middle choice for an office, a driveway or a shop entrance where the person is close to the camera.
-- **6 mm:** a gate, a door, a billing counter or one aisle, where the person passes within a narrow view and detail matters.
+- **6 mm:** consider a narrow gate or aisle view after checking the target position and scene width.
 
-Vendor guides give similar rules of thumb, but their distance numbers vary by brand and sensor. Treat them as rough.
+These examples are starting points. Sensor size, mounting and the actual scene determine the view.
 
 ## Height and angle matter too
 
@@ -98,7 +98,7 @@ If you plan to run video analytics on the cameras, test a clip from the real pos
 
 ### Which CCTV lens is best, 2.8 mm or 3.6 mm?
 
-Neither is best for everything. A 2.8 mm lens shows a wider area, so it suits close, wide views such as a small room. A 3.6 mm lens gives more detail at the same distance. Pick from the distance to the person or plate you need to see.
+For the same sensor, a 2.8 mm lens generally covers a wider scene than a 3.6 mm lens. Compare the required scene width and target detail at the actual distance, then review representative footage.
 
 ### What does the mm number on a CCTV lens mean?
 
@@ -106,7 +106,7 @@ It is the focal length. A smaller number gives a wider angle of view and a wider
 
 ### When should I use a 6 mm lens?
 
-Use it when the target is far and the view can be narrow, such as a gate, a door or one aisle. It gives more pixels on each person than a wider lens at the same distance, but it will not cover a wide area.
+Consider a 6 mm lens where a narrower view fits the task. Compare the actual sensor and field of view, and check the proposed scene before selecting it.
 
 ### Is a varifocal lens better than a fixed lens?
 
