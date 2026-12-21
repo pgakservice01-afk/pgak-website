@@ -51,6 +51,8 @@ Compression also affects bitrate, but a universal “H.265 saves 50%” promise 
 4. Export a short authorised sample and confirm it plays outside the recorder.
 5. Repeat after adding cameras or changing image settings, and after a representative busy period.
 
+![Step-by-step diagram: How can you check the real retention today?. 1. Open playback and find the oldest playable recording on each important channel 2. Check for gaps, disk errors, incorrect timestamps and channels with different schedules 3. Record the usable disk capacity and the actual recording](/insights/figures/cctv-storage-how-many-days-1.webp)
+
 Do not delete footage or reduce evidential image quality simply to make a retention target fit. Preserve relevant recordings when an incident is under review.
 
 ## How many days should a business keep?

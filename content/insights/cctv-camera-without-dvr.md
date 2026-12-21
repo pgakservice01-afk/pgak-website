@@ -30,6 +30,8 @@ The answer starts with the camera, not the recorder.
 - **Analogue (BNC) cameras** send a raw video signal. They need a DVR, or a converter to a monitor, to show or record anything.
 - **PoE IP cameras** from a recorder kit may be made to work only with that kit's recorder. Check the model before buying.
 
+![Checklist: First: which type of camera do you have?. Wi-Fi and IP cameras; Analogue (BNC) cameras; PoE IP cameras](/insights/figures/cctv-camera-without-dvr-1.webp)
+
 If you are not sure what you have, our guide to [telling a DVR from an NVR](/insights/dvr-vs-nvr-which-do-you-have) helps. The camera's model number and its manual are the final word.
 
 ## Four ways to record without a DVR
@@ -55,6 +57,8 @@ Our worked example is one camera at 2 Mbps, recording 24 hours a day, with four-
 | 4 days | about 108 GB |
 | 7 days | about 189 GB |
 | 30 days | about 810 GB |
+
+![Comparison: SD card: how many days does it hold?. Columns: Days kept, Card size needed. Rows: 3 days; 4 days; 7 days; 30 days](/insights/figures/cctv-camera-without-dvr-2.webp)
 
 So a 128 GB card holds under five days of round-the-clock recording in this example, and a 30-day target is beyond what most cameras accept. Motion-only recording stretches the days, but it records only what the camera decides is motion. Check the maximum card size your camera supports before you buy a larger card.
 

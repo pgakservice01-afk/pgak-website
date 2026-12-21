@@ -59,6 +59,8 @@ Three consequences worth naming honestly, none catastrophic alone but worth avoi
 2. **A wasted deterrent.** You give up a free, passive layer of protection that costs nothing beyond printing a sign.
 3. **Evidence disputes.** In disputes over a specific incident, whether notice existed sometimes becomes a talking point in questions about consent, particularly for footage used in HR matters.
 
+![Step-by-step diagram: What happens if you skip signage?. 1. Compliance gap 2. A wasted deterrent 3. Evidence disputes](/insights/figures/cctv-signage-requirements-india-1.webp)
+
 We install and configure the cameras; drafting your legal notice is outside what we do, so treat the wording above as a starting draft for you or your compliance advisor to adapt, not a finished legal document. That's a real limitation worth being upfront about — a sign that fits your industry and state properly is worth ten minutes with someone qualified to check it.
 
 [Ask for a free feasibility check](#dealer)
