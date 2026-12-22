@@ -65,6 +65,8 @@ Use the calculator as a planning input. A view can retain the same calculated pi
 4. Check face, clothing and plate detail where the event would happen.
 5. Note glare, reflections and any insects or rain streaks.
 
+![Step-by-step diagram: How to test your own cameras. 1. Wait until after dark, at the time the spot is used 2. Walk the path a visitor or vehicle would use, with an authorised person, and stop at the point that matters 3. Play back the recording the next morning, not just the live view 4. Check](/insights/figures/can-cctv-camera-see-in-the-dark-1.webp)
+
 Our [night vision test checklist](/insights/how-to-test-cctv-night-vision) walks through each step, and [wireless camera night vision](/insights/wireless-cctv-camera-night-vision-recorder-guide) covers battery and Wi-Fi cameras.
 
 ## Improve the result before buying new cameras
@@ -74,6 +76,8 @@ Our [night vision test checklist](/insights/how-to-test-cctv-night-vision) walks
 - Aim away from glass and bright lamps.
 - Clean the lens and cover on a schedule.
 - Then, if the detail is still short, consider a low-light or white-light camera for that one spot.
+
+![Checklist: Improve the result before buying new cameras. Add a steady light near the target; Move the camera closer to the point that matters; Aim away from glass and bright lamps; Clean the lens and cover on a schedule; Then, if the detail is still short, consider a low-light or white-light camera](/insights/figures/can-cctv-camera-see-in-the-dark-2.webp)
 
 ## What about AI video analytics at night
 

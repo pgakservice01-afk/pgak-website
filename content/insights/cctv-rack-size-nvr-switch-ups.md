@@ -41,6 +41,8 @@ Start from the equipment list, not from a cabinet size. For a typical CCTV syste
 - **UPS.** Take the height, depth, support and weight requirements from the exact rack-mount UPS and any battery packs; models are not limited to 1U or 2U. A supported tower UPS may be placed outside the cabinet in a suitable location.
 - **Fan or vent space.** Some cabinets have a roof fan; others need a fan panel or blank space.
 
+![Checklist: List every device that goes in. Patch panel; Cable manager; PoE switch; NVR; Router or ISP modem; UPS; Fan or vent space](/insights/figures/cctv-rack-size-nvr-switch-ups-1.webp)
+
 Take each height from the datasheet of the exact model, not from memory.
 
 ## A worked example: the 12-camera sample building
@@ -91,6 +93,8 @@ Ai Alerto ELV consulting places racks and comms rooms as part of [network and ca
 - Where does the UPS sit, and what weight can the cabinet carry?
 - How will heat leave the cabinet?
 - How many spare units are left for the next cameras?
+
+![Checklist: Questions to ask before ordering. What is the height in U, and the depth, of every device on the list?; Does the recorder have rack ears, or does it need a shelf?; Where does the UPS sit, and what weight can the cabinet carry?; How will heat leave the cabinet?; How many spare units are](/insights/figures/cctv-rack-size-nvr-switch-ups-2.webp)
 
 If a quote says "6U rack" with no equipment list behind it, ask for the list.
 

@@ -68,23 +68,22 @@
     {
       "slug": "cctv-rack-size-nvr-switch-ups",
       "impressions": 70,
-      "status": "pending",
-      "date": null,
-      "figures": 0
+      "status": "done",
+      "date": "2026-12-22",
+      "figures": 2
     },
     {
       "slug": "can-cctv-camera-see-in-the-dark",
       "impressions": 61,
-      "status": "pending",
-      "date": null,
-      "figures": 0
+      "status": "done",
+      "date": "2026-12-22",
+      "figures": 2
     },
     {
       "slug": "how-much-area-does-a-cctv-camera-cover",
       "impressions": 58,
       "status": "pending",
-      "date": null,
-      "figures": 0
+      "note": "22 Dec: drawn figure 1 had a broken text fragment (item 'Mounting height' text started with a comma); needs a rewritten list before retry"
     },
     {
       "slug": "cctv-camera-layout-plan-drawing",
