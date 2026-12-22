@@ -1,10 +1,10 @@
 ---
-title: "CCTV footage retention period in India: how many days?"
-metaTitle: "CCTV Footage Retention Period in India: How Long?"
-date: "2026-12-05"
+title: "CCTV footage retention period in India: plan days and test retrieval"
+metaTitle: "CCTV Footage Retention in India: Days and Retrieval"
+date: "2026-12-22"
 category: "Compliance"
-excerpt: "How long should you keep CCTV footage in India? What courts say for police stations, what is unclear for private premises, and a table of disk needed for 7 to 90 days."
-metaDescription: "CCTV footage retention period in India explained: the police-station benchmark, the gap for shops and homes, and the disk size each retention period needs."
+excerpt: "Plan a CCTV retention period, check recording gaps and verify a playable export. Includes a worked storage example and a retrieval acceptance record."
+metaDescription: "CCTV footage retention in India: distinguish site requirements from storage estimates and use a practical checklist to verify recording and export."
 readTime: 5
 image: "/insights/covers/cctv-footage-retention-period-india.webp"
 imageCaption: "Illustrative image; not a customer site."
@@ -25,7 +25,7 @@ This post helps you pick a number on purpose. It covers what the sources say for
 
 ## What is clear: police stations
 
-The Supreme Court's [2 December 2020 order in Paramvir Singh Saini v. Baljit Singh](https://api.sci.gov.in/supremecourt/2020/13346/13346_2020_33_1501_24909_Judgement_02-Dec-2020.pdf) addresses police stations and specified investigating agencies. Paragraph 17 requires storage for 18 months. Its equipment-availability provision called for the maximum available period, at least one year, while requiring upgrades to 18-month capability when available. That is a dated, qualified direction, not a general one-year alternative or a retention rule for every shop or home.
+The Supreme Court's [2 December 2020 order in Paramvir Singh Saini v. Baljit Singh](https://api.sci.gov.in/pdfdate/index1.php?dno=133462020&dt=2020-12-02&filename=supremecourt%2F2020%2F13346%2F13346_2020_33_1501_24909_Judgement_02-Dec-2020.pdf) addresses police stations and specified investigating agencies. Paragraph 17 requires storage for 18 months. Its equipment-availability provision called for the maximum available period, at least one year, while requiring upgrades to 18-month capability when available. That is a dated, qualified direction, not a general one-year alternative or a retention rule for every shop or home.
 
 For a police-station installation, check the operative orders and current compliance requirements with the responsible authority before specifying equipment.
 
@@ -49,7 +49,7 @@ Use a period justified by those requirements and the documented purpose. The exa
 
 ## What each retention period costs in disk
 
-Disk need is simple arithmetic: bitrate times hours recorded times days kept. We used our [CCTV storage calculator](/calculators/cctv-storage) with made-up but typical inputs: eight cameras, each recorded at 2 Mbps for 24 hours a day, with four-fifths of the disk usable.
+Disk need is simple arithmetic: bitrate times hours recorded times days kept. We used our [CCTV storage calculator](/calculators/cctv-storage) with illustrative inputs: eight cameras, each recorded at 2 Mbps for 24 hours a day, with four-fifths of the disk usable.
 
 | Days kept | Footage recorded | Disk needed (four-fifths usable) |
 | --- | --- | --- |
@@ -65,12 +65,27 @@ Each camera writes 21.6 GB a day at 2 Mbps, so eight cameras write 172.8 GB a da
 
 ## Check what your recorder really holds
 
-Do this once, then every quarter.
+Set a review interval with the responsible team. At handover, and again at the agreed interval, record the result for each required channel.
 
 - For each required channel, note the oldest available recording and check playback at representative points throughout the required period.
 - Record missing intervals, recording schedules and failures. An old clip alone does not demonstrate uninterrupted retention or adequate detail.
 - If coverage is short, investigate capacity, storage health and configuration with the authorised installer. Preserve required evidence before changes. Do not shorten required recording hours or reduce necessary image detail just to extend the date span; agree any change and verify playback afterwards. See [NVR hard disk size and checks](/insights/nvr-hard-disk-size-and-checks).
 - Read [how many days your CCTV can store](/insights/cctv-storage-how-many-days) for the same sum from the other direction.
+
+## Retrieval acceptance record
+
+A date on the timeline is a starting point. Before accepting a system, agree which channels, time windows and recording modes must be available. Have an authorised operator run the checks on the installed recorder and record the result.
+
+| Check | Record | If it fails |
+| --- | --- | --- |
+| Find the interval | Channel, local time zone, requested start/end and oldest available clip | Check the camera clock, recording schedule and timeline gaps. |
+| Play the source | Whether the beginning, middle and end play with the needed detail | Note missing intervals or poor detail and refer the cause to the installer. |
+| Export and play | Approved export method, destination, playback result and any required player | Check the product-specific export instructions and retest the copy. |
+| Close the handoff | Operator, date, access restrictions, exceptions and next owner | Keep unresolved items open until an authorised reviewer accepts them. |
+
+For a boundary check, use an interval near the start of the required retention window and another near the present. Sample more than one channel. A successful sample does not establish continuous coverage for every camera or every day. Agree how gaps will be investigated and when the next review will occur.
+
+For example, [AXIS Camera Station 5 documentation](https://help.axis.com/en-us/axis-camera-station-5) describes selecting a recording interval, exporting it and playing the export in AXIS File Player. Other recorders have different workflows and formats. Use the instructions for the installed model and preserve originals according to the site's approved process.
 
 ## Keeping footage after an incident
 
@@ -94,4 +109,6 @@ Yes. Disk size grows in step with the number of days kept. Doubling the days dou
 
 Use a documented retention and review policy appropriate to the purpose and applicable requirements. Before authorising deletion or overwriting, check whether footage must be preserved for a complaint, investigation, court direction or other lawful requirement. Keep access restricted and record who is responsible.
 
-[Ask for a free feasibility check](#dealer).
+[Request a site assessment](/free-audit) to discuss the required channels, retention window and retrieval test. Share sensitive footage only through an agreed authorised process.
+
+[Partner enquiries](/partner-program) for installation and support coordination.
