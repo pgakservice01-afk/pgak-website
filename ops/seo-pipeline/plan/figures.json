@@ -82,22 +82,24 @@
     {
       "slug": "how-much-area-does-a-cctv-camera-cover",
       "impressions": 58,
-      "status": "pending",
-      "note": "22 Dec: drawn figure 1 had a broken text fragment (item 'Mounting height' text started with a comma); needs a rewritten list before retry"
+      "status": "done",
+      "note": "22 Dec: drawn figure 1 had a broken text fragment (item 'Mounting height' text started with a comma); needs a rewritten list before retry",
+      "date": "2026-12-23",
+      "figures": 2
     },
     {
       "slug": "cctv-camera-layout-plan-drawing",
       "impressions": 57,
-      "status": "pending",
-      "date": null,
-      "figures": 0
+      "status": "done",
+      "date": "2026-12-23",
+      "figures": 2
     },
     {
       "slug": "cctv-camera-for-shop-without-wifi",
       "impressions": 47,
-      "status": "pending",
-      "date": null,
-      "figures": 0
+      "status": "done",
+      "date": "2026-12-23",
+      "figures": 2
     },
     {
       "slug": "ppe-vest-detection-existing-cctv",

@@ -38,6 +38,8 @@ What you lose:
 - Any alert sent to your phone.
 - Easy checks from another city.
 
+![Checklist: Option 1: wired cameras and a recorder. Phone viewing from outside the shop; Any alert sent to your phone; Easy checks from another city](/insights/figures/cctv-camera-for-shop-without-wifi-1.webp)
+
 If you are not sure which recorder type you have or need, read the [DVR and NVR guide](/insights/dvr-vs-nvr-which-do-you-have). For hard disk size, see the [NVR hard disk guide](/insights/nvr-hard-disk-size-and-checks).
 
 ## Option 2: a recorder plus a 4G SIM router
@@ -49,6 +51,8 @@ Points to settle before buying:
 - Does your exact recorder support its maker's phone app over a mobile network?
 - Which network gives a usable signal inside your shop? Test with a phone at the recorder's position.
 - How much data will you use each month? Live viewing of several cameras can use a lot more than one camera on a sub-stream.
+
+![Checklist: Option 2: a recorder plus a 4G SIM router. Does your exact recorder support its maker's phone app over a mobile network?; Which network gives a usable signal inside your shop?; How much data will you use each month?](/insights/figures/cctv-camera-for-shop-without-wifi-2.webp)
 
 For a rough idea, a stream sent at 1 Mbps for a full day is about 10.8 GB (1 Mbit a second, times 86,400 seconds, divided by 8). You will not stream all day, but the sum shows why a low-quality sub-stream and short viewing sessions matter. Use the [bandwidth calculator](/calculators/bandwidth-and-cloud-cost) with your own camera count and bitrate. Read also the [farm house mobile data guide](/insights/cctv-camera-for-farm-house-mobile-data) for a similar setup.
 

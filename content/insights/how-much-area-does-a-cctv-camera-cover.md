@@ -64,6 +64,8 @@ The calculator uses commonly cited planning values for what a picture is good fo
 | Recognise a known person | about 125 pixels per metre |
 | Human identification planning | about 250 pixels per metre |
 
+![Comparison: Match pixels per metre to the job. Columns: Job, Planning value. Rows: See that someone is there; See clothing and actions; Recognise a known person; Human identification planning](/insights/figures/how-much-area-does-a-cctv-camera-cover-1.webp)
+
 These DORI values are planning guidelines for human viewing, not an automatic recognition or plate-reading specification. [Axis explains the pixel-density model](https://whitepapers.axis.com/en-us/pixel-density-based-on-iec-62676-4-2014). [Plate capture has separate requirements](https://whitepapers.axis.com/en-us/license-plate-capture), including plate size, motion, angle, lighting and exposure. Verify the recorded result for the actual task.
 
 Now compare with the table. A 2.8 mm, 4 MP camera at 10 m gives 127 pixels per metre. That is close to the 125 pixels-per-metre human-recognition planning value; it does not prove a particular person can be recognised, even in good light. At 20 m with the 6 mm lens, 137 is similar. To identify people at the gate, you would need to bring the target closer or use a narrower lens.
@@ -93,6 +95,8 @@ The table is an illustrative model. Check these on site:
 3. View the live picture on the recorder or phone.
 4. Ask: can I recognise this person? Can I read the colour of clothing?
 5. If not, move the camera closer, narrow the lens or add a second camera.
+
+![Step-by-step diagram: A simple test on site. 1. Mark the farthest point where you need detail 2. Ask a person to stand there, facing the camera 3. View the live picture on the recorder or phone 4. Ask: can I recognise this person? 5. If not, move the camera closer, narrow the lens or add a second](/insights/figures/how-much-area-does-a-cctv-camera-cover-2.webp)
 
 Do this at the time of day you care about most. A quick test saves a wrong purchase.
 

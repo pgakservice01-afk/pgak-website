@@ -40,6 +40,8 @@ A layout is only as good as the floor plan under it. Check these before anything
 - ceiling heights and any false-ceiling void are noted for each area
 - the drawing revision and date are on the sheet
 
+![Checklist: The base drawing must be right. the scale is stated and has been checked against one known dimension; walls, doors, glazed panels, columns and stair cores are all shown; ceiling heights and any false-ceiling void are noted for each area; the drawing revision and date are on the sheet](/insights/figures/cctv-camera-layout-plan-drawing-1.webp)
+
 If you only have a PDF, say so. Mark anything that cannot be read from it, such as ceiling height, as an assumption to confirm on site. The [CCTV design page](/elv-consulting/cctv-design) of Ai Alerto ELV consulting describes how a layout can be rebuilt from PDF or image drawings.
 
 ## Mark each camera with more than a symbol
@@ -81,6 +83,8 @@ A schedule is the table the contractor prices from. One row per camera works wel
 | Task: detect, observe, recognise, identify | Sets the detail needed |
 | Cable and power point | Connects to the network design |
 | Notes | Privacy mask, weatherproofing, tamper protection |
+
+![Comparison: Attach a camera schedule. Columns: Field, Why it matters. Rows: Camera ID; Location and area covered; Mounting height and view direction; Lens or field of view; Task: detect, observe, recognise, identify; Cable and power point; Notes](/insights/figures/cctv-camera-layout-plan-drawing-2.webp)
 
 Keep the schedule and the drawing in step. When a camera moves on the plan, the row must change too.
 
