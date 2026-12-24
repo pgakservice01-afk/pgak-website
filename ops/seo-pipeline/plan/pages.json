@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "pages": [
   {
    "page": "/",
@@ -2815,6 +2815,288 @@
    ],
    "status": "Done",
    "note": "Pillar guide, live 20 Dec 2026 to earn links (Staqu's explainer has 159 referring domains). Informational only: must not target 'ai video analytics', which /ai-video-analytics owns. If it ranks, consider 301-ing /insights/what-is-video-analytics-software here instead of to /video-analytics-software.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/hira",
+   "primary_query": "hira full form",
+   "primary_label": "hira full form (Semrush India 9,900/mo (hira 27,100))",
+   "primary_data": "Semrush India 9,900/mo (hira 27,100)",
+   "supporting": [
+    "hira",
+    "what is hira in safety",
+    "hira meaning"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/personal-protective-equipment-ppe",
+   "primary_query": "ppe full form",
+   "primary_label": "ppe full form (Semrush India 49,500/mo)",
+   "primary_data": "Semrush India 49,500/mo",
+   "supporting": [
+    "what is ppe",
+    "types of ppe",
+    "ppe list"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). Must not target 'ppe detection' or 'ppe kit detection': /ppe-kit-detection owns those.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/ehs-hse",
+   "primary_query": "ehs full form",
+   "primary_label": "ehs full form (Semrush India 14,800/mo)",
+   "primary_data": "Semrush India 14,800/mo",
+   "supporting": [
+    "hse full form",
+    "ehs meaning",
+    "hse meaning"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/job-safety-analysis-jsa",
+   "primary_query": "jsa full form",
+   "primary_label": "jsa full form (Semrush India 8,100/mo)",
+   "primary_data": "Semrush India 8,100/mo",
+   "supporting": [
+    "jsa",
+    "jha",
+    "job safety analysis",
+    "jsa meaning"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/confined-space",
+   "primary_query": "confined space",
+   "primary_label": "confined space (Semrush India 6,600/mo, US 3,600/mo)",
+   "primary_data": "Semrush India 6,600/mo, US 3,600/mo",
+   "supporting": [
+    "confined space meaning",
+    "confined space entry",
+    "confined space permit"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/hierarchy-of-controls",
+   "primary_query": "hierarchy of controls",
+   "primary_label": "hierarchy of controls (Semrush India 3,600/mo, US 4,400/mo)",
+   "primary_data": "Semrush India 3,600/mo, US 4,400/mo",
+   "supporting": [],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/unsafe-act-unsafe-condition",
+   "primary_query": "unsafe act and unsafe condition",
+   "primary_label": "unsafe act and unsafe condition (Semrush India 2,400/mo)",
+   "primary_data": "Semrush India 2,400/mo",
+   "supporting": [
+    "unsafe act",
+    "unsafe condition",
+    "unsafe act examples",
+    "unsafe condition examples"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/work-at-height",
+   "primary_query": "work at height",
+   "primary_label": "work at height (Semrush India 2,400/mo)",
+   "primary_data": "Semrush India 2,400/mo",
+   "supporting": [
+    "work at height permit",
+    "height work permit"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/safety-helmet-colour-code",
+   "primary_query": "safety helmet colour code",
+   "primary_label": "safety helmet colour code (Semrush India 2,400/mo)",
+   "primary_data": "Semrush India 2,400/mo",
+   "supporting": [
+    "helmet colour code",
+    "safety helmet color code",
+    "hard hat color code"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/behaviour-based-safety-bbs",
+   "primary_query": "behaviour based safety",
+   "primary_label": "behaviour based safety (Semrush India 1,000/mo)",
+   "primary_data": "Semrush India 1,000/mo",
+   "supporting": [
+    "bbs safety",
+    "behavior based safety"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/material-handling-equipment-mhe",
+   "primary_query": "material handling equipment",
+   "primary_label": "material handling equipment (Semrush India 4,400/mo, US 6,600/mo)",
+   "primary_data": "Semrush India 4,400/mo, US 6,600/mo",
+   "supporting": [
+    "mhe full form"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/cctv-closed-circuit-television",
+   "primary_query": "cctv full form",
+   "primary_label": "cctv full form (Semrush India 74,000/mo)",
+   "primary_data": "Semrush India 74,000/mo",
+   "supporting": [
+    "full form of cctv",
+    "cctv full form in hindi",
+    "cctv meaning"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). Definition only; /ai-video-analytics owns the commercial terms.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/ptz-camera",
+   "primary_query": "ptz full form",
+   "primary_label": "ptz full form (Semrush India 6,600/mo (ptz camera 18,100))",
+   "primary_data": "Semrush India 6,600/mo (ptz camera 18,100)",
+   "supporting": [
+    "ptz camera"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). Definition page; /features/guides/ptz-tracking owns 'ptz auto tracking'.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/footfall",
+   "primary_query": "footfall meaning",
+   "primary_label": "footfall meaning (Semrush India 12,100/mo)",
+   "primary_data": "Semrush India 12,100/mo",
+   "supporting": [
+    "footfall"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). Must not target 'people counting system': /features/guides/people-counting owns it.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/pilferage",
+   "primary_query": "pilferage meaning",
+   "primary_label": "pilferage meaning (Semrush India 8,100/mo)",
+   "primary_data": "Semrush India 8,100/mo",
+   "supporting": [
+    "pilferage"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/otif-on-time-in-full",
+   "primary_query": "otif full form",
+   "primary_label": "otif full form (Semrush India 2,900/mo)",
+   "primary_data": "Semrush India 2,900/mo",
+   "supporting": [
+    "otif",
+    "otif meaning"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/glossary/aql-acceptable-quality-limit",
+   "primary_query": "aql full form",
+   "primary_label": "aql full form (Semrush India 2,400/mo)",
+   "primary_data": "Semrush India 2,400/mo",
+   "supporting": [
+    "aql"
+   ],
+   "status": "Done",
+   "note": "Semrush traffic batch, published 24 Dec 2026 (owner: 'Glossary now, posts tomorrow'). AI Quality is a pilot programme only; the page says so.",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/types-of-hazards-factory-warehouse",
+   "primary_query": "types of hazards",
+   "primary_label": "types of hazards (Semrush India 4,400/mo, US 590/mo)",
+   "primary_data": "Semrush India 4,400/mo, US 590/mo",
+   "supporting": [
+    "difference between hazard and risk",
+    "hazards in warehouse"
+   ],
+   "status": "Proposed",
+   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; owner approved publishing on 25 Dec 2026 (24 Dec quota already used). Query reserved: the pipeline must not write a competing post. ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/leading-lagging-safety-indicators-plants",
+   "primary_query": "leading and lagging indicators",
+   "primary_label": "leading and lagging indicators (Semrush India 1,000/mo, US 720/mo)",
+   "primary_data": "Semrush India 1,000/mo, US 720/mo",
+   "supporting": [
+    "leading indicators in safety",
+    "lagging indicators safety"
+   ],
+   "status": "Proposed",
+   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; owner approved publishing on 25 Dec 2026 (24 Dec quota already used). Query reserved: the pipeline must not write a competing post. ",
+   "impressions_90d": 0,
+   "clicks_90d": 0
+  },
+  {
+   "page": "/insights/toolbox-talk-topics-plant-warehouse-safety",
+   "primary_query": "toolbox talk topics",
+   "primary_label": "toolbox talk topics (Semrush India 1,000/mo, US 1,300/mo)",
+   "primary_data": "Semrush India 1,000/mo, US 1,300/mo",
+   "supporting": [
+    "toolbox talk",
+    "what is a toolbox talk"
+   ],
+   "status": "Proposed",
+   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; owner approved publishing on 25 Dec 2026 (24 Dec quota already used). Query reserved: the pipeline must not write a competing post. check_post WARN 0.36 against physical-security-audit-checklist-plant-warehouse, only from shared 'plant and warehouse' words; intent differs (safety briefing topics vs security audit).",
    "impressions_90d": 0,
    "clicks_90d": 0
   }
