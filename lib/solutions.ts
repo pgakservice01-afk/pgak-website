@@ -175,7 +175,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "AI Intruder Detection on the CCTV You Already Own | PGAK",
     description:
-      "A phone alert with a clip when a person crosses a boundary after hours — animals, shadows and headlights filtered. On compatible CCTV; free camera check.",
+      "Evaluate person-crossing alerts and nuisance events on representative day and night footage. Confirm compatible CCTV, alert delivery and acceptance criteria during the site assessment.",
     eyebrow: "Intrusion detection",
     h1: "AI intruder detection that alerts you while it is happening, not the next morning",
     intro:

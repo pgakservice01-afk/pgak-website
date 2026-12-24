@@ -34,17 +34,17 @@ const VALUES: { ic: IconName; t: string; d: string }[] = [
   {
     ic: "camera",
     t: "Retrofit-first",
-    d: "We layer intelligence onto the CCTV, IP cameras and DVR/NVR you already own — no rip-and-replace, no wasted spend.",
+    d: "We assess existing CCTV, IP cameras and DVR/NVR for compatibility. Stream access, processing and any required changes are confirmed before a pilot.",
   },
   {
     ic: "filter",
     t: "Alerts that matter",
-    d: "The AI learns your routine and filters out wind, shadows and pets, so a notification always means something real.",
+    d: "Review genuine events, missed detections and nuisance alerts against agreed zones and hours before accepting the alert workflow.",
   },
   {
     ic: "shield-lock",
     t: "Private by design",
-    d: "Your footage stays encrypted and under your control. Privacy is a starting principle, not an afterthought.",
+    d: "Confirm the deployment architecture, access controls, encryption and retention arrangements with the responsible team before a pilot.",
   },
   {
     ic: "ai-node",
@@ -80,8 +80,7 @@ export default function AboutPage() {
                 Most CCTV in India is an evidence machine: it captures the
                 incident, but only after the loss has happened. PGAK exists to
                 change that — turning ordinary cameras into an intelligent layer
-                that detects threats in seconds and tells you before it&rsquo;s
-                too late.
+                that can surface configured events for review. Alert timing and scene suitability need to be checked at the site.
               </p>
             </div>
 

@@ -65,9 +65,7 @@ export default function SolutionsPage() {
             </h1>
             <p className="mt-6 max-w-[64ch] text-[1.05rem] leading-relaxed text-ink-soft">
               The same intelligence, tuned to what each site actually loses.
-              Every solution below reuses the compatible security cameras you
-              already own — no rip-and-replace, billed per camera per month,
-              with any on-site processing hardware confirmed before you commit.
+              Where existing streams are compatible, assess reuse of your cameras. Confirm model support, processing and any site or network changes before quoting. Review the commercial scope before you commit.
             </p>
           </div>
         </section>
