@@ -250,7 +250,7 @@
    "id": "C-2026-12-24-semrush-glossary",
    "source": "session",
    "date": "2026-12-24",
-   "sha": "pending",
+   "sha": "e4084bb",
    "pages": "17 new /glossary/* term pages; /glossary hub (lists the new terms and a third category, Operations and quality); /llms.txt (Glossary section); 'Tools and guides' nav blocks on matching articles",
    "change": "Owner brief via the main session, 24 Dec 2026: use the Semrush data to add posts and pages that raise visits. Owner, 24 Dec: 'Glossary now, posts tomorrow'. The three posts (types of hazards, leading/lagging indicators, toolbox talk topics) follow on 25 Dec as their own entry, with glossary terms linking to them. Glossary batch 2 targets 'full form' and 'meaning' searches (e.g. cctv full form 74,000/mo, ppe full form 49,500/mo, hira 27,100/mo, Semrush India). The /glossary hub changed on 21 Dec, so this moves its 14-day window: accepted, because the hub lists terms from lib/glossary.ts and cannot gain terms without changing. Nav-block links do not move any article's fingerprint. Report: enterprise model/competitors/semrush-traffic-content-2026-12-24.md.",
    "metric": "Search Console: impressions and clicks for the 20 new pages and their primary queries (pages.json), and indexing of the 17 term pages, at 14 and 30 days after publishing.",
