@@ -20,8 +20,17 @@ import "./buyer.css";
 // Single canonical GA4 property (owner-confirmed 2026-08-21). The old
 // duplicate G-MBYGPSVJ1Z was double-counting every visit.
 const GA_IDS = ["G-6EMP9HSR2F"] as const;
-// GTM-MKZWLS7J contained only the same GA4 config (verified 2026-09-19).
-// Use the direct GA4 loader below once, avoiding a redundant container.
+// A GTM container is used only when NEXT_PUBLIC_GTM_ID is set, and it then
+// REPLACES the direct GA4 loader rather than joining it — see the mutual
+// exclusion in DeferredAnalytics. Unset, nothing changes and GA4 loads
+// directly as before.
+//
+// History: GTM-MKZWLS7J was removed on 2026-09-19 because it held only a
+// second copy of this same GA4 config, so it cost a container download and
+// measured nothing extra. A container earns its place once it fans one event
+// out to more than one destination — GA4 plus a Google Ads conversion — which
+// is what NEXT_PUBLIC_GTM_ID now switches on.
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 // Keep preview/local QA out of production acquisition and lead metrics.
 const ANALYTICS_ENABLED =
   process.env.VERCEL_ENV === "production" ||
@@ -123,7 +132,7 @@ export default function RootLayout({
           <MobileActions />
         </>
         {ANALYTICS_ENABLED && (
-          <DeferredAnalytics gaIds={GA_IDS} clarityId={CLARITY_ID} />
+          <DeferredAnalytics gaIds={GA_IDS} clarityId={CLARITY_ID} gtmId={GTM_ID} />
         )}
         {ANALYTICS_ENABLED && (
           <noscript
