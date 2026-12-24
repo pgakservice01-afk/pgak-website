@@ -877,7 +877,7 @@ export const GLOSSARY: GlossaryTerm[] = [
           a: "The supervisor and the workers who do the task, with help from the safety team. The people who do the job know where it goes wrong, so they should help write it.",
         },
       ],
-      related: ["hira", "permit-to-work", "line-of-fire", "hierarchy-of-controls"],
+      related: ["hira", "permit-to-work", "line-of-fire", "toolbox-talk"],
     },
   },
   {
@@ -1340,6 +1340,30 @@ export const GLOSSARY: GlossaryTerm[] = [
       ],
       related: ["forklift-proximity-alert", "line-of-fire", "mewp", "near-miss"],
     },
+  },
+  {
+    slug: "toolbox-talk",
+    term: "Toolbox talk",
+    category: "Workplace safety",
+    definition:
+      "A toolbox talk is a short, informal safety talk given to a work team at the start of a shift or before a job, usually lasting a few minutes and covering one hazard or rule that matters for the work that day.",
+    href: "/insights/toolbox-talk-topics-plant-warehouse-safety",
+  },
+  {
+    slug: "leading-and-lagging-indicators",
+    term: "Leading and lagging indicators",
+    category: "Workplace safety",
+    definition:
+      "Lagging indicators count harm after it has happened, such as lost time injuries. Leading indicators measure the preventive work that comes before harm, such as near misses reported, inspections completed and corrective actions closed on time.",
+    href: "/insights/leading-lagging-safety-indicators-plants",
+  },
+  {
+    slug: "hazard",
+    term: "Hazard (types of hazards)",
+    category: "Workplace safety",
+    definition:
+      "A hazard is anything that can cause harm, such as a moving vehicle, a chemical, electricity or noise. Workplace hazards are usually grouped as physical, mechanical, electrical, chemical, fire, biological, ergonomic and psychosocial.",
+    href: "/insights/types-of-hazards-factory-warehouse",
   },
   {
     slug: "ppe-detection",

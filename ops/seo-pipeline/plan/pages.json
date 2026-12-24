@@ -1,6 +1,6 @@
 {
  "source": "Search Console 1 Sep-29 Nov 2026; Keyword Planner India/English pulled 30 Nov 2026 (volume ranges, top-of-page bid high; no KD source)",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "pages": [
   {
    "page": "/",
@@ -3067,8 +3067,8 @@
     "difference between hazard and risk",
     "hazards in warehouse"
    ],
-   "status": "Proposed",
-   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; owner approved publishing on 25 Dec 2026 (24 Dec quota already used). Query reserved: the pipeline must not write a competing post. ",
+   "status": "Done",
+   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; published 25 Dec 2026 (owner, 24 Dec: 'Glossary now, posts tomorrow'), using that day's three-post quota. ",
    "impressions_90d": 0,
    "clicks_90d": 0
   },
@@ -3081,8 +3081,8 @@
     "leading indicators in safety",
     "lagging indicators safety"
    ],
-   "status": "Proposed",
-   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; owner approved publishing on 25 Dec 2026 (24 Dec quota already used). Query reserved: the pipeline must not write a competing post. ",
+   "status": "Done",
+   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; published 25 Dec 2026 (owner, 24 Dec: 'Glossary now, posts tomorrow'), using that day's three-post quota. ",
    "impressions_90d": 0,
    "clicks_90d": 0
   },
@@ -3095,8 +3095,8 @@
     "toolbox talk",
     "what is a toolbox talk"
    ],
-   "status": "Proposed",
-   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; owner approved publishing on 25 Dec 2026 (24 Dec quota already used). Query reserved: the pipeline must not write a competing post. check_post WARN 0.36 against physical-security-audit-checklist-plant-warehouse, only from shared 'plant and warehouse' words; intent differs (safety briefing topics vs security audit).",
+   "status": "Done",
+   "note": "Semrush traffic batch, written 24 Dec 2026 on branch semrush-traffic-content; published 25 Dec 2026 (owner, 24 Dec: 'Glossary now, posts tomorrow'), using that day's three-post quota. check_post WARN 0.36 against physical-security-audit-checklist-plant-warehouse, only from shared 'plant and warehouse' words; intent differs (safety briefing topics vs security audit).",
    "impressions_90d": 0,
    "clicks_90d": 0
   }
