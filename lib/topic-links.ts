@@ -1,6 +1,7 @@
 import { CALCULATORS } from "@/lib/calc/registry";
 import { EXPLORER_FEATURES } from "@/lib/feature-explorer";
 import { getSolution } from "@/lib/solutions";
+import { getTerm } from "@/lib/glossary";
 
 /**
  * "Tools and guides on this topic": up to three links from an article or a
@@ -62,15 +63,39 @@ const TARGETS: Target[] = [
   { href: "/desk-tracking", keywords: ["desk", "hot desk", "office occupancy", "workspace utilisation", "office"] },
   { href: "/anpr-number-plate-recognition", keywords: ["anpr", "number plate", "number-plate", "vehicle entry", "gate log"] },
   { href: "/ppe-kit-detection", keywords: ["ppe", "helmet", "hard hat", "safety vest", "hi-vis", "gloves"] },
+
+  // Glossary term pages (24 Dec 2026). Most were linked only from the glossary
+  // hub; safety, dispatch and quality articles are the pages that use these
+  // words, so they carry the link. Labels come from lib/glossary.ts.
+  { href: "/glossary/hira", keywords: ["hira", "risk assessment", "hazard identification", "hazards"] },
+  { href: "/glossary/hierarchy-of-controls", keywords: ["hierarchy of controls", "engineering controls", "hazards"] },
+  { href: "/glossary/job-safety-analysis-jsa", keywords: ["job safety analysis", "jsa", "jha", "method statement"] },
+  { href: "/glossary/confined-space", keywords: ["confined space"] },
+  { href: "/glossary/work-at-height", keywords: ["work at height", "working at height", "fall from height", "scaffold"] },
+  { href: "/glossary/personal-protective-equipment-ppe", keywords: ["ppe", "safety helmet", "hard hat", "safety vest", "safety shoes"] },
+  { href: "/glossary/safety-helmet-colour-code", keywords: ["helmet colour", "helmet color", "hard hat colour", "hard hat color"] },
+  { href: "/glossary/ehs-hse", keywords: ["ehs", "hse", "safety officer", "safety team", "safety manager"] },
+  { href: "/glossary/unsafe-act-unsafe-condition", keywords: ["unsafe act", "unsafe condition", "unsafe behaviour", "unsafe behavior"] },
+  { href: "/glossary/behaviour-based-safety-bbs", keywords: ["behaviour based safety", "behavior based safety", "safety observation"] },
+  { href: "/glossary/material-handling-equipment-mhe", keywords: ["material handling", "forklift", "pallet truck", "reach truck", "stacker"] },
+  { href: "/glossary/pilferage", keywords: ["pilferage", "stock loss", "inventory loss"] },
+  { href: "/glossary/otif-on-time-in-full", keywords: ["otif", "on-time delivery", "dispatch", "loading bay"] },
+  { href: "/glossary/aql-acceptable-quality-limit", keywords: ["aql", "defect", "quality inspection", "sampling"] },
+  { href: "/glossary/footfall", keywords: ["footfall"] },
+  { href: "/glossary/ptz-camera", keywords: ["ptz"] },
 ];
 
-export type TopicLink = { href: string; label: string; kind: "Calculator" | "Feature guide" | "Solution" | "Worksheet" };
+export type TopicLink = { href: string; label: string; kind: "Calculator" | "Feature guide" | "Solution" | "Worksheet" | "Glossary" };
 
 function describe(href: string, label?: string): TopicLink | null {
   if (label) return { href, label, kind: "Worksheet" };
   if (href.startsWith("/calculators/")) {
     const c = CALCULATORS.find((x) => x.path === href && x.status === "live");
     return c ? { href, label: c.title, kind: "Calculator" } : null;
+  }
+  if (href.startsWith("/glossary/")) {
+    const t = getTerm(href.slice("/glossary/".length));
+    return t?.page ? { href, label: t.term, kind: "Glossary" } : null;
   }
   if (href.startsWith("/features/guides/")) {
     const f = EXPLORER_FEATURES.find((x) => `/features/guides/${x.slug}` === href);

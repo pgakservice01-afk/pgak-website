@@ -7,6 +7,7 @@ import { CASE_STUDIES } from "@/lib/caseStudies";
 import { BUSINESS, SITE_URL } from "@/lib/seo";
 import { ELV_PAGES } from "@/lib/elv";
 import { ENT_PAGES } from "@/lib/enterprise";
+import { GLOSSARY_PAGES, glossaryPath } from "@/lib/glossary";
 
 const ELV_LINKS = Object.values(ELV_PAGES);
 
@@ -125,6 +126,17 @@ ${ELV_LINKS.map((p) => link(p.path, p.breadcrumb, p.description)).join("\n")}`);
 How each analytic works, and where it stops working — every capability page states its own limits.
 
 ${CAPABILITIES.map((c) => link(`/features/${c.slug}`, c.navLabel, c.summary)).join("\n")}`);
+
+  // Glossary (24 Dec 2026): plain definitions of safety, security and
+  // operations terms, generated from lib/glossary.ts like the sitemap is, so a
+  // new term page is listed here the day it ships.
+  sections.push(`## Glossary
+
+Plain definitions of the workplace safety, video analytics and operations terms buyers search for. Each term page says where cameras help and where they do not.
+
+${link("/glossary", "Glossary", "All terms, grouped by workplace safety, video analytics and security, and operations and quality.")}
+${link("/what-is-ai-video-analytics", "What is AI video analytics?", "How AI video analytics on existing CCTV works, and its limits.")}
+${GLOSSARY_PAGES.map((t) => link(glossaryPath(t.slug), t.term, t.definition)).join("\n")}`);
 
   // `path` is optional on the record and only set for live tools; the filter
   // keeps TypeScript honest rather than asserting it away.
