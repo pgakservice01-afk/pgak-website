@@ -59,6 +59,8 @@ Decide what the camera must show.
 - **A vehicle number plate:** check the camera and recognition system's supported installation angles, distance, lighting and vehicle speed. Review representative recorded plates at the required point. See [when number-plate recognition works](/insights/anpr-number-plate-recognition-when-it-works).
 - **A room or warehouse overview:** higher positions cover more floor, with less detail per person. See [how many cameras a warehouse needs](/insights/how-many-cameras-does-a-warehouse-need).
 
+![Checklist: Mount for the task, not for a rule of thumb. A face at a door or gate; A vehicle number plate; A room or warehouse overview](/insights/figures/cctv-camera-mounting-height-guide-1.webp)
+
 Write the task down first, then choose the height that supports it.
 
 ## Other things that limit the choice
@@ -68,6 +70,8 @@ Write the task down first, then choose the height that supports it.
 - **Obstructions:** signs, trees, shelving and door swing can block a view that looked fine on paper.
 - **Weather and dust:** in monsoon, protect cables and housings. See [CCTV monsoon failures](/insights/cctv-monsoon-failures).
 - **Maintenance access:** plan safe access for cleaning and adjustment, with a named maintenance responsibility.
+
+![Checklist: Other things that limit the choice. Ceiling height; Lighting; Obstructions; Weather and dust; Maintenance access](/insights/figures/cctv-camera-mounting-height-guide-2.webp)
 
 ## Test before you drill
 

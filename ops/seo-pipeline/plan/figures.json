@@ -1,147 +1,148 @@
 {
-  "note": "Owner, 18 Dec 2026 (\"Do all three\"): add in-article figures to the 20 posts with the most Google impressions (28 days to 16 Dec 2026) whose text has a list or table that can be drawn, a few a day. Only figure lines and figure files change; the text and dates stay as they are. RUNBOOK step 8b.",
-  "per_day": 3,
-  "posts": [
-    {
-      "slug": "cctv-camera-electricity-consumption-per-month",
-      "impressions": 620,
-      "status": "done",
-      "date": "2026-12-18",
-      "figures": 2
-    },
-    {
-      "slug": "cctv-footage-retention-period-india",
-      "impressions": 282,
-      "status": "done",
-      "date": "2026-12-18",
-      "figures": 2
-    },
-    {
-      "slug": "can-hotel-give-cctv-footage-india",
-      "impressions": 230,
-      "status": "done",
-      "date": "2026-12-18",
-      "figures": 1
-    },
-    {
-      "slug": "aadhaar-based-attendance-and-aebas-explained",
-      "impressions": 182,
-      "status": "done",
-      "date": "2026-12-19",
-      "figures": 1
-    },
-    {
-      "slug": "attendance-records-law-india",
-      "impressions": 131,
-      "status": "done",
-      "date": "2026-12-19",
-      "figures": 1
-    },
-    {
-      "slug": "how-to-take-cctv-footage-backup",
-      "impressions": 121,
-      "status": "done",
-      "date": "2026-12-19",
-      "figures": 2
-    },
-    {
-      "slug": "cctv-storage-how-many-days",
-      "impressions": 104,
-      "status": "done",
-      "date": "2026-12-21",
-      "figures": 1
-    },
-    {
-      "slug": "cctv-camera-without-dvr",
-      "impressions": 98,
-      "status": "done",
-      "date": "2026-12-21",
-      "figures": 2
-    },
-    {
-      "slug": "cctv-signage-requirements-india",
-      "impressions": 91,
-      "status": "done",
-      "date": "2026-12-21",
-      "figures": 1
-    },
-    {
-      "slug": "cctv-rack-size-nvr-switch-ups",
-      "impressions": 70,
-      "status": "done",
-      "date": "2026-12-22",
-      "figures": 2
-    },
-    {
-      "slug": "can-cctv-camera-see-in-the-dark",
-      "impressions": 61,
-      "status": "done",
-      "date": "2026-12-22",
-      "figures": 2
-    },
-    {
-      "slug": "how-much-area-does-a-cctv-camera-cover",
-      "impressions": 58,
-      "status": "done",
-      "note": "22 Dec: drawn figure 1 had a broken text fragment (item 'Mounting height' text started with a comma); needs a rewritten list before retry",
-      "date": "2026-12-23",
-      "figures": 2
-    },
-    {
-      "slug": "cctv-camera-layout-plan-drawing",
-      "impressions": 57,
-      "status": "done",
-      "date": "2026-12-23",
-      "figures": 2
-    },
-    {
-      "slug": "cctv-camera-for-shop-without-wifi",
-      "impressions": 47,
-      "status": "done",
-      "date": "2026-12-23",
-      "figures": 2
-    },
-    {
-      "slug": "ppe-vest-detection-existing-cctv",
-      "impressions": 47,
-      "status": "pending",
-      "date": null,
-      "figures": 0
-    },
-    {
-      "slug": "employee-refuses-biometric-consent",
-      "impressions": 46,
-      "status": "pending",
-      "date": null,
-      "figures": 0
-    },
-    {
-      "slug": "cctv-camera-mounting-height-guide",
-      "impressions": 45,
-      "status": "pending",
-      "date": null,
-      "figures": 0
-    },
-    {
-      "slug": "digital-attendance-vs-time-attendance-system",
-      "impressions": 41,
-      "status": "pending",
-      "date": null,
-      "figures": 0
-    },
-    {
-      "slug": "2mp-vs-5mp-cctv-camera",
-      "impressions": 37,
-      "status": "pending",
-      "date": null,
-      "figures": 0
-    },
-    {
-      "slug": "cctv-camera-for-clinic-placement-privacy",
-      "impressions": 37,
-      "status": "pending",
-      "date": null,
-      "figures": 0
-    }
-  ]
+ "note": "Owner, 18 Dec 2026 (\"Do all three\"): add in-article figures to the 20 posts with the most Google impressions (28 days to 16 Dec 2026) whose text has a list or table that can be drawn, a few a day. Only figure lines and figure files change; the text and dates stay as they are. RUNBOOK step 8b.",
+ "per_day": 3,
+ "posts": [
+  {
+   "slug": "cctv-camera-electricity-consumption-per-month",
+   "impressions": 620,
+   "status": "done",
+   "date": "2026-12-18",
+   "figures": 2
+  },
+  {
+   "slug": "cctv-footage-retention-period-india",
+   "impressions": 282,
+   "status": "done",
+   "date": "2026-12-18",
+   "figures": 2
+  },
+  {
+   "slug": "can-hotel-give-cctv-footage-india",
+   "impressions": 230,
+   "status": "done",
+   "date": "2026-12-18",
+   "figures": 1
+  },
+  {
+   "slug": "aadhaar-based-attendance-and-aebas-explained",
+   "impressions": 182,
+   "status": "done",
+   "date": "2026-12-19",
+   "figures": 1
+  },
+  {
+   "slug": "attendance-records-law-india",
+   "impressions": 131,
+   "status": "done",
+   "date": "2026-12-19",
+   "figures": 1
+  },
+  {
+   "slug": "how-to-take-cctv-footage-backup",
+   "impressions": 121,
+   "status": "done",
+   "date": "2026-12-19",
+   "figures": 2
+  },
+  {
+   "slug": "cctv-storage-how-many-days",
+   "impressions": 104,
+   "status": "done",
+   "date": "2026-12-21",
+   "figures": 1
+  },
+  {
+   "slug": "cctv-camera-without-dvr",
+   "impressions": 98,
+   "status": "done",
+   "date": "2026-12-21",
+   "figures": 2
+  },
+  {
+   "slug": "cctv-signage-requirements-india",
+   "impressions": 91,
+   "status": "done",
+   "date": "2026-12-21",
+   "figures": 1
+  },
+  {
+   "slug": "cctv-rack-size-nvr-switch-ups",
+   "impressions": 70,
+   "status": "done",
+   "date": "2026-12-22",
+   "figures": 2
+  },
+  {
+   "slug": "can-cctv-camera-see-in-the-dark",
+   "impressions": 61,
+   "status": "done",
+   "date": "2026-12-22",
+   "figures": 2
+  },
+  {
+   "slug": "how-much-area-does-a-cctv-camera-cover",
+   "impressions": 58,
+   "status": "done",
+   "note": "22 Dec: drawn figure 1 had a broken text fragment (item 'Mounting height' text started with a comma); needs a rewritten list before retry",
+   "date": "2026-12-23",
+   "figures": 2
+  },
+  {
+   "slug": "cctv-camera-layout-plan-drawing",
+   "impressions": 57,
+   "status": "done",
+   "date": "2026-12-23",
+   "figures": 2
+  },
+  {
+   "slug": "cctv-camera-for-shop-without-wifi",
+   "impressions": 47,
+   "status": "done",
+   "date": "2026-12-23",
+   "figures": 2
+  },
+  {
+   "slug": "ppe-vest-detection-existing-cctv",
+   "impressions": 47,
+   "status": "done",
+   "date": "2026-12-24",
+   "figures": 2
+  },
+  {
+   "slug": "employee-refuses-biometric-consent",
+   "impressions": 46,
+   "status": "pending",
+   "date": "2026-12-24",
+   "figures": 1,
+   "note": "24 Dec: figure had a stray comma in a bullet; redo later"
+  },
+  {
+   "slug": "cctv-camera-mounting-height-guide",
+   "impressions": 45,
+   "status": "done",
+   "date": "2026-12-24",
+   "figures": 2
+  },
+  {
+   "slug": "digital-attendance-vs-time-attendance-system",
+   "impressions": 41,
+   "status": "pending",
+   "date": null,
+   "figures": 0
+  },
+  {
+   "slug": "2mp-vs-5mp-cctv-camera",
+   "impressions": 37,
+   "status": "pending",
+   "date": null,
+   "figures": 0
+  },
+  {
+   "slug": "cctv-camera-for-clinic-placement-privacy",
+   "impressions": 37,
+   "status": "pending",
+   "date": null,
+   "figures": 0
+  }
+ ]
 }

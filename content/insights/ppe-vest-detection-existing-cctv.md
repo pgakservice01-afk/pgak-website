@@ -43,6 +43,8 @@ Image quality, equipment appearance, application support and configuration can a
 - **What is behind the person?** A bright sky or open gate behind a walking person can turn them into a dark shape.
 - **How many people overlap?** At shift change, workers walk in a group and cover each other.
 
+![Checklist: What the camera view must give you. Can you see the upper body clearly?; Does the angle show the equipment being checked?; What is behind the person?; How many people overlap?](/insights/figures/ppe-vest-detection-existing-cctv-1.webp)
+
 You can estimate how far a camera can see useful detail with the [resolution and distance guide](/insights/camera-resolution-vs-distance). It is a good first filter before you test anything.
 
 ## Where vest detection struggles
@@ -67,6 +69,8 @@ Keep the test small and written down.
 4. **Create an independent reference.** Have an authorized reviewer mark the eligible passages or events, visible vest status and cases that cannot be judged. Record unavailable video separately. Do not infer a missing vest from an obscured upper body.
 5. **Compare events and alerts.** Match outputs to the independent reference, keeping correct observations, wrong alerts, missed eligible events and unresolved cases separate. Check event delivery and acknowledgement as well as the detection result.
 6. **Set acceptance and review rules before testing.** Agree how results will be judged, who reviews unresolved events, what happens when the system or camera is unavailable and who accepts the configuration. Analytics does not replace protective equipment, supervision or other safety controls.
+
+![Step-by-step diagram: How to test a vest check on your site. 1. Pick one place 2. Write the rule 3. Agree a representative sample 4. Create an independent reference 5. Compare events and alerts 6. Set acceptance and review rules before testing](/insights/figures/ppe-vest-detection-existing-cctv-2.webp)
 
 The [evaluation method](/resources/evaluation-method) page describes how PGAK approaches testing in general. For safety rules, never treat a clean test day as proof that every future day will be the same.
 
