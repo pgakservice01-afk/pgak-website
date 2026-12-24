@@ -1,10 +1,10 @@
 ---
-title: "CCTV camera electricity consumption per month: a simple sum"
-metaTitle: "CCTV Camera Electricity Consumption Per Month"
-date: "2026-12-05"
+title: "CCTV camera electricity consumption and cost per month"
+metaTitle: "CCTV Electricity Per Month: Units and Cost"
+date: "2026-12-24"
 category: "Buying Guide"
-excerpt: "How many units does CCTV use a month? A simple watts-to-kWh sum, a table for small to large systems, and how to distinguish equipment ratings from measured energy use."
-metaDescription: "CCTV camera electricity consumption per month: the watts-to-units sum, a table for 45 to 150 watt systems, and how to check measured energy use."
+excerpt: "Estimate monthly CCTV electricity units and the variable energy cost, compare an existing system with added cameras, and check the estimate against a meter."
+metaDescription: "Calculate monthly CCTV electricity use in kWh and rupees with a worked example. Check the tariff, system boundary and incremental cost before quoting."
 readTime: 4
 image: "/insights/covers/cctv-camera-electricity-consumption-per-month.webp"
 imageCaption: "Illustrative image; not a customer site."
@@ -12,7 +12,7 @@ faqs:
   - q: "How many units of electricity does a CCTV system use a month?"
     a: "Multiply average whole-system input watts by the operating hours, then divide by 1,000. A constant 60-watt draw for 24 hours over 30 days uses about 43 units. Datasheet typical and maximum figures describe specified conditions; labels or adapter output ratings do not establish actual whole-system consumption."
   - q: "Do CCTV cameras use a lot of electricity?"
-    a: "A small system usually draws far less than a room air conditioner, but it runs all day. Because it never switches off, the monthly units add up, so it is worth adding the recorder and switch to the sum, not only the cameras."
+    a: "For a continuously powered system, include the recorder and network equipment as well as the cameras. Actual energy depends on the measured load and operating hours."
   - q: "How do I find the wattage of a CCTV camera?"
     a: "Read the exact model datasheet and distinguish typical consumption, maximum consumption and supply capacity. A measured loaded PoE switch input includes the cameras it powers and supply losses; do not add those cameras again. A switch base-consumption figure or PoE output budget is not the same measurement."
   - q: "Does night mode or infrared use more power?"
@@ -56,6 +56,8 @@ Count everything that stays powered.
 
 ![Checklist: What goes into the total. Cameras; Recorder; Switch or PoE injectors; Router and modem; Monitor](/insights/figures/cctv-camera-electricity-consumption-per-month-1.webp)
 
+![Checklist: What goes into the total. Cameras; Recorder; Switch or PoE injectors; Router and modem; Monitor](/insights/figures/cctv-camera-electricity-consumption-per-month-1.webp)
+
 Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-budget) explains why PoE power is counted once, at the switch.
 
 ## Three common mistakes
@@ -63,6 +65,8 @@ Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-b
 1. **Mixing measurement boundaries.** Do not add camera watts to a measured loaded PoE switch input that already includes them. A component estimate using only switch overhead must also allow for the connected loads and applicable losses.
 2. **Treating a rating as measured use.** Typical and maximum values depend on the model and stated test conditions. Identify which figure you used, include the rest of the system, and label the result as an estimate.
 3. **Forgetting the disk.** Recorder wattage rises with more drives.
+
+![Step-by-step diagram: Three common mistakes. 1. Mixing measurement boundaries 2. Treating a rating as measured use 3. Forgetting the disk](/insights/figures/cctv-camera-electricity-consumption-per-month-2.webp)
 
 ![Step-by-step diagram: Three common mistakes. 1. Mixing measurement boundaries 2. Treating a rating as measured use 3. Forgetting the disk](/insights/figures/cctv-camera-electricity-consumption-per-month-2.webp)
 
@@ -74,9 +78,25 @@ An appropriately rated energy meter on an authorised plug-in supply measures onl
 
 Say a shop has four cameras at 6 watts each, a recorder at 20 watts, a switch at 10 watts and a router at 8 watts. These figures are assumptions, not product ratings: the 10-watt switch figure represents its own consumption excluding the cameras. The example omits any additional cable or supply losses; measure total input for an actual installation. The total is 24 + 20 + 10 + 8 = 62 watts. Over 720 hours that is 62 x 720 / 1,000, about 44.6 units a month. Multiply by your rate to see the cost. If you add two more cameras, add their watts to the total and run the sum again. The same method works for a ten-camera office or a large warehouse. Only the watts change.
 
+## Estimate the added energy cost
+
+Use the variable energy rate from the applicable bill for a first estimate. The [Bureau of Energy Efficiency explanation of electrical units and billing](https://beeindia.gov.in/sites/default/files/1Ch2.pdf) distinguishes energy use in kWh from demand charges. Your bill may also include fixed charges, taxes or time-dependent rates. Check the actual tariff and ask the billing team which charges change when the load changes.
+
+For illustration, assume a measured average system input of 62 W, continuous operation for 30 days and a flat energy rate of ₹8 per kWh. The rate is an example, not a tariff quote.
+
+| Scenario | Monthly energy | Variable energy cost |
+| --- | --- | --- |
+| Existing 62 W system | 62 × 720 ÷ 1,000 = 44.64 kWh | 44.64 × ₹8 = ₹357.12 |
+| Add 12 W of whole-system input | 12 × 720 ÷ 1,000 = 8.64 kWh | 8.64 × ₹8 = ₹69.12 |
+| Combined 74 W system | 74 × 720 ÷ 1,000 = 53.28 kWh | 53.28 × ₹8 = ₹426.24 |
+
+The increase in this example is ₹69.12 in variable energy cost. Check whether the extra 12 W includes the switch and supply losses before using it. If the tariff varies by time, calculate the kWh in each tariff window and apply that window's rate. These estimates do not determine a change in the total bill or the required backup capacity.
+
+Use the [electricity cost calculator](/calculators/electricity-cost) for a flat-rate estimate. Compare like periods and the same measurement boundary when checking a quote against a meter.
+
 ## When power cuts matter more than cost
 
-For most small sites the units are a small part of the cost of owning CCTV. A power cut is the bigger risk, because the recorder stops writing. Our [CCTV power backup checklist](/insights/cctv-power-backup-checklist) shows how to size a UPS for the recorder, switch and router.
+Energy cost does not establish whether recording will continue during a power cut. Check which equipment is backed up and test the required recording path. Our [CCTV power backup checklist](/insights/cctv-power-backup-checklist) shows how to size a UPS for the recorder, switch and router.
 
 ## Frequently asked questions
 
@@ -86,7 +106,7 @@ Multiply average whole-system input watts by the operating hours, then divide by
 
 ### Do CCTV cameras use a lot of electricity?
 
-A small system usually draws far less than a room air conditioner, but it runs all day. Because it never switches off, the monthly units add up, so it is worth adding the recorder and switch to the sum, not only the cameras.
+For a continuously powered system, include the recorder and network equipment as well as the cameras. Actual energy depends on the measured load and operating hours.
 
 ### How do I find the wattage of a CCTV camera?
 
@@ -96,4 +116,6 @@ Read the exact model datasheet and distinguish typical consumption, maximum cons
 
 Infrared, heaters and other enabled features can change consumption. Check the conditions behind the exact model's typical and maximum figures; camera-only values can exclude cable and supply losses. Measure energy at the relevant supply over representative day and night operation to estimate actual use.
 
-[Ask for a free feasibility check](#dealer).
+[Request a site assessment](/free-audit) to discuss the equipment, measured load and recording requirements.
+
+[Partner enquiries](/partner-program) for installation and support coordination.
