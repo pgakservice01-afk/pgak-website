@@ -1063,5 +1063,173 @@
    "store"
   ],
   "scene": "The back stock room of a retail chain store with tall metal shelves of sealed cartons, a narrow aisle and a dome camera on the ceiling."
+ },
+ {
+  "id": "hospital-pharmacy-store-shelves",
+  "tags": [
+   "hospital",
+   "pharmacy",
+   "medicine store",
+   "shelves",
+   "ceiling camera",
+   "healthcare"
+  ],
+  "scene": "A hospital's internal pharmacy store room in India with tall steel shelves of boxed medicines and a small ceiling dome camera in one corner, cool even lighting, no people."
+ },
+ {
+  "id": "hospital-main-entrance-ambulance-bay",
+  "tags": [
+   "hospital",
+   "entrance",
+   "ambulance bay",
+   "canopy",
+   "night",
+   "healthcare"
+  ],
+  "scene": "The covered ambulance bay outside an Indian multi-speciality hospital at night, an empty stretcher by the sliding doors and a bullet camera on the canopy column."
+ },
+ {
+  "id": "warehouse-high-bay-camera-pole",
+  "tags": [
+   "warehouse",
+   "high bay",
+   "camera",
+   "racking",
+   "coverage",
+   "elv"
+  ],
+  "scene": "Looking up a high-bay warehouse aisle in India with a camera mounted on a steel column near the roof trusses, pallets stacked on both sides, daylight from roof sheets."
+ },
+ {
+  "id": "plant-yard-camera-mast",
+  "tags": [
+   "plant",
+   "yard",
+   "camera mast",
+   "perimeter",
+   "elv",
+   "floodlight"
+  ],
+  "scene": "A tall steel camera mast with two cameras and a floodlight in the open yard of an Indian manufacturing plant at dusk, stacked raw material in the background."
+ },
+ {
+  "id": "saudi-project-site-cabinet",
+  "tags": [
+   "gulf",
+   "saudi",
+   "construction site",
+   "low current",
+   "cabinet",
+   "elv"
+  ],
+  "scene": "A grey outdoor ELV cabinet on a desert-coloured construction site in Saudi Arabia with conduit stubs at its base and unfinished concrete buildings behind, harsh afternoon sun."
+ },
+ {
+  "id": "elv-room-racks-cooling",
+  "tags": [
+   "elv room",
+   "racks",
+   "cooling",
+   "ups",
+   "building",
+   "data"
+  ],
+  "scene": "A small ELV room in a commercial building with two closed racks, a split air conditioner on the wall and a floor-standing UPS, clean tiled floor, no people."
+ },
+ {
+  "id": "drawing-review-desk-marked-plans",
+  "tags": [
+   "drawings",
+   "plans",
+   "review",
+   "desk",
+   "consultant",
+   "elv"
+  ],
+  "scene": "Rolled and open building plan sheets on a desk with coloured pencils, a scale ruler and a laptop closed beside them, viewed from above, plan lines too small to read."
+ },
+ {
+  "id": "wifi-access-point-warehouse-ceiling",
+  "tags": [
+   "wifi",
+   "access point",
+   "warehouse",
+   "ceiling",
+   "survey",
+   "network"
+  ],
+  "scene": "A white wireless access point fixed under the metal roof of an Indian warehouse with cable tray running past it, stock shelves blurred below."
+ },
+ {
+  "id": "onvif-camera-test-bench",
+  "tags": [
+   "ip camera",
+   "test bench",
+   "laptop",
+   "network",
+   "integration",
+   "onvif"
+  ],
+  "scene": "Three different IP cameras lined up on a workbench connected by patch cables to a small PoE switch, a closed laptop beside them, plain workshop wall."
+ },
+ {
+  "id": "pharma-plant-packing-line",
+  "tags": [
+   "pharma",
+   "packing line",
+   "factory",
+   "conveyor",
+   "manufacturing",
+   "safety"
+  ],
+  "scene": "A pharmaceutical blister-packing line in an Indian plant with stainless machinery and a ceiling camera above, operators absent, bright clean-room lighting."
+ },
+ {
+  "id": "logistics-dock-doors-row",
+  "tags": [
+   "logistics",
+   "dock doors",
+   "warehouse",
+   "trucks",
+   "exterior",
+   "multi-site"
+  ],
+  "scene": "A row of closed roll-up dock doors on a large Indian logistics warehouse in early morning, one truck reversed to a bay, cameras on the wall above each door."
+ },
+ {
+  "id": "it-park-campus-walkway-evening",
+  "tags": [
+   "it park",
+   "campus",
+   "walkway",
+   "evening",
+   "lamp posts",
+   "security"
+  ],
+  "scene": "A landscaped walkway between glass office blocks in an Indian IT park at evening, lamp posts with small cameras, nobody on the path."
+ },
+ {
+  "id": "factory-canteen-hall-empty",
+  "tags": [
+   "factory",
+   "canteen",
+   "hall",
+   "tables",
+   "ceiling camera",
+   "plant"
+  ],
+  "scene": "An empty factory canteen hall in India with long steel tables and benches, ceiling fans and a dome camera on a beam, afternoon light through windows."
+ },
+ {
+  "id": "cold-store-ammonia-plant-room",
+  "tags": [
+   "cold storage",
+   "plant room",
+   "compressors",
+   "pipes",
+   "safety",
+   "industrial"
+  ],
+  "scene": "The compressor plant room of an Indian cold storage with insulated pipes, gauges and a caged camera on the wall, dim industrial lighting."
  }
 ]
