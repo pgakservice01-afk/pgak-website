@@ -274,7 +274,7 @@
    "id": "C-2026-12-25-semrush-safety-posts",
    "source": "session",
    "date": "2026-12-25",
-   "sha": "pending",
+   "sha": "e1631a3",
    "pages": "/insights/types-of-hazards-factory-warehouse, /insights/leading-lagging-safety-indicators-plants, /insights/toolbox-talk-topics-plant-warehouse-safety (new); glossary terms toolbox-talk, leading-and-lagging-indicators and hazard added to the /glossary hub, linking to them",
    "change": "Second half of the Semrush traffic batch (see C-2026-12-24-semrush-glossary). Owner, 24 Dec 2026: 'Glossary now, posts tomorrow'. Three posts on question terms (types of hazards 4,400/mo, leading and lagging indicators 1,000/mo, toolbox talk topics 1,000/mo, Semrush India); they take the 25 Dec three-post quota, so the pipeline publishes none that day. check_post PASS on 25 Dec.",
    "metric": "Search Console: impressions, clicks and position for each post's primary query (pages.json) at 14 and 30 days.",
