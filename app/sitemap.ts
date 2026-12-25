@@ -46,6 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/resources/evaluation-method` },
     { url: `${SITE_URL}/resources/scope-worksheet` },
     { url: `${SITE_URL}/resources/storage-bandwidth` },
+    { url: `${SITE_URL}/resources/warehouse-safety-checklist` },
 
     { url: `${SITE_URL}/solutions` },
     { url: `${SITE_URL}/industries` },

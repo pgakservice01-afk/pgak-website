@@ -13,6 +13,11 @@
  * pilferage, OTIF and AQL. Volumes are in the owner's report
  * (enterprise model/competitors/semrush-traffic-content-2026-12-24.md).
  *
+ * Batch 3 (25 Dec 2026) comes from the Semrush US keyword gap against
+ * protex.ai, voxelai.com and intenseye.com: muster point, hi-vis, intelligent
+ * video analytics, and TRIR and DART rate, which link to the new incident-rate
+ * calculator (enterprise model/competitors/semrush-us-gap-2026-12-25.md).
+ *
  * Two kinds of entry:
  *  - `page`: the term has its own page at /glossary/<slug>.
  *  - `href`: the site already explains the term elsewhere, so the glossary
@@ -1341,6 +1346,179 @@ export const GLOSSARY: GlossaryTerm[] = [
       related: ["forklift-proximity-alert", "line-of-fire", "mewp", "near-miss"],
     },
   },
+  // Batch 3 (25 Dec 2026), from the Semrush US keyword gap against protex.ai,
+  // voxelai.com and intenseye.com, checked against Google India and the UK.
+  {
+    slug: "muster-point-assembly-point",
+    term: "Muster point (assembly point)",
+    category: "Workplace safety",
+    definition:
+      "A muster point, also called an assembly point, is a marked safe place where people gather after leaving a building or site in an emergency, so that wardens can count them and find out quickly who is missing.",
+    page: {
+      metaTitle: "Muster Point (Assembly Point): Meaning and Headcount | Ai Alerto",
+      metaDescription:
+        "A muster point, or assembly point, is where people gather after an evacuation to be counted. Where to put one, its sign, the headcount and what drills show.",
+      keywords: ["muster point", "assembly point", "what is a muster point", "emergency assembly point", "fire assembly point", "muster point meaning"],
+      sections: [
+        {
+          heading: "Muster point or assembly point: one place, two names",
+          paragraphs: [
+            "Both names mean the same thing. Muster point is common on industrial, chemical and offshore sites; assembly point, or fire assembly point, is the usual wording on signs in offices and factories. A large site often has several, each serving one part of the building or one area of the yard.",
+          ],
+        },
+        {
+          heading: "Where a muster point should be",
+          list: [
+            "Far enough from the building to be clear of smoke, heat and falling glass",
+            "Out of the way of fire engines and ambulances arriving at the site",
+            "Reached by a route that does not pass the likely hazard, such as a chemical store or a loading bay",
+            "Large enough for everyone it serves, with room to stand in groups by area or shift",
+            "Away from vehicle routes, or on a route where traffic is stopped during an evacuation",
+            "Marked with the green evacuation assembly point sign (ISO 7010 E007) and lit at night",
+            "Backed by a second point, in case the first is unsafe on the day",
+          ],
+        },
+        {
+          heading: "The headcount at the muster point",
+          ordered: true,
+          list: [
+            "Wardens sweep their areas on the way out and leave last.",
+            "Everyone goes to their assigned point and stays there.",
+            "Each warden checks the people present against the list for their area: that shift's attendance, the visitor book and the contractor log.",
+            "Anyone missing is reported to the incident controller, with where they were last seen.",
+            "Nobody goes back inside until the incident controller says it is safe.",
+          ],
+          note: "The slow part is usually the list, not the walk. If the only attendance record is on paper at a gate inside the evacuated area, the count has to wait.",
+        },
+        {
+          heading: "What drills show",
+          paragraphs: [
+            "A drill shows how long it really takes to clear the building and how long it takes until everyone is accounted for. Record the two times separately: a quick evacuation followed by a slow headcount still leaves people unaccounted for while the emergency services arrive.",
+          ],
+        },
+      ],
+      fit: {
+        heading: "Where cameras and people counting fit",
+        paragraphs: [
+          "Camera-based people counting can count the people arriving at a muster point and show the running total beside the number who were on site, so wardens see the gap sooner. A count says how many, not who: names still come from the attendance, visitor and contractor records.",
+          "Ai Alerto people counting runs on CCTV views a site already has. Whether a particular muster point camera counts well enough at night and in a crowd is tested on your own cameras in a pilot, during a drill, before anyone relies on it.",
+        ],
+        link: { href: "/features/guides/people-counting", text: "People counting on existing CCTV" },
+      },
+      faqs: [
+        {
+          q: "What is the difference between a muster point and an assembly point?",
+          a: "None in practice. Both are the marked safe place where people gather after an evacuation to be counted. Sites use whichever word their emergency plan and signs use.",
+        },
+        {
+          q: "How far should an assembly point be from a building?",
+          a: "Far enough to be clear of smoke, heat, falling glass and the fire service's access route. There is no single distance for every site: the fire risk assessment sets it, taking account of the building's height and what is stored there.",
+        },
+        {
+          q: "What does a muster point sign look like?",
+          a: "A green square sign with white figures of people and arrows, the standard safe-condition sign for an evacuation assembly point (ISO 7010 E007). Many sites add the point's name or number.",
+        },
+        {
+          q: "Who takes the headcount at a muster point?",
+          a: "The fire wardens or marshals for each area. They check the people present against that day's attendance, visitor and contractor records and report to the incident controller.",
+        },
+      ],
+      related: ["people-counting", "ehs-hse", "safety-management-system", "hira"],
+    },
+  },
+  {
+    slug: "high-visibility-clothing-hi-vis",
+    term: "High-visibility clothing (hi-vis)",
+    category: "Workplace safety",
+    definition:
+      "High-visibility clothing, or hi-vis, is workwear in fluorescent yellow, orange or red with retroreflective strips, so the wearer is seen in daylight, at dusk and in vehicle headlights. It is standard PPE wherever people work near moving vehicles.",
+    page: {
+      metaTitle: "Hi-Vis Clothing: Meaning, Classes and Colours | Ai Alerto",
+      metaDescription:
+        "Hi-vis clothing keeps a worker visible in daylight and headlights. What makes it work, the classes under ANSI/ISEA 107 and EN ISO 20471, and when to replace it.",
+      keywords: ["hi vis", "high viz", "hi-vis clothing", "high visibility clothing", "hi vis vest", "high visibility vest", "hi vis class 3"],
+      sections: [
+        {
+          heading: "What makes clothing high-visibility",
+          list: [
+            "Fluorescent background material in yellow, orange-red or red, which stands out in daylight and at dusk",
+            "Retroreflective strips, which send light back towards its source, so the wearer shows up in headlights and torchlight",
+            "Strips that go all the way round the body, so the wearer can be seen from every side",
+          ],
+        },
+        {
+          heading: "Classes under the main standards",
+          paragraphs: [
+            "In the US, ANSI/ISEA 107 groups garments by type (off-road, roadway and public safety) and by performance class 1, 2 or 3. In Europe and the UK, EN ISO 20471 uses classes 1, 2 and 3. Under both, a higher class has more fluorescent and reflective material: class 3 is meant for the heaviest traffic and the worst light.",
+            "Which class a job needs comes from its risk assessment: how many vehicles there are, how fast they move, and how good the light is. A client or tender may also name a standard and class.",
+          ],
+        },
+        {
+          heading: "When hi-vis stops working",
+          list: [
+            "The fluorescent colour has faded from sun and washing, or the garment is dirty",
+            "The reflective tape is cracked, peeling or painted over",
+            "A jacket, harness or apron without its own strips covers it",
+            "It is worn open, so the strips no longer go round the body",
+            "It is the same colour as the background, such as yellow vests against yellow racking or machinery",
+          ],
+          note: "Replace a garment when it no longer stands out against the place it is worn, whatever its age.",
+        },
+        {
+          heading: "Where hi-vis is usually required",
+          list: [
+            "Warehouses, loading bays and yards where forklifts and trucks move",
+            "Road and highway works",
+            "Construction sites",
+            "Ports, rail sidings and airport aprons",
+          ],
+        },
+      ],
+      fit: {
+        heading: "Where cameras and PPE detection fit",
+        paragraphs: [
+          "PPE detection can flag a person without a hi-vis vest inside a zone where one is mandatory, such as a loading bay or a forklift aisle, and send the clip to the area supervisor. It checks that a vest is being worn, not its class or its condition.",
+          "Which zones and hours are checked is agreed with the site, and each rule is tested on your own camera views in a pilot before rollout. A faded vest at night, far from the camera, is harder to see than a new one close up.",
+        ],
+        link: SAFETY,
+      },
+      faqs: [
+        {
+          q: "What does hi-vis stand for?",
+          a: "High visibility. It is short for high-visibility clothing, also called high-visibility warning clothing.",
+        },
+        {
+          q: "What is the difference between class 2 and class 3 hi-vis?",
+          a: "Class 3 has more fluorescent and reflective material, usually including sleeves and sometimes trousers, so the wearer can be seen from further away and in poorer light. A class 2 garment is often a vest. The risk assessment decides which a job needs.",
+        },
+        {
+          q: "Is hi-vis clothing PPE?",
+          a: "Yes. It is personal protective equipment, and like all PPE it is the last line of defence. Keeping people and vehicles apart, with marked walkways and barriers, comes first.",
+        },
+        {
+          q: "Which colour hi-vis is best?",
+          a: "The one that contrasts most with the background where it is worn. Fluorescent yellow is the most common; orange-red can stand out better against green or yellow surroundings.",
+        },
+      ],
+      related: ["personal-protective-equipment-ppe", "ppe-detection", "forklift-proximity-alert", "hierarchy-of-controls"],
+    },
+  },
+  {
+    slug: "trir-total-recordable-incident-rate",
+    term: "TRIR (total recordable incident rate)",
+    category: "Workplace safety",
+    definition:
+      "TRIR, the total recordable incident rate, is the number of recordable work injuries and illnesses for every 200,000 hours worked, which is about 100 full-time employees for a year. It is recordable cases × 200,000 ÷ total hours worked.",
+    href: "/calculators/safety-incident-rate",
+  },
+  {
+    slug: "dart-rate",
+    term: "DART rate",
+    category: "Workplace safety",
+    definition:
+      "The DART rate counts work injuries and illnesses that led to days away from work, restricted duty or a job transfer, for every 200,000 hours worked. It is DART cases × 200,000 ÷ total hours worked, and is never higher than TRIR.",
+    href: "/calculators/safety-incident-rate",
+  },
   {
     slug: "ppe-detection",
     term: "PPE detection",
@@ -1431,6 +1609,88 @@ export const GLOSSARY: GlossaryTerm[] = [
         },
       ],
       related: ["video-analytics", "edge-ai", "rtsp", "anpr"],
+    },
+  },
+  {
+    // Batch 3 (25 Dec 2026): "intelligent video analytics" has 4,400 US and
+    // 6,600 UK searches a month at low difficulty. This page is about the term;
+    // /what-is-ai-video-analytics stays the full guide, linked from here.
+    slug: "intelligent-video-analytics-iva",
+    term: "Intelligent video analytics (IVA)",
+    category: "Video analytics and security",
+    definition:
+      "Intelligent video analytics, or IVA, is software that analyses live or recorded camera video to detect, classify and track people, vehicles and objects, and raises an event when what it sees matches a rule, such as a person inside a restricted zone.",
+    page: {
+      metaTitle: "Intelligent Video Analytics (IVA): Meaning and Uses | Ai Alerto",
+      metaDescription:
+        "Intelligent video analytics (IVA) classifies and tracks people and vehicles in video: what the term means, how it differs from motion detection, where it runs.",
+      keywords: ["intelligent video analytics", "iva video analytics", "what is intelligent video analytics", "intelligent video analysis", "iva cctv"],
+      sections: [
+        {
+          heading: "Why it is called intelligent",
+          paragraphs: [
+            "Older CCTV analytics reacted to change in the picture: pixels moving inside a box. Rain, swaying trees, headlights and shadows all set it off, so most alerts were false and people stopped looking at them.",
+            "Intelligent video analytics works out what is moving, whether a person, a car, a truck or an animal, and follows it from frame to frame. Rules can then be written about objects and behaviour instead of pixels: a person, not a shadow, inside the yard after 22:00.",
+          ],
+        },
+        {
+          heading: "IVA, AI video analytics and VCA",
+          list: [
+            "Intelligent video analytics (IVA): the long-standing industry name, used by camera, recorder and VMS makers.",
+            "AI video analytics: the same idea, now usually built on deep-learning models. Most vendors use the two names for the same thing.",
+            "Video content analysis (VCA): an older name for the same field, still used by some manufacturers.",
+            "Computer vision or vision AI: the field the models come from.",
+          ],
+        },
+        {
+          heading: "Common IVA rules",
+          list: [
+            "Intrusion: a person or vehicle inside a zone during set hours",
+            "Line crossing and direction: crossing a virtual line, or going the wrong way",
+            "Loitering: staying in an area longer than an agreed time",
+            "People and vehicle counting",
+            "Number plate reading (ANPR) at gates",
+            "PPE: a person without a helmet or vest in a zone where one is mandatory",
+            "Proximity: a person too close to a moving forklift",
+            "An object left behind, or removed",
+          ],
+        },
+        {
+          heading: "Where it runs",
+          list: [
+            "In the camera: limited to what that camera's own chip can run",
+            "In the recorder or VMS: one place for many cameras, tied to that recorder",
+            "On an edge server at the site: video stays on the premises, and standard RTSP or ONVIF streams from different camera makes can be read",
+            "In the cloud: every camera analysed needs upload bandwidth",
+          ],
+        },
+      ],
+      fit: {
+        heading: "How Ai Alerto applies intelligent video analytics",
+        paragraphs: [
+          "Ai Alerto runs intelligent video analytics on the CCTV a site already has, in five solution areas: dispatch, safety, security, productivity, and a quality pilot. Each rule is agreed with the site and tested on its own camera views in a pilot, counting useful, false and missed alerts, before rollout.",
+        ],
+        link: { href: "/ai-video-analytics", text: "Ai Alerto AI video analytics" },
+      },
+      faqs: [
+        {
+          q: "What is intelligent video analytics?",
+          a: "Software that analyses camera video to detect, classify and track people, vehicles and objects, and raises an event when what it sees matches a rule the site has set.",
+        },
+        {
+          q: "Is intelligent video analytics the same as AI video analytics?",
+          a: "In most vendors' usage, yes. IVA is the older industry name; AI video analytics usually means the same thing built on deep-learning models.",
+        },
+        {
+          q: "Does intelligent video analytics need new cameras?",
+          a: "Often not. Many IP cameras and recorders give a standard stream that analytics can read. Whether a particular view works depends on its angle, distance and lighting, so it is checked camera by camera.",
+        },
+        {
+          q: "Can IVA work on recorded video?",
+          a: "Yes. The same models can search recorded footage, for example to find every vehicle at a gate in a time window, as well as raising alerts on live video.",
+        },
+      ],
+      related: ["video-analytics", "vision-ai", "edge-ai", "false-alarm"],
     },
   },
   {

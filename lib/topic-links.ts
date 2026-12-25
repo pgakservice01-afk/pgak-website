@@ -33,6 +33,8 @@ const TARGETS: Target[] = [
   { href: "/calculators/retail-contribution", keywords: ["retail", "showroom", "conversion rate", "sales conversion"] },
   { href: "/calculators/shrinkage-reduction", keywords: ["shrinkage", "pilferage", "stock loss", "inventory loss", "jewellery", "theft"] },
   { href: "/calculators/electricity-cost", keywords: ["power backup", "electricity", "solar", "power budget", "running cost", "subscription"] },
+  // 25 Dec 2026: safety-rate searches (trir, ltifr, dart rate) from the Semrush US gap.
+  { href: "/calculators/safety-incident-rate", keywords: ["trir", "ltifr", "incident rate", "injury rate", "lost time injury", "lost time injuries", "dart rate", "safety kpi", "lagging indicator"] },
 
   // Feature guides
   { href: "/features/guides/abandoned-object", keywords: ["abandoned", "unattended", "left behind", "removed object", "lobby", "hospital", "mall"] },
@@ -58,6 +60,7 @@ const TARGETS: Target[] = [
 
   // Resource pages (labelled here: they are not in a registry)
   { href: "/resources/storage-bandwidth", label: "CCTV storage and bandwidth worksheet", keywords: ["storage", "retention", "bandwidth", "how many days", "hard disk", "hdd", "recording days"] },
+  { href: "/resources/warehouse-safety-checklist", label: "Warehouse and forklift safety checklist", keywords: ["warehouse safety", "forklift safety", "safety checklist", "safety audit", "pre-use check", "loading dock", "racking"] },
 
   // Solution pages that are not indexed yet
   { href: "/desk-tracking", keywords: ["desk", "hot desk", "office occupancy", "workspace utilisation", "office"] },
@@ -83,6 +86,10 @@ const TARGETS: Target[] = [
   { href: "/glossary/aql-acceptable-quality-limit", keywords: ["aql", "defect", "quality inspection", "sampling"] },
   { href: "/glossary/footfall", keywords: ["footfall"] },
   { href: "/glossary/ptz-camera", keywords: ["ptz"] },
+  // Batch 3 (25 Dec 2026).
+  { href: "/glossary/muster-point-assembly-point", keywords: ["muster point", "assembly point", "evacuation", "fire drill", "emergency headcount"] },
+  { href: "/glossary/high-visibility-clothing-hi-vis", keywords: ["hi-vis", "hi vis", "high visibility", "high-visibility", "reflective vest"] },
+  { href: "/glossary/intelligent-video-analytics-iva", keywords: ["intelligent video analytics", "video content analysis"] },
 ];
 
 export type TopicLink = { href: string; label: string; kind: "Calculator" | "Feature guide" | "Solution" | "Worksheet" | "Glossary" };

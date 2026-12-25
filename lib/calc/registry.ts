@@ -270,6 +270,29 @@ export const CALCULATORS: CalculatorRecord[] = [
     status: "live",
     formulaVersion: v,
   },
+  {
+    // Added 25 Dec 2026 from the Semrush US keyword gap (protex.ai, voxelai.com,
+    // intenseye.com): "trir", "trir calculation", "trir calculator", "dart
+    // rate" and "incident rate calculator" had no page on this site. India's
+    // EHS teams search the same thing as "ltifr" and "severity rate formula".
+    id: "safety-incident-rate",
+    path: "/calculators/safety-incident-rate",
+    title: "TRIR calculator: incident rate, DART rate, LTIFR and severity rate",
+    question: "What are our TRIR, DART rate and LTIFR for the year, worked out the standard way?",
+    summary:
+      "Enter the hours worked and your injury counts. Returns TRIR and the DART rate on the OSHA 200,000-hour base, and LTIFR with the IS 3786 frequency and severity rates on the million-hour base.",
+    inputs: ["Hours worked", "Recordable cases", "DART cases", "Lost time injuries", "Days lost"],
+    method:
+      "TRIR = recordable cases × 200,000 ÷ hours worked. DART rate = DART cases × 200,000 ÷ hours worked. LTIFR (the IS 3786 frequency rate) = lost time injuries × 1,000,000 ÷ hours worked. Severity rate = days lost × 1,000,000 ÷ hours worked. 200,000 hours is 100 full-time workers for a year.",
+    limits:
+      "A rate is only as good as the records behind it: which cases count as recordable, and which hours are included, decide the answer. No industry benchmark is built in. These are lagging rates: they say nothing about near misses or unsafe acts that have not yet hurt anyone.",
+    capability: "educational",
+    relatedPath: "/ai-video-analytics/safety",
+    relatedLabel: "AI Safety: forklift, PPE and machine-zone alerts",
+    cta: "Book a free enterprise assessment",
+    status: "live",
+    formulaVersion: v,
+  },
 ];
 
 export const liveCalculators = () => CALCULATORS.filter((c) => c.status === "live");
