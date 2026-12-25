@@ -1,7 +1,7 @@
 ---
 title: "Toolbox talk topics for plant and warehouse safety teams"
 metaTitle: "Toolbox Talk Topics for Plant and Warehouse Safety"
-date: "2026-12-25"
+date: "2026-12-26"
 category: "Compliance"
 excerpt: "A toolbox talk is a short safety briefing before work starts. How to run one in ten minutes, and topic ideas for forklifts, PPE, machines, permits and loading docks."
 metaDescription: "Toolbox talk topics for plants and warehouses: how to run a ten-minute talk, topic ideas by hazard, and how to use your own CCTV clips with care."

@@ -271,21 +271,21 @@
    ]
   },
   {
-   "id": "C-2026-12-25-semrush-safety-posts",
+   "id": "C-2026-12-26-semrush-safety-posts",
    "source": "session",
-   "date": "2026-12-25",
-   "sha": "e1631a3",
+   "date": "2026-12-26",
+   "sha": "e4712f6",
    "pages": "/insights/types-of-hazards-factory-warehouse, /insights/leading-lagging-safety-indicators-plants, /insights/toolbox-talk-topics-plant-warehouse-safety (new); glossary terms toolbox-talk, leading-and-lagging-indicators and hazard added to the /glossary hub, linking to them",
-   "change": "Second half of the Semrush traffic batch (see C-2026-12-24-semrush-glossary). Owner, 24 Dec 2026: 'Glossary now, posts tomorrow'. Three posts on question terms (types of hazards 4,400/mo, leading and lagging indicators 1,000/mo, toolbox talk topics 1,000/mo, Semrush India); they take the 25 Dec three-post quota, so the pipeline publishes none that day. check_post PASS on 25 Dec.",
+   "change": "Second half of the Semrush traffic batch (see C-2026-12-24-semrush-glossary). Owner, 24 Dec 2026: 'Glossary now, posts tomorrow'. Three posts on question terms (types of hazards 4,400/mo, leading and lagging indicators 1,000/mo, toolbox talk topics 1,000/mo, Semrush India); they take the 26 Dec three-post quota, so the pipeline publishes none that day. Planned for 25 Dec, but the 25 Dec run missed the 10:05 IST cutoff and the pipeline filled that day; owner, 25 Dec: 'Yes, reschedule them'.",
    "metric": "Search Console: impressions, clicks and position for each post's primary query (pages.json) at 14 and 30 days.",
    "revert_rule": "Unpublish or merge a post only if it draws impressions for a query another page owns; otherwise leave it at least 60 days.",
    "checks": [
     {
-     "date": "2027-01-08",
+     "date": "2027-01-09",
      "result": null
     },
     {
-     "date": "2027-01-24",
+     "date": "2027-01-25",
      "result": null
     }
    ]

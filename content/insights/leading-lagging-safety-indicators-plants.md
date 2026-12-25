@@ -1,7 +1,7 @@
 ---
 title: "Leading and lagging safety indicators: what plants should track"
 metaTitle: "Leading and Lagging Indicators for Plant Safety"
-date: "2026-12-25"
+date: "2026-12-26"
 category: "Compliance"
 excerpt: "Lagging indicators count who got hurt. Leading indicators show whether the work that prevents harm is being done. Which ones a plant should track, and the trap in each."
 metaDescription: "Leading and lagging indicators in safety for plants and warehouses: examples of each, how to choose a short list, and the traps that hide real risk."

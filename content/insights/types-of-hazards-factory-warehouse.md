@@ -1,7 +1,7 @@
 ---
 title: "Types of hazards at work: a factory and warehouse guide"
 metaTitle: "Types of Hazards at Work: Factory and Warehouse Guide"
-date: "2026-12-25"
+date: "2026-12-26"
 category: "Compliance"
 excerpt: "The main types of workplace hazards, with examples from Indian plants and warehouses, the difference between a hazard and a risk, and how to find the hazards on your own site."
 metaDescription: "Types of hazards at work, with factory and warehouse examples: physical, mechanical, electrical, chemical, ergonomic and more, and how to find them."
