@@ -37,6 +37,8 @@ Keep it boring and equivalent, not punitive:
 - **A PIN entered at the terminal**, tied to the employee's ID rather than a shared code.
 - **A supervisor-witnessed manual entry**, logged in the same system so it shows up in the same reports rather than a separate paper trail nobody reconciles.
 
+![Checklist: What should the fallback actually look like?. A physical card or fob; A PIN entered at the terminal; A supervisor-witnessed manual entry](/insights/figures/employee-refuses-biometric-consent-1.webp)
+
 The test for whether a fallback is genuine: does it produce a comparable, auditable record, and is it available to anyone who asks — not just the one person who complained? A fallback that's harder to use than the biometric system, or that visibly singles someone out, defeats the point.
 
 ## Why is forcing it the wrong fight?

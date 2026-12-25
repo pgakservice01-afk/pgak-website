@@ -70,11 +70,15 @@ Higher bitrate also loads the network and the recorder. Check the recorder's max
 - Overview cameras whose job is to show activity or passage, without establishing identity.
 - Sites where disk, bandwidth or mobile data is the tight limit.
 
+![Checklist: When 2MP is enough. Counters, short corridors and small rooms where targets are within a few metres; Overview cameras whose job is to show activity or passage, without establishing identity; Sites where disk, bandwidth or mobile data is the tight limit](/insights/figures/2mp-vs-5mp-cctv-camera-1.webp)
+
 ## When 5MP earns its cost
 
 - Entrances and gates where the target is 8 to 12 metres away and you need more detail.
 - Wide shopfronts, yards and parking rows where one camera covers a long frontage.
 - Views where you may need to zoom into recorded footage after an event.
+
+![Checklist: When 5MP earns its cost. Entrances and gates where the target is 8 to 12 metres away and you need more detail; Wide shopfronts, yards and parking rows where one camera covers a long frontage; Views where you may need to zoom into recorded footage after an event](/insights/figures/2mp-vs-5mp-cctv-camera-2.webp)
 
 Even then, check light at night. A high-resolution camera with weak light gives a noisy picture. Our [after-dark checklist](/insights/how-to-test-cctv-night-vision) shows how to test it.
 

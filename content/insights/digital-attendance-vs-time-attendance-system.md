@@ -52,6 +52,8 @@ Capture is only the start. The rest of a good system sits behind it:
 3. **Leave.** Whether leave links to attendance. See [attendance and leave management](/insights/attendance-leave-management-integration).
 4. **Payroll output.** An export your payroll can read, or a direct link.
 
+![Step-by-step diagram: Where a time attendance system stops. 1. Rules 2. Corrections 3. Leave 4. Payroll output](/insights/figures/digital-attendance-vs-time-attendance-system-1.webp)
+
 Many wrong purchases come from buying a good terminal and a weak rulebook. The device is easy to judge. The rules take more thought.
 
 ## Presence is not the same as a punch
@@ -68,6 +70,8 @@ A factory gate, a contract labour site or a warehouse often wants a stronger lin
 4. What happens if the device or internet is down for an hour?
 5. Where is the data kept, for how long, and who can see it?
 6. What can I export, and can I take my history with me if I switch?
+
+![Step-by-step diagram: Questions to ask any vendor. 1. What exactly is recorded when a person marks attendance? 2. How do you stop one person marking for another? 3. How are missed or wrong entries corrected, and is each change logged? 4. What happens if the device or internet is down for an hour?](/insights/figures/digital-attendance-vs-time-attendance-system-2.webp)
 
 For a longer list, use [what to check before buying an attendance system](/insights/what-to-check-before-buying-attendance-system). If you are covered by record-keeping rules, read [attendance records law in India](/insights/attendance-records-law-india) too.
 
