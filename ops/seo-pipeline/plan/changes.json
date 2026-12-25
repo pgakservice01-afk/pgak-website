@@ -21,7 +21,11 @@
     },
     {
      "date": "2026-12-25",
-     "result": null
+     "result": {
+      "recorded": "2026-12-25",
+      "verdict": "report",
+      "note": "Site 28 Oct-24 Nov 24 clicks/1536 impr vs 26 Nov-23 Dec 55 clicks/9184 impr. Only home had 10+ clicks before: 12 clicks/118 impr pos 3.8 -> 5/113 pos 5.8 (-58%), but the Dec 2026 core update (2-18 Dec) and spam update (8-9 Dec) ran in the window and home was also edited 29 Nov (Codex), so no revert; source is session, so owner decides. Top after: /insights/can-hotel-give-cctv-footage-india 12 clicks (0 before)."
+     }
     }
    ]
   },

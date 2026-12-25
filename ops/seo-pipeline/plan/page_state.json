@@ -57,8 +57,8 @@
    "last_changed": "2026-12-19"
   },
   "/solutions": {
-   "hash": "ae20456eb73210ca",
-   "last_changed": "2026-12-19"
+   "hash": "857b2e520587628a",
+   "last_changed": "2026-12-25"
   },
   "/free-audit": {
    "hash": "abb3b9d1aa4a28f0",
@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "ae893a75ff7a7c1a",
-   "last_changed": "2026-12-23"
+   "hash": "72aa6139a073e43a",
+   "last_changed": "2026-12-25"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -157,8 +157,8 @@
    "last_changed": "2026-11-30"
   },
   "/about": {
-   "hash": "532855f8e78e10cb",
-   "last_changed": "2026-11-30"
+   "hash": "52ef7f85fafbf7e4",
+   "last_changed": "2026-12-25"
   },
   "/leadership": {
    "hash": "aeaf5cc8912c020a",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "2ad06d8e36145ed9",
-   "last_changed": "2026-12-23"
+   "hash": "deaf1a835c0fe0cb",
+   "last_changed": "2026-12-25"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "b618b925425b74a7",
-   "last_changed": "2026-12-23"
+   "hash": "9cdd740df98f2152",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-amritsar": {
-   "hash": "79ef839811319d4e",
-   "last_changed": "2026-12-23"
+   "hash": "0048f2fef9a03a41",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "27da6881511cf2a9",
-   "last_changed": "2026-12-23"
+   "hash": "65525361bcb8484d",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-patiala": {
-   "hash": "0e21abcb12768c15",
-   "last_changed": "2026-12-23"
+   "hash": "fa66e188768643df",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-bathinda": {
-   "hash": "e27f8b9a9c10c2cb",
-   "last_changed": "2026-12-23"
+   "hash": "3dda00292b805b03",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "0f3fa6cf6534ce45",
-   "last_changed": "2026-12-23"
+   "hash": "c8733980ab4b4173",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-khanna": {
-   "hash": "4c14a931909c607a",
-   "last_changed": "2026-12-23"
+   "hash": "b67bf1db4dd4af62",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-moga": {
-   "hash": "fe4f9cb7f085ffab",
-   "last_changed": "2026-12-23"
+   "hash": "98f61429923aee0a",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "d42a2723b62fc2cf",
-   "last_changed": "2026-12-23"
+   "hash": "60fa225ffa2d2b0d",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-batala": {
-   "hash": "0ee2ffee7ace8943",
-   "last_changed": "2026-12-23"
+   "hash": "4728c0b17a0c6241",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "d4a89bbc0218c47b",
-   "last_changed": "2026-12-23"
+   "hash": "7f87a5f3ceb04e52",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-noida": {
-   "hash": "6392470c53aea7a4",
-   "last_changed": "2026-12-23"
+   "hash": "160ff41cd0dd9931",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-gurugram": {
-   "hash": "2a75716897972a80",
-   "last_changed": "2026-12-23"
+   "hash": "6a0b54aaa99990e4",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-mumbai": {
-   "hash": "966a1a101105232d",
-   "last_changed": "2026-12-23"
+   "hash": "727d90455cec39df",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "72f3d2e41ea0b940",
-   "last_changed": "2026-12-23"
+   "hash": "3414c265f1a314c3",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-jaipur": {
-   "hash": "6282021fc91fe17f",
-   "last_changed": "2026-12-23"
+   "hash": "0a6a89a57da4fa6f",
+   "last_changed": "2026-12-25"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "5c1e8201e668835a",
-   "last_changed": "2026-12-23"
+   "hash": "30fe52c7655f1180",
+   "last_changed": "2026-12-25"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1021,8 +1021,8 @@
    "last_changed": "2026-12-23"
   },
   "/insights/cctv-camera-electricity-consumption-per-month": {
-   "hash": "50af00be494495c7",
-   "last_changed": "2026-12-08"
+   "hash": "6ffc61f346dde362",
+   "last_changed": "2026-12-25"
   },
   "/insights/nvr-recording-settings-continuous-motion-schedule": {
    "hash": "f57b0f8d7e3ec483",
@@ -1217,8 +1217,8 @@
    "last_changed": "2026-12-21"
   },
   "/glossary": {
-   "hash": "90edee3fea44c0fb",
-   "last_changed": "2026-12-21"
+   "hash": "076bd5b14f4bc293",
+   "last_changed": "2026-12-25"
   },
   "/glossary/lockout-tagout-loto": {
    "hash": "1461f4f4ecf4c02e",
@@ -1271,8 +1271,100 @@
   "/insights/ai-video-analytics-manufacturing-plants-first-use-cases": {
    "hash": "d634286afdbc9031",
    "last_changed": "2026-12-23"
+  },
+  "/glossary/ehs-hse": {
+   "hash": "ba653f67f4e6eb7f",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/job-safety-analysis-jsa": {
+   "hash": "e5924627c313c85d",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/hira": {
+   "hash": "8dfdb07ee889ea69",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/confined-space": {
+   "hash": "c66e0383f931d02e",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/hierarchy-of-controls": {
+   "hash": "a3818ef81db5868d",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/personal-protective-equipment-ppe": {
+   "hash": "a2a3b526e190e8d1",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/unsafe-act-unsafe-condition": {
+   "hash": "c2df5029e4ed9aa0",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/work-at-height": {
+   "hash": "124176ab9792c813",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/safety-helmet-colour-code": {
+   "hash": "f0facda0d1ee06d9",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/behaviour-based-safety-bbs": {
+   "hash": "9d206153188129f8",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/material-handling-equipment-mhe": {
+   "hash": "cf92d784d7ae4f5a",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/cctv-closed-circuit-television": {
+   "hash": "248b280ec800dd69",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/ptz-camera": {
+   "hash": "01146ce3b045d69b",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/footfall": {
+   "hash": "8fe59291e1368b3e",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/pilferage": {
+   "hash": "1deb6861e5b06e0c",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/otif-on-time-in-full": {
+   "hash": "dd2602d4c90464d9",
+   "last_changed": "2026-12-25"
+  },
+  "/glossary/aql-acceptable-quality-limit": {
+   "hash": "2be01e7d056d3d9b",
+   "last_changed": "2026-12-25"
+  },
+  "/insights/retail-chain-cctv-backroom-receiving-door-checks": {
+   "hash": "5564fb5059c22e81",
+   "last_changed": "2026-12-25"
+  },
+  "/insights/hospital-cctv-footage-retention-incident-review": {
+   "hash": "dae1bad3463c1489",
+   "last_changed": "2026-12-25"
+  },
+  "/insights/physical-security-audit-checklist-plant-warehouse": {
+   "hash": "3529ddb3282167b3",
+   "last_changed": "2026-12-25"
+  },
+  "/insights/ai-video-analytics-business-case-cfo": {
+   "hash": "cda09d8103cc7fd3",
+   "last_changed": "2026-12-25"
+  },
+  "/insights/warehouse-cctv-monitoring-alert-routing": {
+   "hash": "447e915e6a506cf6",
+   "last_changed": "2026-12-25"
+  },
+  "/insights/cctv-bill-of-quantities-check-before-tender": {
+   "hash": "2db9b0c5de1bc5ac",
+   "last_changed": "2026-12-25"
   }
  },
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-25",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
