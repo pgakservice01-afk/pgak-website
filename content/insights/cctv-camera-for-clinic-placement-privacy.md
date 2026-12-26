@@ -30,6 +30,8 @@ List the risks before the positions. For a small clinic the list is often short:
 - a dispute at the reception counter
 - a visitor wandering into staff-only areas
 
+![Checklist: Start with what each camera is for. someone entering after hours; medicine or stock going missing; a dispute at the reception counter; a visitor wandering into staff-only areas](/insights/figures/cctv-camera-for-clinic-placement-privacy-1.webp)
+
 Each camera should answer one of these. A camera with no stated purpose is a privacy cost with no benefit.
 
 ## A placement plan, area by area
@@ -76,6 +78,8 @@ A short written policy keeps decisions clear:
 3. How long you keep recordings, and how they are deleted.
 4. How a patient or staff member can raise a concern.
 5. A visible sign at the entrance.
+
+![Step-by-step diagram: Write a one-page policy. 1. Where the cameras are and what each is for 2. Who may view the footage, and on what occasion 3. How long you keep recordings, and how they are deleted 4. How a patient or staff member can raise a concern 5. A visible sign at the entrance](/insights/figures/cctv-camera-for-clinic-placement-privacy-2.webp)
 
 Our guide to [CCTV and workplace privacy](/insights/cctv-workplace-privacy-india) covers the staff side. Confirm your legal duties with an adviser; this post is a planning checklist, not legal advice.
 
