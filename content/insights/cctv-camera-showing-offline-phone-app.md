@@ -1,7 +1,7 @@
 ---
 title: "Why does my CCTV camera show offline in the phone app?"
 metaTitle: "CCTV Showing Offline on Mobile: Checks Before Changes"
-date: "2026-11-28"
+date: "2026-12-26"
 category: "Camera Setup"
 excerpt: "Separate phone access, local live view and recorded playback before changing a CCTV system. Keep a clear fault record for the owner or installer."
 metaDescription: "CCTV offline in the phone app? Compare local and remote viewing, verify recorded playback, and prepare model-specific checks before changing equipment."
@@ -72,6 +72,22 @@ Use an authorised playback account on the recorder or supported client. Select t
 Record what was actually playable and any gaps. If the recording cannot be found, check permissions and the selected time before concluding it was lost. If it is found, that establishes availability for the checked interval, not continuous coverage of every camera.
 
 Our [recording-health guide](/insights/cctv-camera-offline-how-to-know) separates visible camera status from saved footage. Use the [CCTV review guide](/insights/review-cctv-footage-faster) to keep reviewed intervals and unresolved gaps clear. Ask the owner to preserve needed recordings using the approved process.
+
+## Record a shift handoff when the phone says offline
+
+An installer needs to know which access path failed and whether the requested interval can be played. Use a separate row for each affected channel and time window. Record the site clock and recorder clock, including the time zone or any observed difference. Keep account identifiers and footage in the approved system.
+
+| Handoff field | What to record |
+| --- | --- |
+| Symptom | App version, displayed error, affected channel and first observed time |
+| Viewing comparison | Local live view and authorised phone view on the approved connection, with the time checked |
+| Playback | Requested interval, recorder time, playable intervals and any gaps or permission limits |
+| Next action | Named person who accepts the investigation, backup and agreed check-in time |
+| Closure | Repeat the same viewing and playback checks after an authorised change. Record remaining gaps and who accepted the result. |
+
+For example, a shift operator may see channel 2 live on the local monitor while the authorised phone app shows it offline. If playback is available for the requested interval, record that interval and the phone failure separately. Ask the owner to accept investigation of the remote-viewing path. If playback is unavailable or access is denied, record which occurred and refer the recording question to the responsible system owner. This example does not establish a cause.
+
+When the app starts working again, record the time and connection used. Check the original playback interval again with an authorised account. Keep any unresolved gap open until the responsible owner has reviewed it. The [camera indicator guide](/insights/cctv-camera-light-blinking) explains why an LED alone cannot verify saved footage.
 
 ## 6. Agree changes and verify recovery
 
