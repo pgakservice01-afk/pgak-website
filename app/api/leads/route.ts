@@ -15,6 +15,7 @@ import {
   registerConfigDetail,
 } from "@/lib/leadRegister";
 import {
+  aiAlertoKind,
   cleanAttribution,
   toErpPayload,
   validateLead,
@@ -261,12 +262,22 @@ async function notifyNewLead(
   // A checklist request is a researcher, not a buyer: send the checklist on
   // WhatsApp and call only if the camera band says it is worth a call.
   const checklist = (attribution.cta ?? "").includes("checklist");
+  // Ai Alerto leads are the owner's (28 Dec 2026): the ERP will not forward
+  // them to a dealer, so the alert says so and carries the company and brief.
+  const kind = aiAlertoKind(lead);
+  const header = kind === "enterprise"
+    ? `🔵 Ai Alerto enterprise enquiry — owner handles, do not forward to a dealer\n\n`
+    : kind === "partner"
+      ? `🟣 Ai Alerto partner application — owner handles, do not forward to a dealer\n\n`
+      : checklist
+        ? `📋 Checklist request — WhatsApp them the checklist; call if 5+ cameras\n\n`
+        : `🟢 New website lead — call within the hour\n\n`;
   const text =
-    (checklist
-      ? `📋 Checklist request — WhatsApp them the checklist; call if 5+ cameras\n\n`
-      : `🟢 New website lead — call within the hour\n\n`) +
+    header +
     `Name: ${lead.name || "(not given)"}\n` +
     `Phone: ${lead.phone}\n` +
+    (kind && lead.company ? `Company: ${lead.company}\n` : "") +
+    (kind && lead.context ? `Brief: ${lead.context.slice(0, 600)}\n` : "") +
     (lead.project ? `Project: ${lead.project}\n` : "") +
     `Cameras: ${lead.cameras || "(not given)"}\n` +
     (lead.timeline ? `Timeline: ${lead.timeline}\n` : "") +

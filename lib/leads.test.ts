@@ -18,6 +18,7 @@ import {
   normaliseInternationalPhone,
   toErpPayload,
   validateLead,
+  aiAlertoKind,
   LIMITS,
 } from "./leads.ts";
 
@@ -502,4 +503,28 @@ test("gbraid and wbraid survive as Google Ads click IDs into the ERP message", (
   const text = JSON.stringify(p);
   assert.match(text, /gbraid: GB-123/);
   assert.match(text, /wbraid: WB-456/);
+});
+
+test("Ai Alerto enterprise and partner leads are labelled for the owner in the ERP", () => {
+  const ent = validateLead({ ...GOOD, context: "Ai Alerto enterprise enquiry · Country: India · Sites: 4" });
+  assert.equal(ent.ok, true);
+  if (!ent.ok) return;
+  assert.equal(aiAlertoKind(ent.lead), "enterprise");
+  const p = toErpPayload(ent.lead, "www.pgak.co.in", "2026-12-28T00:00:00.000Z", "r1");
+  assert.equal(p.source, "Ai Alerto enterprise (www.pgak.co.in)");
+  // district stays the routing key for every other lead, so it is untouched here.
+  assert.equal(p.district, ent.lead.location);
+
+  const par = validateLead({ ...GOOD, context: "Ai Alerto partner application · Country: UAE" });
+  assert.equal(par.ok, true);
+  if (!par.ok) return;
+  assert.equal(aiAlertoKind(par.lead), "partner");
+  assert.equal(toErpPayload(par.lead, "www.pgak.co.in", "2026-12-28T00:00:00.000Z", "r2").source, "Ai Alerto partner (www.pgak.co.in)");
+
+  // Every other form keeps its old label, including one that mentions Ai Alerto later on.
+  const other = validateLead({ ...GOOD, context: "Asked about Ai Alerto enterprise enquiry pricing" });
+  assert.equal(other.ok, true);
+  if (!other.ok) return;
+  assert.equal(aiAlertoKind(other.lead), null);
+  assert.equal(toErpPayload(other.lead, "www.pgak.co.in", "2026-12-28T00:00:00.000Z", "r3").source, "Website (www.pgak.co.in)");
 });

@@ -484,6 +484,22 @@ export function cleanAttribution(raw: unknown): Attribution {
  * eyeball-readable in the CRM. Promote fields to real columns on the ERP side
  * when it is next touched.
  */
+/**
+ * Ai Alerto leads (Dec 2026) are the owner's to handle, never a dealer's. The
+ * enterprise and partner forms start their brief with a fixed phrase (see
+ * components/enterprise/EnterpriseLeadForm.tsx), so the server can tell them
+ * apart without trusting a client-sent flag. A forged phrase can only send a
+ * lead to the owner, never away from them.
+ */
+export type AiAlertoKind = "enterprise" | "partner";
+
+export function aiAlertoKind(lead: Pick<ValidLead, "context">): AiAlertoKind | null {
+  const c = (lead.context ?? "").trimStart();
+  if (c.startsWith("Ai Alerto enterprise enquiry")) return "enterprise";
+  if (c.startsWith("Ai Alerto partner application")) return "partner";
+  return null;
+}
+
 export function toErpPayload(
   lead: ValidLead,
   hostname: string,
@@ -497,6 +513,7 @@ export function toErpPayload(
         .join(" / ")
     : "";
 
+  const kind = aiAlertoKind(lead);
   const parts = [
     // The customer's own sentence leads, ahead of every structured answer.
     // A salesperson opening this reads the top line and nothing else if they
@@ -540,7 +557,9 @@ export function toErpPayload(
     district: lead.location,
     email: lead.email,
     message: parts.join(" | "),
-    source: `Website (${hostname})`,
+    // The ERP badges these and will not forward them to a dealer
+    // (pgak-erp, 28 Dec 2026). Keep the "Ai Alerto " prefix stable.
+    source: kind ? `Ai Alerto ${kind} (${hostname})` : `Website (${hostname})`,
     ref,
   };
 }
