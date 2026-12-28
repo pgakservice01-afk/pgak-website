@@ -293,6 +293,27 @@ export const CALCULATORS: CalculatorRecord[] = [
     status: "live",
     formulaVersion: v,
   },
+  {
+    // 28 Dec 2026: the CFO's baseline. Adds up what security costs today across
+    // every site; no saving, price or benchmark is built in (lib/calc/security-cost.ts).
+    id: "security-cost",
+    path: "/calculators/security-cost",
+    title: "Security cost calculator: what security costs across all your sites",
+    question: "What do guarding, monitoring and losses cost us a year, across every site?",
+    summary:
+      "Enter the guards at a typical site, what each one costs, and the other security costs you know. Returns the yearly security cost per site and across all your sites, and how much of it is guarding.",
+    inputs: ["Sites", "Guards per site", "Monthly bill per guard", "Monitoring (₹ a month)", "Maintenance (₹ a year)", "Recorded losses (₹ a year)", "Other costs (₹ a year)"],
+    method:
+      "Guarding per site a year = guards on the bill × monthly bill per guard × 12. Monitoring a year = monthly monitoring cost × 12. The site total adds maintenance, recorded losses and other costs, entered per year. The total across sites = site total × number of sites.",
+    limits:
+      "It assumes every site looks like the typical one you describe; if they differ, run it once for each type of site. It counts only what you enter, so a cost left as not known makes the total a floor. It does not estimate any saving, and no PGAK price is built in.",
+    capability: "educational",
+    relatedPath: "/enterprise-assessment",
+    relatedLabel: "Free security cost assessment",
+    cta: "Book a free security cost assessment",
+    status: "live",
+    formulaVersion: v,
+  },
 ];
 
 export const liveCalculators = () => CALCULATORS.filter((c) => c.status === "live");
