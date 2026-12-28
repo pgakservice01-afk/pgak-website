@@ -242,7 +242,11 @@
    "checks": [
     {
      "date": "2026-12-28",
-     "result": null
+     "result": {
+      "recorded": "2026-12-28",
+      "verdict": "report",
+      "note": "Before 2-13 Dec: 0 clicks, 8 impressions, pos 71.9. After 15-26 Dec: 0 clicks, 14 impressions, pos 67.2. Under 10 clicks before: too little to judge. December 2026 core update (2-18 Dec, finished) and spam update (8-9 Dec) overlap the window."
+     }
     },
     {
      "date": "2027-01-13",

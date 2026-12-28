@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "d8e7ebe82084879a",
-   "last_changed": "2026-12-26"
+   "hash": "bc2d42b194727835",
+   "last_changed": "2026-12-28"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "dfc157c0a001d5d3",
-   "last_changed": "2026-12-26"
+   "hash": "15f6433a2af74f7e",
+   "last_changed": "2026-12-28"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "f98c4ad2bb4a2ebf",
-   "last_changed": "2026-12-26"
+   "hash": "2572f799c0d77380",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-amritsar": {
-   "hash": "98e0c65e5c39d6f0",
-   "last_changed": "2026-12-26"
+   "hash": "0f0ddf0e0cb51da0",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "f9edc39b8c4af92d",
-   "last_changed": "2026-12-26"
+   "hash": "c74b98ee0d595a38",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-patiala": {
-   "hash": "ce0790175f935dfa",
-   "last_changed": "2026-12-26"
+   "hash": "7daf84b9ce89c0f5",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-bathinda": {
-   "hash": "9b953f7acc82d9ac",
-   "last_changed": "2026-12-26"
+   "hash": "c00f34c0cad19e91",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "895709f4c003f696",
-   "last_changed": "2026-12-26"
+   "hash": "97c0e0dfb1381307",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-khanna": {
-   "hash": "8f5aa8658fabaa92",
-   "last_changed": "2026-12-26"
+   "hash": "ff66bb004e890cb0",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-moga": {
-   "hash": "7e25aad32f586a0c",
-   "last_changed": "2026-12-26"
+   "hash": "5b3f7d805cf69496",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "3358c58c33aa0f28",
-   "last_changed": "2026-12-26"
+   "hash": "6dceb641f293bb85",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-batala": {
-   "hash": "f2e77838b731592e",
-   "last_changed": "2026-12-26"
+   "hash": "01e2dfbc5c801cda",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "823186e0271e09b1",
-   "last_changed": "2026-12-26"
+   "hash": "c9014bf2799ee212",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-noida": {
-   "hash": "0b867195cf4f3246",
-   "last_changed": "2026-12-26"
+   "hash": "c8e1be04d6d4db69",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-gurugram": {
-   "hash": "4d3bb7ed365fb1f3",
-   "last_changed": "2026-12-26"
+   "hash": "9cf5e8fc58cb7bc3",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-mumbai": {
-   "hash": "a866b8292c1f5ac1",
-   "last_changed": "2026-12-26"
+   "hash": "d836611fe17b78bb",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "283cd0dae947e6f0",
-   "last_changed": "2026-12-26"
+   "hash": "61a6e356181c09db",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-jaipur": {
-   "hash": "54e3e947bc2b0cbc",
-   "last_changed": "2026-12-26"
+   "hash": "be6635d15cd66d2b",
+   "last_changed": "2026-12-28"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "943b36ff979b6dfb",
-   "last_changed": "2026-12-26"
+   "hash": "56e4046062ddaf67",
+   "last_changed": "2026-12-28"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1407,8 +1407,20 @@
   "/insights/cctv-shop-drawing-review-checklist": {
    "hash": "63a2a1b818a62f38",
    "last_changed": "2026-12-26"
+  },
+  "/insights/video-analytics-pilot-site-success-criteria": {
+   "hash": "79014e330b1840dd",
+   "last_changed": "2026-12-28"
+  },
+  "/insights/truck-yard-monitoring-cctv-logistics-park": {
+   "hash": "a60578138d05728a",
+   "last_changed": "2026-12-28"
+  },
+  "/insights/data-center-cctv-system-design": {
+   "hash": "2233eec2d22ca5a5",
+   "last_changed": "2026-12-28"
   }
  },
- "snapshot_date": "2026-12-26",
+ "snapshot_date": "2026-12-28",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
