@@ -2,10 +2,11 @@
 title: "CCTV control room design: layout, screens and checklist"
 metaTitle: "CCTV Control Room Design: Layout and Screen Checklist"
 date: "2026-12-21"
+updated: "2026-12-29"
 category: "Camera Setup"
 excerpt: "A CCTV control room is designed around what an operator must see, hear and do. Get the room, screens, comms and cabling decisions right before the drawings freeze."
-metaDescription: "CCTV control room design for new buildings: size the room, plan screens, workstations, cabling and power, and run the checklist before drawings freeze."
-readTime: 6
+metaDescription: "Plan CCTV control room screens, power and operator access. Run an incident drill before freezing the layout."
+readTime: 8
 image: "/insights/covers/cctv-control-room-design-layout-checklist.webp"
 imageCaption: "Illustrative image; not a customer site."
 faqs:
@@ -91,6 +92,22 @@ The control room sees everything, so protect it.
 - Decide who may export footage and how that export is recorded.
 - Mark privacy zones on cameras early, so the operator never sees areas that should stay private.
 - Keep a written procedure for failures: what the operator does if a camera, a recorder or the network goes down.
+
+## Run an incident drill before freezing the screen layout
+
+A drawing can show a clear view of the wall without showing how an operator gets from an alert to a decision. Before approving the room, ask the security lead, operator and systems designer to walk through one plausible site event. For example, use a delivery vehicle arriving outside its expected window. This is a tabletop scenario. It does not establish that any installed system detects the event.
+
+1. **Start at receipt.** Identify the screen or console that would show the event, the camera view and the time reference. Ask the operator how to open the relevant view while another incident is on screen. Record which step needs an additional login or another person.
+2. **Verify the decision.** Agree what the operator can actually see and what needs confirmation from the gate team. Use an approved sample view where available. If the view or integration is unavailable, mark the step untested and identify who will check it.
+3. **Trace escalation.** Name the role that contacts the gate, the role that receives the call and the fallback when the first contact is unavailable. Record how acknowledgement is captured. Keep emergency procedures under the site's approved safety and security plans.
+4. **Retrieve the record.** Ask the authorised operator to locate the relevant time window and identify the person allowed to export it. Record access restrictions and the approved handling process. Use a permitted sample or a written walkthrough if no footage can be shared.
+5. **Record the decision.** Mark each step as demonstrated, planned or unresolved. Attach the drawing revision, reviewer and open issue owner. Revisit the layout if a screen, desk position, cable route or access boundary prevents the agreed workflow.
+
+Keep the drill record with the room drawing and the shift procedure. A tabletop can reveal missing responsibilities. Equipment compatibility, recording availability and actual response still need site verification.
+
+For a site specific review, [request an AI Alerto assessment](/free-audit) with the room plan, camera count and the decision the team needs to make. Installers can use the [partner route](/partner-program).
+
+The [Axis industrial intrusion discussion](https://newsroom.axis.com/blog/intrusion-protection-industrial) describes operator verification as one possible step before response. It does not establish the capabilities of any proposed PGAK configuration.
 
 ## Control room checklist before drawings freeze
 
