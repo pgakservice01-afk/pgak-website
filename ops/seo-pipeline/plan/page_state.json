@@ -81,8 +81,8 @@
    "last_changed": "2026-11-30"
   },
   "/calculators": {
-   "hash": "c13bc2543955bd2f",
-   "last_changed": "2026-12-26"
+   "hash": "30028038da1111cb",
+   "last_changed": "2026-12-29"
   },
   "/calculators/cctv-storage": {
    "hash": "498e48d5f0baca92",
@@ -1419,8 +1419,12 @@
   "/insights/data-center-cctv-system-design": {
    "hash": "2233eec2d22ca5a5",
    "last_changed": "2026-12-28"
+  },
+  "/calculators/security-cost": {
+   "hash": "557d65a02651add0",
+   "last_changed": "2026-12-29"
   }
  },
- "snapshot_date": "2026-12-28",
+ "snapshot_date": "2026-12-29",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }

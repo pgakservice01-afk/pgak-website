@@ -67,7 +67,11 @@
     },
     {
      "date": "2026-12-29",
-     "result": null
+     "result": {
+      "recorded": "2026-12-29",
+      "verdict": "report",
+      "note": "All 3 indexed at last inspection (30 Nov; today's re-inspection timed out). Before 1-28 Nov: no data. After 30 Nov-27 Dec: /elv-consulting 0 clicks 9 impr pos 36.2; /cctv-design 0/12 pos 38.2; /network-cabling-design 0/6 pos 68. No unfinished Google update in window (Dec core update 2-18 Dec and Dec spam update 8-9 Dec both finished)."
+     }
     }
    ]
   },
