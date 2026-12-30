@@ -107,7 +107,11 @@
     },
     {
      "date": "2026-12-30",
-     "result": null
+     "result": {
+      "recorded": "2026-12-30",
+      "verdict": "keep",
+      "note": "Indexed (Submitted and indexed, last crawled 2026-12-21). 1-28 Dec: /elv-consulting/sample-deliverables 0 impressions, 0 clicks; /elv-consulting 9 impr pos 36.2, /cctv-design 12 impr pos 38.2, /network-cabling-design 6 impr pos 68; 0 clicks. New page, no before window. Dec 2026 spam update ran 8-9 Dec; core update reported early Dec (unconfirmed). Downloads/leads not readable from here."
+     }
     }
    ]
   },
@@ -131,7 +135,11 @@
     },
     {
      "date": "2026-12-30",
-     "result": null
+     "result": {
+      "recorded": "2026-12-30",
+      "verdict": "keep",
+      "note": "Indexed (Submitted and indexed, last crawled 2026-12-21). 1-28 Dec: 29 impressions, 0 clicks, avg pos 44; visible queries only 'camera calculator' (2 impr, pos 80) and 'cctv' (1, pos 3); no impressions yet for 'cctv lens calculator' or 'camera fov calculator'. New page, no before window. Dec 2026 spam update ran 8-9 Dec."
+     }
     }
    ]
   },

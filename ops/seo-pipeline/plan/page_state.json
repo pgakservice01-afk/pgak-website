@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "bc2d42b194727835",
-   "last_changed": "2026-12-28"
+   "hash": "c2a7d11087a0b538",
+   "last_changed": "2026-12-30"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "15f6433a2af74f7e",
-   "last_changed": "2026-12-28"
+   "hash": "f312e242efb25743",
+   "last_changed": "2026-12-30"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "2572f799c0d77380",
-   "last_changed": "2026-12-28"
+   "hash": "6687ae4b6befc148",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-amritsar": {
-   "hash": "0f0ddf0e0cb51da0",
-   "last_changed": "2026-12-28"
+   "hash": "394c7d16360ee32b",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "c74b98ee0d595a38",
-   "last_changed": "2026-12-28"
+   "hash": "30b656c45f6354da",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-patiala": {
-   "hash": "7daf84b9ce89c0f5",
-   "last_changed": "2026-12-28"
+   "hash": "f2ed3ad35f588cfe",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-bathinda": {
-   "hash": "c00f34c0cad19e91",
-   "last_changed": "2026-12-28"
+   "hash": "30df35c0bf843b84",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "97c0e0dfb1381307",
-   "last_changed": "2026-12-28"
+   "hash": "262152255b4c64b4",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-khanna": {
-   "hash": "ff66bb004e890cb0",
-   "last_changed": "2026-12-28"
+   "hash": "e2e73c8fb7972ea2",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-moga": {
-   "hash": "5b3f7d805cf69496",
-   "last_changed": "2026-12-28"
+   "hash": "f3bd103e8dc81cc9",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "6dceb641f293bb85",
-   "last_changed": "2026-12-28"
+   "hash": "aabf169ac3480884",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-batala": {
-   "hash": "01e2dfbc5c801cda",
-   "last_changed": "2026-12-28"
+   "hash": "90c25021021b93b0",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "c9014bf2799ee212",
-   "last_changed": "2026-12-28"
+   "hash": "6189afce7c685be3",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-noida": {
-   "hash": "c8e1be04d6d4db69",
-   "last_changed": "2026-12-28"
+   "hash": "811e5aefc403cfda",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-gurugram": {
-   "hash": "9cf5e8fc58cb7bc3",
-   "last_changed": "2026-12-28"
+   "hash": "afe2992eb4e21405",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-mumbai": {
-   "hash": "d836611fe17b78bb",
-   "last_changed": "2026-12-28"
+   "hash": "f70c2a470dbcbf0d",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "61a6e356181c09db",
-   "last_changed": "2026-12-28"
+   "hash": "be03746842e6af8f",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-jaipur": {
-   "hash": "be6635d15cd66d2b",
-   "last_changed": "2026-12-28"
+   "hash": "266f748cbace5283",
+   "last_changed": "2026-12-30"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "56e4046062ddaf67",
-   "last_changed": "2026-12-28"
+   "hash": "b1a30b47b6fc643a",
+   "last_changed": "2026-12-30"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -1257,8 +1257,8 @@
    "last_changed": "2026-12-22"
   },
   "/insights/cctv-control-room-design-layout-checklist": {
-   "hash": "a52e0082f3bd7063",
-   "last_changed": "2026-12-22"
+   "hash": "658b86ed9ce8472b",
+   "last_changed": "2026-12-30"
   },
   "/insights/integrate-existing-cctv-with-ai-analytics-checklist": {
    "hash": "59c50de0d6aa8eab",
@@ -1423,8 +1423,24 @@
   "/calculators/security-cost": {
    "hash": "557d65a02651add0",
    "last_changed": "2026-12-29"
+  },
+  "/insights/onvif-profiles-s-t-m-explained": {
+   "hash": "bd171cdd61c09bda",
+   "last_changed": "2026-12-30"
+  },
+  "/insights/multi-site-cctv-spend-review-before-adding-analytics": {
+   "hash": "ad80020a7652e5f9",
+   "last_changed": "2026-12-30"
+  },
+  "/insights/loading-dock-camera-system-night-glare-records": {
+   "hash": "be512ce61de7ed85",
+   "last_changed": "2026-12-30"
+  },
+  "/insights/ai-in-manufacturing-where-it-pays-first": {
+   "hash": "9df75a5e8aae9e19",
+   "last_changed": "2026-12-30"
   }
  },
- "snapshot_date": "2026-12-29",
+ "snapshot_date": "2026-12-30",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
