@@ -2,10 +2,11 @@
 title: "Safety vest detection with existing CCTV: what it can see"
 metaTitle: "Safety Vest Detection on CCTV: What It Can See"
 date: "2026-11-26"
+updated: "2026-12-30"
 category: "Monitoring"
 excerpt: "Thinking of checking reflective jackets and safety vests with the cameras you already have? Here is what a vest check needs from the camera view, and how to test it before you rely on it."
 metaDescription: "Can existing CCTV check safety vests and reflective jackets? See what camera angle, distance and light a vest check needs, and how to test it on your site."
-readTime: 5
+readTime: 7
 image: "/insights/covers/ppe-vest-detection-existing-cctv.webp"
 imageCaption: "Illustrative factory entrance; not a PGAK installation or PPE detection test."
 faqs:
@@ -73,6 +74,33 @@ Keep the test small and written down.
 ![Step-by-step diagram: How to test a vest check on your site. 1. Pick one place 2. Write the rule 3. Agree a representative sample 4. Create an independent reference 5. Compare events and alerts 6. Set acceptance and review rules before testing](/insights/figures/ppe-vest-detection-existing-cctv-2.webp)
 
 The [evaluation method](/resources/evaluation-method) page describes how PGAK approaches testing in general. For safety rules, never treat a clean test day as proof that every future day will be the same.
+
+## Read the vest test results one passage at a time
+
+Before comparing a supplier's alert count with a supervisor's notes, agree what one event means. For example, count one eligible passage through a marked gate during the agreed test window. Keep repeated alerts for that passage in a separate log. A passage with an obscured upper body may be unassessable. Record it as such instead of assuming the vest was absent.
+
+Have an authorised reviewer label each assessable passage from the permitted reference recording. Then match alerts to those passages using the agreed time window. Keep correct alerts, false alerts, missed eligible events and correctly quiet passages separate. Record unmatched alerts and missing video for review.
+
+### A worked example for a discussion
+
+Suppose a hypothetical sample has 12 assessable passages. The reviewer marks three as missing the required vest and nine as wearing it. The system produces three matched alerts. Two match missing vests and one matches a person wearing a vest. One missing-vest passage had no alert. The other eight compliant passages had no alert.
+
+| Review category | Illustrative count |
+| --- | --- |
+| Correct alerts | 2 |
+| False alerts | 1 |
+| Missed missing-vest passages | 1 |
+| Correctly quiet passages | 8 |
+
+In this example, two of three matched alerts are correct. Two of three missing-vest passages produced an alert. These measures answer different questions. If two further passages were unassessable, record those separately and explain why. The example is arithmetic only and does not describe a PGAK test or product performance.
+
+### Decide what happens next
+
+Review obscured views, duplicates, unmatched alerts and gaps in the reference recording with the site safety lead. Record the camera, software version, rule, sample conditions and reviewer. Agree the acceptance criteria before a representative test and retain the unresolved cases. Do not use a clean sample to promise future results or replace safety supervision.
+
+See the [PPE detection feature guide](/features/guides/ppe-detection). To discuss a scoped site review, [request an assessment](/free-audit). Installers can use the [partner route](/partner-program).
+
+The [NIST AI Risk Management Framework](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) provides context for evaluating errors and human review under representative conditions.
 
 ## Who looks at the alert, and what happens next
 
