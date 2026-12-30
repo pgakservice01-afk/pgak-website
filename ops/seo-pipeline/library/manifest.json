@@ -1231,5 +1231,192 @@
    "industrial"
   ],
   "scene": "The compressor plant room of an Indian cold storage with insulated pipes, gauges and a caged camera on the wall, dim industrial lighting."
+ },
+ {
+  "id": "automotive-press-shop-line",
+  "tags": [
+   "factory",
+   "press",
+   "shop",
+   "automotive",
+   "steel",
+   "machinery",
+   "safety",
+   "guard"
+  ],
+  "scene": "A large automotive press shop in an Indian factory with heavy stamping presses behind yellow safety guarding and painted walkway lines, no people visible."
+ },
+ {
+  "id": "warehouse-pallet-staging-lanes",
+  "tags": [
+   "warehouse",
+   "pallets",
+   "staging",
+   "floor",
+   "markings",
+   "dispatch",
+   "shrink-wrap"
+  ],
+  "scene": "Shrink-wrapped pallets waiting in marked staging lanes on the concrete floor of a large Indian distribution warehouse, high racking in the background."
+ },
+ {
+  "id": "forklift-aisle-crossing-mirror",
+  "tags": [
+   "forklift",
+   "aisle",
+   "crossing",
+   "convex",
+   "mirror",
+   "warehouse",
+   "safety",
+   "floor"
+  ],
+  "scene": "A shared aisle crossing inside an Indian warehouse with a parked forklift, a convex safety mirror on a rack upright and painted pedestrian crossing lines."
+ },
+ {
+  "id": "hospital-icu-corridor-doors",
+  "tags": [
+   "hospital",
+   "icu",
+   "corridor",
+   "doors",
+   "healthcare",
+   "access",
+   "night"
+  ],
+  "scene": "A quiet hospital corridor in India leading to closed ICU double doors with an access card reader, soft night lighting and a ceiling dome camera."
+ },
+ {
+  "id": "data-centre-entry-mantrap",
+  "tags": [
+   "data",
+   "centre",
+   "entry",
+   "mantrap",
+   "glass",
+   "doors",
+   "access",
+   "security"
+  ],
+  "scene": "A glass two-door entry airlock at an Indian data centre with card readers and a small security counter, cool white lighting, nobody present."
+ },
+ {
+  "id": "commercial-tower-basement-ramp",
+  "tags": [
+   "basement",
+   "parking",
+   "ramp",
+   "commercial",
+   "tower",
+   "boom",
+   "barrier",
+   "vehicles"
+  ],
+  "scene": "The entry ramp of a commercial office tower's basement parking in India with a boom barrier, painted arrows and wall-mounted bullet cameras."
+ },
+ {
+  "id": "mall-service-corridor-goods",
+  "tags": [
+   "mall",
+   "service",
+   "corridor",
+   "goods",
+   "trolleys",
+   "receiving",
+   "backroom"
+  ],
+  "scene": "A plain back-of-house service corridor in an Indian shopping mall with goods trolleys, stacked cartons and a fire exit door, lit by tube lights."
+ },
+ {
+  "id": "chemical-plant-tank-farm",
+  "tags": [
+   "chemical",
+   "plant",
+   "tank",
+   "farm",
+   "pipes",
+   "industrial",
+   "outdoor",
+   "dusk"
+  ],
+  "scene": "Storage tanks and pipe racks at an Indian chemical plant tank farm at dusk, with a fenced bund wall and a camera on a lighting pole."
+ },
+ {
+  "id": "logistics-weighbridge-truck",
+  "tags": [
+   "weighbridge",
+   "truck",
+   "logistics",
+   "gate",
+   "cabin",
+   "industrial"
+  ],
+  "scene": "A loaded truck standing on a weighbridge at the gate of an Indian logistics park, with a small operator cabin and a pole-mounted camera."
+ },
+ {
+  "id": "plant-control-room-scada-desk",
+  "tags": [
+   "control",
+   "room",
+   "plant",
+   "desk",
+   "operations",
+   "industrial",
+   "monitors-off"
+  ],
+  "scene": "An empty operations control room in an Indian process plant with a curved desk, office chairs and dark wall monitors switched off."
+ },
+ {
+  "id": "rack-mounted-nvr-servers-row",
+  "tags": [
+   "nvr",
+   "servers",
+   "rack",
+   "recording",
+   "storage",
+   "data",
+   "room"
+  ],
+  "scene": "A row of rack-mounted video recording servers with drive bays and blue status lights inside an open network rack in a server room."
+ },
+ {
+  "id": "electrical-substation-yard-fence",
+  "tags": [
+   "substation",
+   "yard",
+   "fence",
+   "perimeter",
+   "critical",
+   "site",
+   "industrial"
+  ],
+  "scene": "An electrical substation yard at an Indian industrial site behind a tall chain-link fence with transformers and a floodlight mast."
+ },
+ {
+  "id": "it-park-security-command-desk",
+  "tags": [
+   "it",
+   "park",
+   "security",
+   "desk",
+   "command",
+   "centre",
+   "campus",
+   "operations"
+  ],
+  "scene": "A security command desk at an Indian IT park with a guard's chair, a radio charger, a logbook and a wall of switched-off screens."
+ },
+ {
+  "id": "multi-storey-car-park-level",
+  "tags": [
+   "car",
+   "park",
+   "multi-storey",
+   "levels",
+   "concrete",
+   "columns",
+   "cameras"
+  ],
+  "scene": "An open level of a multi-storey car park at an Indian commercial complex with concrete columns, parked cars without readable plates and ceiling cameras."
  }
 ]
