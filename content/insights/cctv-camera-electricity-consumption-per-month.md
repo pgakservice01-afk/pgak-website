@@ -1,10 +1,11 @@
 ---
 title: "CCTV camera electricity consumption and cost per month"
-metaTitle: "CCTV Electricity Per Month: Units and Cost"
+metaTitle: "CCTV Electricity Cost: Monthly Units and Added Load"
 date: "2026-12-24"
+updated: "2026-12-31"
 category: "Buying Guide"
 excerpt: "Estimate monthly CCTV electricity units and the variable energy cost, compare an existing system with added cameras, and check the estimate against a meter."
-metaDescription: "Calculate monthly CCTV electricity use in kWh and rupees with a worked example. Check the tariff, system boundary and incremental cost before quoting."
+metaDescription: "Calculate monthly CCTV electricity use in kWh and rupees. Reconcile separate supplies, check the tariff and estimate the added load before quoting."
 readTime: 4
 image: "/insights/covers/cctv-camera-electricity-consumption-per-month.webp"
 imageCaption: "Illustrative image; not a customer site."
@@ -56,7 +57,6 @@ Count everything that stays powered.
 
 ![Checklist: What goes into the total. Cameras; Recorder; Switch or PoE injectors; Router and modem; Monitor](/insights/figures/cctv-camera-electricity-consumption-per-month-1.webp)
 
-![Checklist: What goes into the total. Cameras; Recorder; Switch or PoE injectors; Router and modem; Monitor](/insights/figures/cctv-camera-electricity-consumption-per-month-1.webp)
 
 Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-budget) explains why PoE power is counted once, at the switch.
 
@@ -68,11 +68,18 @@ Our guide to [PoE switch power budgets](/insights/poe-switch-cctv-camera-power-b
 
 ![Step-by-step diagram: Three common mistakes. 1. Mixing measurement boundaries 2. Treating a rating as measured use 3. Forgetting the disk](/insights/figures/cctv-camera-electricity-consumption-per-month-2.webp)
 
-![Step-by-step diagram: Three common mistakes. 1. Mixing measurement boundaries 2. Treating a rating as measured use 3. Forgetting the disk](/insights/figures/cctv-camera-electricity-consumption-per-month-2.webp)
 
 ## Measure it for a week
 
 An appropriately rated energy meter on an authorised plug-in supply measures only the equipment fed through it. A recorder-only measurement can miss a separately powered PoE switch, cameras, router or monitor. Include each relevant supply without counting any load twice. Record the change in kWh over a representative week and divide by seven for average daily energy. Arrange any connection change with the responsible person so required recording is preserved; use a qualified installer for fixed wiring or unsuitable meter connections.
+
+## Reconcile separate supply meters
+
+A facilities quote may list only the recorder while the cameras and network use other supplies. Make a list of the feeds and record the start and end readings over the same period. Note which devices each reading includes. A loaded PoE switch reading already includes its connected cameras.
+
+For an illustration, suppose a representative seven-day period records 21 kWh for the recorder supply, 7 kWh for the loaded PoE switch and 3.5 kWh for the network supply. The total is 31.5 kWh. At the same average use, 30 days would be 31.5 × 30 ÷ 7 = 135 kWh. A flat example rate of ₹8 per kWh gives ₹1,080 in variable energy cost. These are assumed readings and a sample rate, not a site measurement or tariff.
+
+If the quote covers only the recorder, ask the installer to identify the other feeds and whether the switch figure includes camera power. If a monitor or a separate camera supply was omitted, measure or estimate it separately. For a changing schedule, compare representative working and nonworking periods before extrapolating. Keep fixed charges and demand charges separate from this energy calculation.
 
 ## A worked example for a small shop
 
