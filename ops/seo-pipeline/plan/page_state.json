@@ -129,8 +129,8 @@
    "last_changed": "2026-11-30"
   },
   "/insights": {
-   "hash": "c2a7d11087a0b538",
-   "last_changed": "2026-12-30"
+   "hash": "2987d869bf1333a4",
+   "last_changed": "2026-12-31"
   },
   "/nri-property-security": {
    "hash": "6ed466081488ce15",
@@ -413,8 +413,8 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-jalandhar": {
-   "hash": "f312e242efb25743",
-   "last_changed": "2026-12-30"
+   "hash": "4f491257363926cd",
+   "last_changed": "2026-12-31"
   },
   "/features/guides/two-way-audio": {
    "hash": "6278f024474cf059",
@@ -425,72 +425,72 @@
    "last_changed": "2026-11-30"
   },
   "/ai-cctv-ludhiana": {
-   "hash": "6687ae4b6befc148",
-   "last_changed": "2026-12-30"
+   "hash": "9b86522ac3ac9931",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-amritsar": {
-   "hash": "394c7d16360ee32b",
-   "last_changed": "2026-12-30"
+   "hash": "798c9c56eaa9ce3d",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-chandigarh-mohali": {
-   "hash": "30b656c45f6354da",
-   "last_changed": "2026-12-30"
+   "hash": "8211d74377f49e28",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-patiala": {
-   "hash": "f2ed3ad35f588cfe",
-   "last_changed": "2026-12-30"
+   "hash": "8b2e47295e7d3705",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-bathinda": {
-   "hash": "30df35c0bf843b84",
-   "last_changed": "2026-12-30"
+   "hash": "cfec606d4287bd64",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-mandi-gobindgarh": {
-   "hash": "262152255b4c64b4",
-   "last_changed": "2026-12-30"
+   "hash": "b3ecad432027efb3",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-khanna": {
-   "hash": "e2e73c8fb7972ea2",
-   "last_changed": "2026-12-30"
+   "hash": "f0852635c327773d",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-moga": {
-   "hash": "f3bd103e8dc81cc9",
-   "last_changed": "2026-12-30"
+   "hash": "cadf7e8715ce8cdc",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-hoshiarpur": {
-   "hash": "aabf169ac3480884",
-   "last_changed": "2026-12-30"
+   "hash": "15b6eaccaed34098",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-batala": {
-   "hash": "90c25021021b93b0",
-   "last_changed": "2026-12-30"
+   "hash": "38fad06c8a29b468",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-delhi-ncr": {
-   "hash": "6189afce7c685be3",
-   "last_changed": "2026-12-30"
+   "hash": "80a646b71cc61b3b",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-noida": {
-   "hash": "811e5aefc403cfda",
-   "last_changed": "2026-12-30"
+   "hash": "1b2134752bcb122d",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-gurugram": {
-   "hash": "afe2992eb4e21405",
-   "last_changed": "2026-12-30"
+   "hash": "46045f0ec6fe1896",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-mumbai": {
-   "hash": "f70c2a470dbcbf0d",
-   "last_changed": "2026-12-30"
+   "hash": "5d83b372960bd4c4",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-bengaluru": {
-   "hash": "be03746842e6af8f",
-   "last_changed": "2026-12-30"
+   "hash": "bf49a9fdca9be741",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-jaipur": {
-   "hash": "266f748cbace5283",
-   "last_changed": "2026-12-30"
+   "hash": "c71f6ceff4ee8c3e",
+   "last_changed": "2026-12-31"
   },
   "/ai-cctv-coimbatore": {
-   "hash": "b1a30b47b6fc643a",
-   "last_changed": "2026-12-30"
+   "hash": "7d7bd6cd9229b8fe",
+   "last_changed": "2026-12-31"
   },
   "/insights/case-studies/retail-false-alarms-jaipur": {
    "hash": "c9090f0f01db7797",
@@ -545,8 +545,8 @@
    "last_changed": "2026-11-27"
   },
   "/insights/ppe-vest-detection-existing-cctv": {
-   "hash": "c1e080b2be256062",
-   "last_changed": "2026-11-27"
+   "hash": "bae3441e5480c916",
+   "last_changed": "2026-12-31"
   },
   "/insights/can-cctv-footage-be-enhanced": {
    "hash": "c3e1b2dccdf6d8e2",
@@ -1439,8 +1439,20 @@
   "/insights/ai-in-manufacturing-where-it-pays-first": {
    "hash": "9df75a5e8aae9e19",
    "last_changed": "2026-12-30"
+  },
+  "/insights/substation-critical-site-security-existing-cctv": {
+   "hash": "3c8ea6c0a957f2cc",
+   "last_changed": "2026-12-31"
+  },
+  "/insights/cctv-pixel-density-targets-gates-faces-plates": {
+   "hash": "117c6578565d71eb",
+   "last_changed": "2026-12-31"
+  },
+  "/insights/cctv-camera-health-monitoring-multiple-sites": {
+   "hash": "8b594238280097cd",
+   "last_changed": "2026-12-31"
   }
  },
- "snapshot_date": "2026-12-30",
+ "snapshot_date": "2026-12-31",
  "note": "last_changed = first snapshot day the visible text differed. Baseline 2026-11-30: every page treated as changed that day (Codex and other edits ran until then)."
 }
