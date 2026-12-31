@@ -12,7 +12,7 @@ faqs:
   - q: "What is CCTV camera health monitoring?"
     a: "It is the routine check that each camera is online, sending a usable picture and being recorded. A good check covers the stream, the image itself and the recorder, not only whether the camera answers on the network. Results go to a named owner at each site."
   - q: "How often should cameras be checked across many sites?"
-    a: "Set the interval by how quickly a gap would hurt. Critical entrances may need a check every few minutes, while a storeroom may be fine daily. Write the interval per camera group, then test it by disconnecting a camera and timing the alert."
+    a: "Set the interval by how quickly a gap would hurt. Critical entrances may need a check every few minutes, while a storeroom may be fine daily. Write the interval per camera group. Agree a safe test method and maintenance window with the site owner, then time alert receipt and recovery on a representative test channel where feasible."
   - q: "Is a camera that responds to ping working?"
     a: "Not necessarily. A camera can answer on the network while its lens is blocked, its picture is black, or the recorder has stopped saving. Check the video stream and the recording as well as the network, and look at a sample image regularly."
 ---
@@ -68,7 +68,7 @@ The wider question of who watches what is covered in [monitoring many CCTV feeds
 
 A health check you have never tested is a belief. Once a quarter, per site:
 
-- **Disconnect one camera** in each importance group and time how long the alert takes.
+- **Agree an authorised test** for each importance group. Use a representative test channel where feasible, protect critical coverage, and record alert receipt and recovery.
 - **Cover one lens** and see whether the picture check notices.
 - **Stop recording on one channel** in a test window and see whether anyone is told.
 - **Check the clocks.** If recorder time is wrong, footage will not match other records.
@@ -79,7 +79,7 @@ Write the times in the fault log. If an alert took longer than the group's agree
 
 AI analytics depends on a working stream. If a camera is down or blocked, the analytics sees nothing, and no alert from that camera means nothing. Health monitoring therefore comes before any detection rule.
 
-PGAK lists camera-feed health in its [capability register](/platform/capabilities) as unverified. That means it is evaluated per site: interruption detection and the response process are tested, with disconnect and reconnect tests and a confirmed notification destination. No uptime or detection figure is claimed here. The [multi-site CCTV monitoring page](/multi-site-cctv-monitoring) describes the approach, and the [AI video analytics overview](/ai-video-analytics) shows where analytics sits above it.
+PGAK lists camera-feed health in its [capability register](/platform/capabilities) as unverified. That means it is evaluated per site: interruption detection and the response process are tested, with an authorised interruption and recovery test in an agreed maintenance window, and a confirmed notification destination. No uptime or detection figure is claimed here. The [multi-site CCTV monitoring page](/multi-site-cctv-monitoring) describes the approach, and the [AI video analytics overview](/ai-video-analytics) shows where analytics sits above it.
 
 ## A weekly review that takes 20 minutes
 
@@ -99,7 +99,7 @@ It is the routine check that each camera is online, sending a usable picture and
 
 ### How often should cameras be checked across many sites?
 
-Set the interval by how quickly a gap would hurt. Critical entrances may need a check every few minutes, while a storeroom may be fine daily. Write the interval per camera group, then test it by disconnecting a camera and timing the alert.
+Set the interval by how quickly a gap would hurt. Critical entrances may need a check every few minutes, while a storeroom may be fine daily. Write the interval per camera group. Agree a safe test method and maintenance window with the site owner, then time alert receipt and recovery on a representative test channel where feasible.
 
 ### Is a camera that responds to ping working?
 

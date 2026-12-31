@@ -14,7 +14,7 @@ faqs:
   - q: "What px/m is needed to identify a face?"
     a: "The commonly cited planning value for Identify is 250 px/m, which comes from the IEC 62676-4 DORI model. It is a design guide, not a promise. Light, angle, focus, motion and compression still decide whether a face is usable, so check sample footage."
   - q: "How do I work out pixel density for a camera?"
-    a: "Divide the pixels across the image by the width of the scene at the target distance. A 4 MP camera is about 2560 pixels wide. If its lens shows a scene 20 m wide at 10 m, the density is 2560 divided by 20, which is 128 px/m."
+    a: "Divide the pixels across the image by the width of the scene at the target distance. This example assumes a configured stream width of 2560 pixels. Check the actual stream dimensions in the camera or recorder. If its lens shows a scene 20 m wide at 10 m, the density is 2560 divided by 20, which is 128 px/m."
 ---
 
 A brief says "faces must be identifiable at the gate". The drawing shows a camera on a pole and a door 12 m away. Is that camera good enough? The answer is a number, and the number is pixel density.
@@ -42,7 +42,7 @@ The Identify value rests on an assumed face width of about 16 cm. At 250 px/m th
 
 ## How to calculate density
 
-1. **Take the pixels across the image.** A 4 MP camera is about 2560 wide. A 2 MP camera is about 1920.
+1. **Take the pixels across the image.** Use the actual configured stream width from the camera or recorder. The examples below assume 2560 or 1920 horizontal pixels; megapixel labels alone do not establish width.
 2. **Find the scene width at the target distance.** For a lens with horizontal angle A, width equals 2 times distance times the tangent of half A.
 3. **Divide pixels by width.** The result is px/m.
 
@@ -102,6 +102,6 @@ The commonly cited planning value for Identify is 250 px/m, which comes from the
 
 ### How do I work out pixel density for a camera?
 
-Divide the pixels across the image by the width of the scene at the target distance. A 4 MP camera is about 2560 pixels wide. If its lens shows a scene 20 m wide at 10 m, the density is 2560 divided by 20, which is 128 px/m.
+Divide the pixels across the image by the width of the scene at the target distance. This example assumes a configured stream width of 2560 pixels. Check the actual stream dimensions in the camera or recorder. If its lens shows a scene 20 m wide at 10 m, the density is 2560 divided by 20, which is 128 px/m.
 
 [Book a call about your ELV design](/elv-consulting#book-call).

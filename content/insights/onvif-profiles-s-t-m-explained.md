@@ -14,7 +14,7 @@ faqs:
   - q: "Does ONVIF Profile M add AI to a camera?"
     a: "No. Profile M standardises how analytics metadata and events are passed between devices and software. It does not give a camera any detection ability. The analytics still has to run somewhere, on the camera or on a separate platform."
   - q: "Which ONVIF profile do I need to connect existing cameras to analytics?"
-    a: "For reading video, Profile S or T is usually what matters. Profile M matters only if you want events from the camera's own analytics. Check the profile and firmware per camera model, then test a live stream, because a label alone does not prove it works."
+    a: "For reading video, Profile S or T is usually what matters. Profile M can support analytics metadata and events between devices and clients. Check the features required at both ends. Check the profile and firmware per camera model, then test a live stream, because a label alone does not prove it works."
 ---
 
 Your integration partner asks one question about your cameras: "Are they ONVIF Profile S or T?" Your installer says "all ONVIF". Your IT head wants to know if that is enough to sign off.
@@ -33,7 +33,7 @@ Profiles are not grades. Profile T is not simply "better S". They cover differen
 |---|---|---|
 | S | Basic video streaming and camera control | Lets software pull a live stream |
 | T | Advanced streaming, including H.265 and imaging settings | Lets software pull a newer stream type and set the picture |
-| M | Passing analytics metadata and events | Lets a camera's own analytics events reach other software |
+| M | Passing analytics metadata and events | Supports exchange of analytics metadata and events where implemented |
 
 Two other profiles come up often. Profile G covers recording and storage on devices, and Profile Q covers quick setup. Neither decides whether analytics can read your camera.
 
@@ -48,9 +48,9 @@ Profile T follows Profile S. It adds support for newer video formats such as H.2
 
 ## Profile M: events, not intelligence
 
-Profile M standardises how analytics data, such as object metadata and events, is exchanged. It does not add detection to a camera. If a camera lists Profile M, it says how it will pass events. It does not say the events are accurate or useful.
+Profile M standardises how analytics data, such as object metadata and events, is exchanged. It does not add detection to a camera. Check which Profile M features the device and client implement for the intended metadata or event path. Conformance alone does not establish event accuracy or usefulness.
 
-For most enterprise sites the practical question is simpler: does the analytics platform read the video itself, or does it depend on events from the camera? Reading the video is the more common approach for existing CCTV, and it needs a working stream rather than Profile M.
+Ask whether the analytics platform reads video, exchanges analytics metadata or consumes events from another device or platform. Video access requires a working stream. For metadata and events, verify the supported device and client features and test the intended integration.
 
 ## What to record for every camera
 
@@ -89,6 +89,6 @@ No. Profile M standardises how analytics metadata and events are passed between 
 
 ### Which ONVIF profile do I need to connect existing cameras to analytics?
 
-For reading video, Profile S or T is usually what matters. Profile M matters only if you want events from the camera's own analytics. Check the profile and firmware per camera model, then test a live stream, because a label alone does not prove it works.
+For reading video, Profile S or T is usually what matters. Profile M can support analytics metadata and events between devices and clients. Check the features required at both ends. Check the profile and firmware per camera model, then test a live stream, because a label alone does not prove it works.
 
 [Get a free enterprise security cost assessment](/enterprise-assessment).
