@@ -2001,18 +2001,18 @@ export const SOLUTIONS: Solution[] = [
       "loading bay attendance",
     ],
     title:
-      "Warehouse Attendance System — Every Bay Covered | PGAK",
+      "Warehouse Attendance System: Assess Bay Views | PGAK",
     description:
-      "PGAK recognises staff on the cameras already covering your gates and bays, so pickers, loaders and contract crews are logged wherever they enter.",
+      "Assess gate and bay camera views for attendance use. Check face capture, enrolment and record review before choosing a configuration.",
     eyebrow: "Attendance · Logistics",
     h1: "Warehouse attendance for the loading bay, not just the office door",
     intro:
-      "Warehouse attendance breaks in a specific way: the attendance machine is at the office entrance, but the people you most need to track come and go through loading bays and yard gates all day. PGAK marks warehouse attendance on the cameras already covering those openings, so pickers, loaders and contract crews are logged where they actually walk — and the same cameras keep watching your stock.",
+      "Warehouse attendance breaks in a specific way: the attendance machine is at the office entrance, but the people you most need to track come and go through loading bays and yard gates all day. An existing view may help with attendance if the camera angle, lighting and capture conditions support the proposed workflow. Check each opening and the enrolment and review process before relying on a record.",
     painPoints: [
-      "Loaders enter through the bay, never past the office reader, so the log is fiction.",
-      "Third-party logistics crews change constantly and are never enrolled in time.",
-      "Night shift has nobody supervising the gate at all.",
-      "You cannot reconcile who was on site against a shrinkage event.",
+      "A reader at the office may miss people entering through the bay.",
+      "Changing contractor crews can make enrolment and access review harder.",
+      "Night shifts may have limited gate supervision.",
+      "An incomplete attendance record makes later incident review harder.",
       "Two systems — one for attendance, one for cameras — and neither talks to the other.",
     ],
     sections: [
@@ -2022,67 +2022,67 @@ export const SOLUTIONS: Solution[] = [
         points: [
           {
             h3: "The bays are where the workforce is",
-            text: "Pickers and loaders spend their day at the dock. A reader at reception measures the people least relevant to your operation.",
+            text: "Pickers and loaders spend their day at the dock. A reader at reception may miss movements through other entrances.",
           },
           {
             h3: "3PL and casual crews churn weekly",
-            text: "By the time a temporary crew is enrolled on a machine, the contract has moved on.",
+            text: "Confirm how temporary crews are enrolled and removed from the authorised roster.",
           },
           {
             h3: "Night shift has no supervision",
-            text: "The hours you most need an objective record are the hours nobody is watching the gate.",
+            text: "Check the available capture and review process for each shift.",
           },
         ],
       },
       {
         h2: "One estate for attendance and shrinkage",
-        body: "The cameras that log attendance are the cameras watching stock movement. That overlap is the real advantage: when a discrepancy shows up in the morning, you can line up who was on site against what the bay camera saw, in the same system.",
+        body: "Where a supported configuration provides both records, agree how reviewers can compare attendance events with relevant footage. A match alone does not establish responsibility for a stock discrepancy.",
         points: [
           {
-            h3: "Every opening becomes a check-in point",
-            text: "Bay, yard gate, office door — any camera with a usable view can log attendance.",
+            h3: "Assess each opening",
+            text: "Bay, yard gate, office door — check whether the view and supported configuration can produce the required record at each opening.",
           },
           {
-            h3: "Recognition at walking pace",
-            text: "Nobody stops a trolley to punch in. Several people entering together are each logged separately.",
+            h3: "Test the approach",
+            text: "Review representative movement, occlusion and groups with the site owner. Record missed or ambiguous matches and the correction process.",
           },
           {
-            h3: "Boundary alerts on the same feeds",
-            text: "After-hours movement in the yard raises an alert on the same estate, so one subscription does both jobs.",
+            h3: "Review boundary alert scope",
+            text: "Confirm whether a separately configured yard alert is supported and who will review it.",
           },
         ],
       },
       {
         h2: "Honest constraints for a warehouse",
-        body: "Bay cameras are often mounted high and angled for vehicles, which is excellent for loading oversight and poor for face recognition. Some repositioning is usually needed, and we identify exactly which cameras qualify during the free feasibility check. High-vis clothing and helmets are not a problem; anything covering the face is.",
+        body: "Bay cameras are often mounted high and angled for vehicles, which is excellent for loading oversight and poor for face recognition. Review each proposed view and its limitations during the feasibility check. Helmets, lighting and face coverings can affect capture.",
       },
     ],
     stats: [
-      { value: "Every bay", label: "attendance where staff actually enter" },
-      { value: "One estate", label: "attendance and shrinkage on the same cameras" },
-      { value: "Minutes", label: "to enrol a new 3PL crew" },
-      { value: "Night shift", label: "objective record with nobody supervising" },
+      { value: "Each bay", label: "view to assess for attendance" },
+      { value: "Review", label: "attendance and incident evidence scope" },
+      { value: "Enrolment", label: "workflow to confirm for contract crews" },
+      { value: "Night shift", label: "capture and review conditions to test" },
     ],
     faqs: [
       {
         q: "How do you track warehouse attendance across multiple loading bays?",
-        a: "Any camera with a usable view of an opening can act as a check-in point, so bays, yard gates and office doors are all covered by the same system. There is no per-door hardware cost, which is what makes covering four openings practical rather than theoretical.",
+        a: "Assess the view, stream access, processing and capture conditions at each opening. Additional equipment or changes may be needed; confirm scope and cost before committing.",
       },
       {
         q: "Can it track third-party logistics or contract crews?",
-        a: "Yes. Enrolment is a short face scan from a phone, so a new crew can be registered at the gate in minutes, and their records can be kept separate from permanent staff and purged when the contract ends.",
+        a: "Confirm the supported enrolment method, permissions, record separation and retention with the site owner. Do not assume a particular enrolment time or deletion workflow.",
       },
       {
         q: "Does it help with warehouse shrinkage as well as attendance?",
-        a: "That is the practical advantage of running both on one camera estate — you can align who was on site with what the bay cameras recorded. The same feeds also carry after-hours boundary alerts, so one system serves both purposes.",
+        a: "Where supported, a reviewer can compare relevant records with footage. Confirm alert configuration and review access separately; attendance does not establish responsibility for a discrepancy.",
       },
       {
         q: "What about drivers and visitors who are not employees?",
-        a: "Unenrolled faces are logged as unknown rather than ignored, so you retain a record of movement without registering every visiting driver as staff.",
+        a: "Agree how visitors and unknown matches should be handled, what records are retained and who may review them.",
       },
       {
         q: "Do we need to replace our warehouse cameras?",
-        a: "Rarely all of them. Bay cameras angled down at vehicles usually need repositioning before they can identify people, while most entrance cameras at normal height already qualify. The feasibility check tells you which is which before you commit.",
+        a: "The assessment checks each view, stream and required task. Some cameras may need repositioning or replacement; confirm the proposed configuration before purchase.",
       },
     ],
     related: [
