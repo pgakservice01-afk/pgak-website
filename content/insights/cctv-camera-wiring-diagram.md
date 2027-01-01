@@ -2,6 +2,7 @@
 title: "CCTV camera wiring diagram: power, video and network runs"
 metaTitle: "CCTV Camera Wiring Diagram: Power, Video, Network"
 date: "2026-12-11"
+updated: "2027-01-01"
 category: "Camera Setup"
 excerpt: "A CCTV wiring diagram has three jobs: power, video and network. See how each run is drawn for PoE and coax cameras, with a worked uplink and power example."
 metaDescription: "CCTV camera wiring diagram explained: how power, video and network runs are drawn for PoE IP and coax cameras, with a worked uplink and power example."
@@ -90,6 +91,20 @@ For the usual structured copper link, allow for the complete channel, including 
 ## Where the diagram comes from
 
 The diagram is built from the camera schedule, the building plan and the comms room layout. Our [sample deliverables](/elv-consulting/sample-deliverables) show a camera schedule with positions and view directions, which is the starting point for cabling. The [network and cabling design](/elv-consulting/network-cabling-design) page describes what we hand over. The sample is a made-up building, not a client project, and it does not include a wiring diagram.
+
+## Record an intermittent camera fault at handover
+
+Use the drawing as an index to the evidence, not as a diagnosis. In the illustrative run above, label the camera C-07, outlet F2-23, panel PP-2/23, switch SW-2/23 and the recorder channel. Confirm those identifiers against the as-built schedule before asking a technician to investigate.
+
+| Observation | Evidence to request | Review owner |
+| --- | --- | --- |
+| Live view and recording both disappear | Time and time zone, device and switch events, port mapping and power allocation | Network or power technician |
+| Live view works but the recording is missing | Recorder channel mapping, recording schedule and relevant logs | Recorder administrator |
+| Several views disappear together | Shared switch and uplink identifiers and timestamped events | Network technician |
+
+Record the observation window, who reviewed it, and the next check. A normal status at one moment does not establish that an intermittent fault is resolved. Check exact switch and camera documentation for power limits; do not infer a failed camera from a single alarm. Electrical work and configuration changes belong to authorised technicians under site procedures.
+
+For a scoped review of existing camera views and infrastructure, [request an assessment](/free-audit). Share redacted records only through an approved channel.
 
 ## What a wiring diagram does not settle
 
