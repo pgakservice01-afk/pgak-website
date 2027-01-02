@@ -2,7 +2,7 @@
 title: "CCTV camera electricity consumption and cost per month"
 metaTitle: "CCTV Electricity Cost: Monthly Units and Added Load"
 date: "2026-12-24"
-updated: "2026-12-31"
+updated: "2027-01-02"
 category: "Buying Guide"
 excerpt: "Estimate monthly CCTV electricity units and the variable energy cost, compare an existing system with added cameras, and check the estimate against a meter."
 metaDescription: "Calculate monthly CCTV electricity use in kWh and rupees. Reconcile separate supplies, check the tariff and estimate the added load before quoting."
@@ -104,6 +104,16 @@ Use the [electricity cost calculator](/calculators/electricity-cost) for a flat-
 ## When power cuts matter more than cost
 
 Energy cost does not establish whether recording will continue during a power cut. Check which equipment is backed up and test the required recording path. Our [CCTV power backup checklist](/insights/cctv-power-backup-checklist) shows how to size a UPS for the recorder, switch and router.
+
+## Compare day and night loads before approving an estimate
+
+If the system changes load after dark, a single spot reading can give a misleading monthly estimate. Record the supply boundary, the period and the operating mode alongside each reading. For a representative day, measure energy for the daylight and night periods separately where the meter permits it. Include separately powered equipment and avoid adding a camera again if its power is already included in a loaded switch reading.
+
+For an illustrative estimate, suppose the same whole-system supply averages 80 W for 12 daylight hours and 110 W for 12 night hours. The day uses 80 × 12 ÷ 1,000 = 0.96 kWh and the night uses 110 × 12 ÷ 1,000 = 1.32 kWh. Together that is 2.28 kWh per day, or 68.4 kWh over 30 identical days. At an assumed flat ₹8 per kWh, the variable energy cost is ₹547.20. These are hypothetical inputs, not a PGAK measurement or a tariff.
+
+If the billing rate changes by time, apply the applicable rate to the energy recorded in each tariff window. If working days, lighting or camera settings differ, group representative days and multiply each group's daily energy by its expected number of days. Keep fixed and demand charges outside this estimate.
+
+For a quote review, ask for the devices and supplies included, the period and mode measured, the expected added load, and the tariff assumptions. Compare the proposed and existing systems over the same periods and boundary. If either side relies on a datasheet maximum, label it as a planning bound and request a representative measurement before treating the difference as a bill forecast. Use the [electricity calculator](/calculators/electricity-cost) for flat-rate estimates and the [PoE power budget guide](/insights/poe-switch-cctv-camera-power-budget) to check the supply boundary.
 
 ## Frequently asked questions
 

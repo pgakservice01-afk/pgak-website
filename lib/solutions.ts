@@ -300,7 +300,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "Warehouse Video Analytics & AI CCTV in India | PGAK",
     description:
-      "Alerts for after-hours movement in the aisles, loitering at the loading bay and vehicles at the gate — on your existing warehouse CCTV. Free camera check first.",
+      "Assess after-hours aisle, loading-bay and gate vehicle alerts on representative warehouse views. Check camera compatibility and response routing before quoting.",
     eyebrow: "Warehouse security",
     h1: "AI CCTV and video analytics for warehouses",
     intro:
@@ -416,7 +416,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "AI CCTV for Offices — Tailgating & After-Hours Alerts | PGAK",
     description:
-      "Face-based attendance, tailgating detection and after-hours intrusion alerts, added to the office CCTV you already have. Free readiness audit.",
+      "Evaluate attendance, tailgating and after-hours alerts on representative office views. Confirm camera compatibility and record review during the assessment.",
     eyebrow: "Office security",
     h1: "AI CCTV for offices — quiet during the day, wide awake at night",
     intro:
@@ -1351,7 +1351,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "Biometric Attendance Without a Separate Machine | PGAK",
     description:
-      "Queues at shift change, worn fingers that won't read, a register that still gets fudged. Mark attendance from the CCTV already on your wall.",
+      "Compare attendance options for shift changes and missed records. Assess camera placement, enrolment and review before choosing a configuration.",
     eyebrow: "Attendance",
     h1: "Biometric attendance, without anyone stopping to touch a machine",
     intro:
@@ -1500,7 +1500,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "Face Recognition Attendance System for CCTV | PGAK",
     description:
-      "No terminal to queue at: PGAK recognises enrolled faces on your existing entrance cameras and writes a photo-backed record as people walk in.",
+      "Assess face-based attendance on representative entrance views. Confirm enrolment, capture quality, compatibility and missed-record review before rollout.",
     eyebrow: "Attendance",
     h1: "Face recognition attendance using existing CCTV",
     intro:
@@ -2113,11 +2113,11 @@ export const SOLUTIONS: Solution[] = [
     title:
       "Office Attendance System — No Machine at Reception | PGAK",
     description:
-      "Remove the reception queue and the punching machine: face recognition on your existing entrance camera logs staff in, and feeds payroll.",
+      "Assess camera-based office attendance, enrolment and review. Confirm payroll export requirements and camera suitability before choosing a setup.",
     eyebrow: "Attendance · Office",
     h1: "An office attendance system with nothing to touch at reception",
     intro:
-      "An office attendance system should be invisible. Most are not — there is a machine at reception, a small queue at 9:30, and a monthly ritual of fixing missed punches before payroll. PGAK removes the device entirely: the camera already covering your entrance recognises staff as they walk in, writes a photo-backed record, and passes hours straight through to payroll.",
+      "An office can compare a reader-based process with camera-based attendance. Assess entrance views, enrolment, missed records and the review process. Confirm any payroll export requirements before deciding on rollout.",
     painPoints: [
       "A visible punching machine at reception that sets the tone for every visitor who walks past it.",
       "Missed punches discovered on payroll day, corrected from memory.",
@@ -2222,7 +2222,7 @@ export const SOLUTIONS: Solution[] = [
     ],
     title: "Desk Tracking System — Desk & Post Occupancy on CCTV | PGAK",
     description:
-      "Desk tracking from overhead CCTV: how long each desk or counter was occupied, and when a staffed post stood empty, hour by hour. No desk sensors needed.",
+      "Assess desk and staffed-post occupancy on representative overhead views. Check coverage, privacy requirements and review needs before choosing a configuration.",
     eyebrow: "Offices, front desks & control rooms",
     h1: "A desk tracking system that runs on your existing CCTV",
     heroPhoto: {
@@ -2335,7 +2335,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "School & College Attendance System — Staff and Campus | PGAK",
     description:
-      "PGAK recognises staff on existing campus cameras and logs entry automatically, while the same cameras keep watching gates and boundaries.",
+      "Assess staff attendance on campus views. Confirm enrolment, capture, privacy and review requirements, and test any separate gate alerts before rollout.",
     eyebrow: "Attendance · Education",
     h1: "School attendance without losing the first ten minutes of the day",
     intro:
@@ -2444,7 +2444,7 @@ export const SOLUTIONS: Solution[] = [
     title:
       "Construction Site Attendance for Daily-Wage Labour | PGAK",
     description:
-      "Where the workforce changes daily: face recognition on a site camera logs labour at the gate, with no reader to install on a site that moves.",
+      "Assess construction attendance against changing worker rosters and site conditions. Check enrolment, camera placement, power and record review before choosing a setup.",
     eyebrow: "Attendance · Construction",
     h1: "Construction attendance for a workforce that changes every week",
     intro:
@@ -2970,11 +2970,11 @@ export const SOLUTIONS: Solution[] = [
     title:
       "Multi-Site CCTV Monitoring — Every Branch, One Screen | PGAK",
     description:
-      "Every branch, plant and godown in one view, with alerts routed to whoever runs each site — instead of one app and password per location. Free site check.",
+      "Assess which sites can share a view and how alerts should be routed. Confirm recorder compatibility, connectivity and access permissions for each site.",
     eyebrow: "Platform",
-    h1: "Every site on one screen, instead of one app per location",
+    h1: "Assess multi-site CCTV views and alert routing",
     intro:
-      "Multi-site CCTV monitoring usually arrives by accident. Each location buys its own recorder from whichever local vendor turned up, and by the fourth site head office is holding four apps, four passwords and no way to answer a simple question across all of them. PGAK presents every location in a single view with alerts routed to the person who actually runs each site, so the estate behaves like one system rather than four unrelated ones that happen to share a logo.",
+      "Multi-site CCTV can involve different recorders, networks and access rules. Review each site’s streams and permissions, then test which views and alert routes can be supported before agreeing the scope.",
     painPoints: [
       "Four locations, four DVR brands, four apps, four passwords held by four people.",
       "Head office cannot see a branch without phoning someone to read out a login.",
@@ -3279,7 +3279,7 @@ export const SOLUTIONS: Solution[] = [
     ],
     title: "AI CCTV Software in the UAE for Existing Cameras | PGAK",
     description:
-      "Software that adds detection and attendance to the cameras a UAE site already runs. Delivered remotely, no new hardware.",
+      "Assess detection and attendance on compatible UAE camera streams. Confirm remote access, processing and any site work before quoting.",
     eyebrow: "United Arab Emirates",
     h1: "AI on the cameras a UAE site already has",
     heroPhoto: {
@@ -3290,7 +3290,7 @@ export const SOLUTIONS: Solution[] = [
       sourceUrl: "https://www.pexels.com/photo/modern-open-office-space-with-cubicles-36631700/",
     },
     intro:
-      "Cameras are not the gap in the Emirates. Walk any warehouse in Jebel Ali, any tower in Business Bay, any shop in a Sharjah industrial area and the cameras are already up, usually Hikvision or Dahua, usually recent. What is missing is anything that watches them. PGAK is software that runs on that existing estate and turns it into something that raises an alert, logs who came through the gate, and answers a question later without anyone scrubbing footage.",
+      "For a UAE site, first establish which camera streams are accessible and suitable. Confirm processing, network access, local installation needs and the agreed alert or attendance workflow before quoting.",
     painPoints: [
       "The cameras are good and nobody has looked at the recorder since it was commissioned.",
       "Contracted facilities, security and cleaning staff are billed against hours nobody can verify.",
@@ -3421,7 +3421,7 @@ export const SOLUTIONS: Solution[] = [
     ],
     title: "AI CCTV Software in Saudi Arabia: Existing Cameras | PGAK",
     description:
-      "Detection and workforce records on cameras a Saudi site already runs. Configured and tuned remotely, on existing hardware.",
+      "Assess detection and workforce records for Saudi sites. Confirm stream compatibility, access and any local installation needs before quoting.",
     eyebrow: "Saudi Arabia",
     h1: "AI CCTV software for sites across Saudi Arabia",
     heroPhoto: {
@@ -3432,7 +3432,7 @@ export const SOLUTIONS: Solution[] = [
       sourceUrl: "https://www.pexels.com/photo/people-with-hard-hard-standing-on-the-construction-site-8961260/",
     },
     intro:
-      "Saudi sites tend to be large, far apart, and staffed by a workforce that rotates. Those three facts shape the security problem more than anything about cameras: the distance makes every site visit expensive, the scale makes manual watching impossible, and the rotation makes any record that depends on recognising faces by memory worthless. PGAK adds detection and a workforce record to cameras a site already runs, without a visit.",
+      "For Saudi sites, review the camera estate and workforce process at each location. Confirm which streams can be accessed, how records are reviewed and whether local work is needed before agreeing scope.",
     painPoints: [
       "Sites hours apart, and any change means someone drives there.",
       "A contracted workforce that turns over faster than anyone can learn it.",
@@ -3574,7 +3574,7 @@ export const SOLUTIONS: Solution[] = [
     ],
     title: "AI CCTV Software in Qatar for Existing Cameras | PGAK",
     description:
-      "Alerts and entry records on the cameras a Doha site already runs, set up and tuned remotely on existing hardware.",
+      "Assess alerts and entry records for Qatar sites. Confirm compatible streams, remote access and local installation requirements before quoting.",
     eyebrow: "Qatar",
     h1: "AI CCTV software for sites in Qatar",
     heroPhoto: {
@@ -3614,7 +3614,7 @@ export const SOLUTIONS: Solution[] = [
       },
       {
         h2: "How PGAK delivers in Qatar",
-        body: "PGAK serves Qatari sites remotely, which on a modern estate is close to frictionless: the audit reads your feeds, configuration follows, and the tuning period runs against your own footage. Business here is conducted in English, and because the cameras are generally well specified the setup is shorter than on an older estate. Physical camera work remains with your existing installer.",
+        body: "For a Qatari site, confirm accessible streams, supported configurations and local installation needs with the site team. Agree a representative test and review the results before choosing a rollout scope.",
       },
       {
         h2: "Who holds the record when an FM contractor runs the building",
@@ -3710,7 +3710,7 @@ export const SOLUTIONS: Solution[] = [
     ],
     title: "AI CCTV Software in Mexico for Existing Cameras | PGAK",
     description:
-      "Detection and shift records on cameras a Mexican plant already runs \u2014 no new hardware, no local AI team needed.",
+      "Assess detection and shift records for Mexican plants. Confirm camera suitability, processing and local installation needs before quoting.",
     eyebrow: "Mexico",
     h1: "AI CCTV software for plants and sites in Mexico",
     heroPhoto: {
@@ -3847,7 +3847,7 @@ export const SOLUTIONS: Solution[] = [
     ],
     title: "AI CCTV Software in Colombia for Existing Cameras | PGAK",
     description:
-      "Alerts and entry records on cameras a Colombian site already runs, configured remotely with no new hardware.",
+      "Assess alerts and entry records for Colombian sites. Confirm camera compatibility, network access and any local work before quoting.",
     eyebrow: "Colombia",
     h1: "AI CCTV software for sites in Colombia",
     heroPhoto: {
